@@ -1,0 +1,13 @@
+# Render Blueprint for the existing Food-Delivery-Data-Analysis service
+services:
+  - type: web
+    name: Food-Delivery-Data-Analysis
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python run_pipeline.py
+    startCommand: gunicorn backend.app:app --bind 0.0.0.0:$PORT --workers 1 --timeout 120
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: MPLBACKEND
+        value: Agg
