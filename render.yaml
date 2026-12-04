@@ -1,0 +1,14 @@
+# Render Blueprint (optional). You can also create the service by hand - see README.
+services:
+  - type: web
+    name: food-delivery-analysis
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python run_pipeline.py
+    startCommand: gunicorn backend.app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 120
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: MPLBACKEND
+        value: Agg

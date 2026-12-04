@@ -1,0 +1,23 @@
+================================================================
+FOOD DELIVERY DATA ANALYSIS - DATA CLEANING REPORT
+================================================================
+Dataset            : food_delivery_analysis_dataset.csv
+Note               : Synthetic practice dataset created for a college mini-project. It does not contain real customer data.
+Date range         : 2026-01-01 to 2026-11-30
+
+Original records   : 1000
+Missing values (original data):
+   - restaurant_rating: 35
+Duplicates removed : 0 (order_id: 0, business key: 0)
+Unusable rows      : 0
+Text standardised  : 0 values changed
+Missing ratings    : 35 kept as NULL (not imputed)
+Outliers detected (IQR):
+   - order_amount: 38 (3.8%)  valid range -25.15 .. 357.37
+   - delivery_time_minutes: 3 (0.3%)  valid range 4.5 .. 64.5
+   Handling: flagged and retained (valid business values)
+Records cleaned    : 76 value-level fixes/flags
+Records removed    : 0
+Final records      : 1000
+Validation passed  : True
+================================================================

@@ -1,0 +1,1001 @@
+order_id,order_date,customer_id,restaurant_name,cuisine_type,customer_orders,restaurant_rating,delivery_time_minutes,order_amount,city,rating_available,is_amount_outlier,is_delivery_outlier,order_month,weekday,delivery_category,cuisine_code,city_code,restaurant_code
+50001,2026-09-27,1086,Chinatown Kitchen,Chinese,9,4.2,31,121.31,Bengaluru,1,0,0,2026-09,Sunday,Standard,2,0,6
+50002,2026-08-08,1060,Dessert Lab,Desserts,7,4.0,36,113.18,Coimbatore,1,0,0,2026-08,Saturday,Standard,3,2,8
+50003,2026-08-16,1101,Cheese Crust,Pizza,6,3.4,26,104.03,Chennai,1,0,0,2026-08,Sunday,Fast,7,1,5
+50004,2026-07-30,1244,Royal Biryani,Biryani,6,2.9,43,151.21,Bengaluru,1,0,0,2026-07,Thursday,Standard,0,0,22
+50005,2026-10-25,1234,Dosa Corner,South Indian,15,3.9,27,182.11,Coimbatore,1,0,0,2026-10,Sunday,Fast,8,2,9
+50006,2026-01-01,1012,Dosa Corner,South Indian,4,4.0,17,128.42,Chennai,1,0,0,2026-01,Thursday,Fast,8,1,9
+50007,2026-01-23,1239,Idli House,South Indian,8,4.0,41,331.68,Chennai,1,0,0,2026-01,Friday,Standard,8,1,13
+50008,2026-10-11,1049,Taco Fiesta,Mexican,14,4.6,40,122.86,Hyderabad,1,0,0,2026-10,Sunday,Standard,5,3,27
+50009,2026-07-07,1042,Dum House,Biryani,7,4.7,46,183.45,Chennai,1,0,0,2026-07,Tuesday,Slow,0,1,11
+50010,2026-01-18,1166,Oven Story,Pizza,5,3.9,14,110.24,Hyderabad,1,0,0,2026-01,Sunday,Fast,7,3,17
+50011,2026-02-18,1082,Dosa Corner,South Indian,8,3.9,29,121.16,Coimbatore,1,0,0,2026-02,Wednesday,Fast,8,2,9
+50012,2026-02-16,1173,Dessert Lab,Desserts,10,4.4,31,157.77,Coimbatore,1,0,0,2026-02,Monday,Standard,3,2,8
+50013,2026-04-25,1035,Burger Box,Burgers,5,4.3,52,112.77,Bengaluru,1,0,0,2026-04,Saturday,Slow,1,0,3
+50014,2026-02-08,1158,Spice Route,North Indian,8,3.7,32,170.76,Chennai,1,0,0,2026-02,Sunday,Standard,6,1,24
+50015,2026-08-05,1216,Spice Route,North Indian,10,4.4,21,199.96,Chennai,1,0,0,2026-08,Wednesday,Fast,6,1,24
+50016,2026-07-29,1234,Delhi Darbar,North Indian,6,3.9,37,268.28,Chennai,1,0,0,2026-07,Wednesday,Standard,6,1,7
+50017,2026-09-19,1158,Punjabi Tadka,North Indian,9,3.9,47,100.89,Hyderabad,1,0,0,2026-09,Saturday,Slow,6,3,20
+50018,2026-07-30,1206,Biryani Hub,Biryani,13,4.3,47,176.89,Coimbatore,1,0,0,2026-07,Thursday,Slow,0,2,2
+50019,2026-02-22,1134,Dragon Bowl,Chinese,5,3.8,40,159.51,Coimbatore,1,0,0,2026-02,Sunday,Standard,2,2,10
+50020,2026-10-08,1067,Spice Route,North Indian,11,4.1,37,71.4,Chennai,1,0,0,2026-10,Thursday,Standard,6,1,24
+50021,2026-11-17,1080,Dum House,Biryani,10,4.2,13,98.7,Coimbatore,1,0,0,2026-11,Tuesday,Fast,0,2,11
+50022,2026-05-13,1007,Idli House,South Indian,12,4.5,36,203.11,Chennai,1,0,0,2026-05,Wednesday,Standard,8,1,13
+50023,2026-09-21,1180,Punjabi Tadka,North Indian,10,4.5,36,89.24,Chennai,1,0,0,2026-09,Monday,Standard,6,1,20
+50024,2026-10-22,1014,Chinatown Kitchen,Chinese,11,4.2,32,158.69,Chennai,1,0,0,2026-10,Thursday,Standard,2,1,6
+50025,2026-04-21,1073,Little Italy,Italian,6,2.3,41,63.11,Bengaluru,1,0,0,2026-04,Tuesday,Standard,4,0,15
+50026,2026-02-12,1143,Burger Box,Burgers,8,4.2,32,156.6,Coimbatore,1,0,0,2026-02,Thursday,Standard,1,2,3
+50027,2026-08-26,1149,Delhi Darbar,North Indian,10,4.3,30,65.1,Coimbatore,1,0,0,2026-08,Wednesday,Fast,6,2,7
+50028,2026-09-04,1163,Little Italy,Italian,7,4.4,44,124.95,Bengaluru,1,0,0,2026-09,Friday,Standard,4,0,15
+50029,2026-01-04,1066,Royal Biryani,Biryani,8,3.4,32,134.7,Hyderabad,1,0,0,2026-01,Sunday,Standard,0,3,22
+50030,2026-11-08,1091,Madras Meals,South Indian,10,2.6,37,173.36,Bengaluru,1,0,0,2026-11,Sunday,Standard,8,0,16
+50031,2026-06-22,1130,Royal Biryani,Biryani,8,4.5,45,146.4,Coimbatore,1,0,0,2026-06,Monday,Standard,0,2,22
+50032,2026-07-12,1163,Punjabi Tadka,North Indian,11,3.2,24,94.05,Bengaluru,1,0,0,2026-07,Sunday,Fast,6,0,20
+50033,2026-01-03,1210,Idli House,South Indian,11,4.8,25,94.85,Hyderabad,1,0,0,2026-01,Saturday,Fast,8,3,13
+50034,2026-10-05,1206,Thai Orchid,Thai,11,3.6,48,79.33,Coimbatore,1,0,0,2026-10,Monday,Slow,9,2,28
+50035,2026-02-25,1020,Sugar Cloud,Desserts,6,,28,179.99,Coimbatore,0,0,0,2026-02,Wednesday,Fast,3,2,25
+50036,2026-10-01,1210,Grill Station,Burgers,11,4.2,41,176.45,Chennai,1,0,0,2026-10,Thursday,Standard,1,1,12
+50037,2026-06-25,1010,Spice Route,North Indian,13,4.4,16,221.68,Hyderabad,1,0,0,2026-06,Thursday,Fast,6,3,24
+50038,2026-04-26,1025,Idli House,South Indian,4,4.4,12,130.97,Chennai,1,0,0,2026-04,Sunday,Fast,8,1,13
+50039,2026-03-25,1194,Pizza Town,Pizza,7,4.3,38,75.15,Chennai,1,0,0,2026-03,Wednesday,Standard,7,1,19
+50040,2026-06-08,1025,Little Italy,Italian,13,3.5,33,142.28,Coimbatore,1,0,0,2026-06,Monday,Standard,4,2,15
+50041,2026-10-13,1054,Idli House,South Indian,3,3.0,40,164.84,Bengaluru,1,0,0,2026-10,Tuesday,Standard,8,0,13
+50042,2026-03-21,1033,Little Italy,Italian,5,3.7,53,97.11,Coimbatore,1,0,0,2026-03,Saturday,Slow,4,2,15
+50043,2026-03-07,1164,Idli House,South Indian,11,3.3,24,101.35,Bengaluru,1,0,0,2026-03,Saturday,Fast,8,0,13
+50044,2026-07-28,1095,Lemongrass,Thai,6,4.3,34,200.92,Bengaluru,1,0,0,2026-07,Tuesday,Standard,9,0,14
+50045,2026-01-10,1014,Delhi Darbar,North Indian,8,4.6,49,171.62,Coimbatore,1,0,0,2026-01,Saturday,Slow,6,2,7
+50046,2026-07-18,1065,Royal Biryani,Biryani,9,4.1,25,273.09,Coimbatore,1,0,0,2026-07,Saturday,Fast,0,2,22
+50047,2026-02-28,1110,Delhi Darbar,North Indian,7,4.0,28,356.01,Coimbatore,1,0,0,2026-02,Saturday,Fast,6,2,7
+50048,2026-08-22,1080,Royal Biryani,Biryani,12,3.8,18,83.41,Hyderabad,1,0,0,2026-08,Saturday,Fast,0,3,22
+50049,2026-11-03,1054,Biryani Hub,Biryani,11,4.6,58,135.84,Bengaluru,1,0,0,2026-11,Tuesday,Slow,0,0,2
+50050,2026-09-01,1238,Delhi Darbar,North Indian,10,2.8,12,173.41,Hyderabad,1,0,0,2026-09,Tuesday,Fast,6,3,7
+50051,2026-02-23,1125,Sugar Cloud,Desserts,12,3.2,42,193.18,Chennai,1,0,0,2026-02,Monday,Standard,3,1,25
+50052,2026-01-09,1180,Big Bite,Burgers,9,5.0,21,259.08,Chennai,1,0,0,2026-01,Friday,Fast,1,1,1
+50053,2026-04-11,1131,Thai Orchid,Thai,8,3.2,23,227.67,Chennai,1,0,0,2026-04,Saturday,Fast,9,1,28
+50054,2026-10-22,1227,Burrito Bay,Mexican,9,4.3,45,273.77,Coimbatore,1,0,0,2026-10,Thursday,Standard,5,2,4
+50055,2026-07-22,1169,Royal Biryani,Biryani,5,4.5,29,168.61,Hyderabad,1,0,0,2026-07,Wednesday,Fast,0,3,22
+50056,2026-06-02,1134,Thai Orchid,Thai,11,2.7,41,123.62,Chennai,1,0,0,2026-06,Tuesday,Standard,9,1,28
+50057,2026-04-20,1025,Idli House,South Indian,9,2.9,50,394.45,Chennai,1,1,0,2026-04,Monday,Slow,8,1,13
+50058,2026-11-18,1141,Delhi Darbar,North Indian,8,4.8,36,175.74,Chennai,1,0,0,2026-11,Wednesday,Standard,6,1,7
+50059,2026-09-23,1117,Idli House,South Indian,12,3.4,45,147.11,Coimbatore,1,0,0,2026-09,Wednesday,Standard,8,2,13
+50060,2026-06-01,1226,Chinatown Kitchen,Chinese,9,3.4,35,101.24,Chennai,1,0,0,2026-06,Monday,Standard,2,1,6
+50061,2026-03-24,1136,Chinatown Kitchen,Chinese,8,3.7,35,176.22,Chennai,1,0,0,2026-03,Tuesday,Standard,2,1,6
+50062,2026-05-14,1149,Spice Route,North Indian,13,3.4,28,257.76,Bengaluru,1,0,0,2026-05,Thursday,Fast,6,0,24
+50063,2026-11-22,1226,Burger Box,Burgers,12,4.3,53,130.95,Coimbatore,1,0,0,2026-11,Sunday,Slow,1,2,3
+50064,2026-06-09,1196,Wok Express,Chinese,14,3.2,41,154.47,Bengaluru,1,0,0,2026-06,Tuesday,Standard,2,0,29
+50065,2026-02-08,1025,Delhi Darbar,North Indian,12,2.7,39,183.48,Coimbatore,1,0,0,2026-02,Sunday,Standard,6,2,7
+50066,2026-06-25,1079,Biryani Hub,Biryani,11,4.8,44,202.85,Bengaluru,1,0,0,2026-06,Thursday,Standard,0,0,2
+50067,2026-01-13,1068,Dosa Corner,South Indian,11,3.3,29,145.92,Chennai,1,0,0,2026-01,Tuesday,Fast,8,1,9
+50068,2026-11-11,1173,Grill Station,Burgers,11,,43,137.4,Hyderabad,0,0,0,2026-11,Wednesday,Standard,1,3,12
+50069,2026-03-08,1188,Dosa Corner,South Indian,3,4.5,52,130.34,Bengaluru,1,0,0,2026-03,Sunday,Slow,8,0,9
+50070,2026-09-05,1012,Sweet Treats,Desserts,16,4.0,20,99.69,Chennai,1,0,0,2026-09,Saturday,Fast,3,1,26
+50071,2026-02-10,1032,Grill Station,Burgers,11,4.7,39,115.98,Chennai,1,0,0,2026-02,Tuesday,Standard,1,1,12
+50072,2026-07-03,1128,Delhi Darbar,North Indian,6,4.5,35,114.59,Chennai,1,0,0,2026-07,Friday,Standard,6,1,7
+50073,2026-02-04,1096,Madras Meals,South Indian,10,3.7,31,81.94,Bengaluru,1,0,0,2026-02,Wednesday,Standard,8,0,16
+50074,2026-10-17,1092,Big Bite,Burgers,10,4.7,23,256.42,Coimbatore,1,0,0,2026-10,Saturday,Fast,1,2,1
+50075,2026-03-17,1141,Cheese Crust,Pizza,9,4.1,45,192.83,Coimbatore,1,0,0,2026-03,Tuesday,Standard,7,2,5
+50076,2026-03-11,1031,Oven Story,Pizza,9,3.6,36,174.86,Chennai,1,0,0,2026-03,Wednesday,Standard,7,1,17
+50077,2026-08-22,1078,Grill Station,Burgers,12,4.2,32,295.02,Hyderabad,1,0,0,2026-08,Saturday,Standard,1,3,12
+50078,2026-01-11,1020,Madras Meals,South Indian,8,3.1,41,226.56,Hyderabad,1,0,0,2026-01,Sunday,Standard,8,3,16
+50079,2026-10-10,1146,Chinatown Kitchen,Chinese,10,4.5,33,114.97,Coimbatore,1,0,0,2026-10,Saturday,Standard,2,2,6
+50080,2026-10-31,1221,Idli House,South Indian,8,4.5,29,278.11,Coimbatore,1,0,0,2026-10,Saturday,Fast,8,2,13
+50081,2026-01-24,1060,Taco Fiesta,Mexican,4,4.1,35,254.05,Bengaluru,1,0,0,2026-01,Saturday,Standard,5,0,27
+50082,2026-10-01,1191,Biryani Hub,Biryani,11,2.8,36,99.18,Bengaluru,1,0,0,2026-10,Thursday,Standard,0,0,2
+50083,2026-01-27,1134,Dragon Bowl,Chinese,8,4.8,16,246.23,Coimbatore,1,0,0,2026-01,Tuesday,Fast,2,2,10
+50084,2026-02-23,1160,Idli House,South Indian,7,4.3,30,132.92,Chennai,1,0,0,2026-02,Monday,Fast,8,1,13
+50085,2026-02-24,1093,Spice Route,North Indian,12,4.0,21,256.91,Bengaluru,1,0,0,2026-02,Tuesday,Fast,6,0,24
+50086,2026-08-21,1043,Chinatown Kitchen,Chinese,5,3.9,17,140.88,Chennai,1,0,0,2026-08,Friday,Fast,2,1,6
+50087,2026-10-04,1130,Oven Story,Pizza,5,3.7,39,129.02,Chennai,1,0,0,2026-10,Sunday,Standard,7,1,17
+50088,2026-04-30,1060,Biryani Hub,Biryani,6,3.8,29,135.15,Bengaluru,1,0,0,2026-04,Thursday,Fast,0,0,2
+50089,2026-08-13,1151,Burrito Bay,Mexican,9,4.5,44,105.9,Coimbatore,1,0,0,2026-08,Thursday,Standard,5,2,4
+50090,2026-02-27,1211,Pasta Point,Italian,11,3.7,16,84.25,Hyderabad,1,0,0,2026-02,Friday,Fast,4,3,18
+50091,2026-09-12,1031,Dosa Corner,South Indian,13,3.8,33,53.27,Coimbatore,1,0,0,2026-09,Saturday,Standard,8,2,9
+50092,2026-06-25,1243,Oven Story,Pizza,10,3.9,28,102.04,Hyderabad,1,0,0,2026-06,Thursday,Fast,7,3,17
+50093,2026-02-23,1005,Pizza Town,Pizza,4,,18,535.81,Coimbatore,0,1,0,2026-02,Monday,Fast,7,2,19
+50094,2026-05-26,1211,Biryani Hub,Biryani,9,3.6,36,203.41,Bengaluru,1,0,0,2026-05,Tuesday,Standard,0,0,2
+50095,2026-09-16,1162,Big Bite,Burgers,8,3.9,19,379.52,Chennai,1,1,0,2026-09,Wednesday,Fast,1,1,1
+50096,2026-06-01,1010,Pasta Point,Italian,11,4.2,36,142.14,Chennai,1,0,0,2026-06,Monday,Standard,4,1,18
+50097,2026-09-19,1089,Dum House,Biryani,8,3.4,43,132.85,Coimbatore,1,0,0,2026-09,Saturday,Standard,0,2,11
+50098,2026-01-19,1130,Dragon Bowl,Chinese,11,3.9,37,355.12,Bengaluru,1,0,0,2026-01,Monday,Standard,2,0,10
+50099,2026-06-20,1126,Dosa Corner,South Indian,10,5.0,40,194.24,Chennai,1,0,0,2026-06,Saturday,Standard,8,1,9
+50100,2026-07-16,1011,Idli House,South Indian,5,,46,106.71,Coimbatore,0,0,0,2026-07,Thursday,Slow,8,2,13
+50101,2026-03-14,1178,Idli House,South Indian,7,3.4,36,218.07,Chennai,1,0,0,2026-03,Saturday,Standard,8,1,13
+50102,2026-10-30,1159,Biryani Hub,Biryani,10,3.3,28,287.98,Chennai,1,0,0,2026-10,Friday,Fast,0,1,2
+50103,2026-03-26,1056,Punjabi Tadka,North Indian,12,3.2,28,86.27,Bengaluru,1,0,0,2026-03,Thursday,Fast,6,0,20
+50104,2026-10-11,1207,Little Italy,Italian,12,5.0,28,202.17,Hyderabad,1,0,0,2026-10,Sunday,Fast,4,3,15
+50105,2026-10-29,1201,Thai Orchid,Thai,4,4.7,24,88.87,Chennai,1,0,0,2026-10,Thursday,Fast,9,1,28
+50106,2026-05-12,1215,Spice Route,North Indian,8,3.2,42,281.05,Coimbatore,1,0,0,2026-05,Tuesday,Standard,6,2,24
+50107,2026-04-30,1083,Wok Express,Chinese,11,4.1,39,181.96,Hyderabad,1,0,0,2026-04,Thursday,Standard,2,3,29
+50108,2026-08-04,1137,Oven Story,Pizza,11,4.8,17,217.75,Bengaluru,1,0,0,2026-08,Tuesday,Fast,7,0,17
+50109,2026-05-16,1099,Delhi Darbar,North Indian,12,4.0,26,148.73,Bengaluru,1,0,0,2026-05,Saturday,Fast,6,0,7
+50110,2026-04-26,1149,Madras Meals,South Indian,6,3.7,25,73.57,Chennai,1,0,0,2026-04,Sunday,Fast,8,1,16
+50111,2026-03-02,1073,Delhi Darbar,North Indian,6,5.0,37,134.47,Coimbatore,1,0,0,2026-03,Monday,Standard,6,2,7
+50112,2026-01-17,1156,Madras Meals,South Indian,11,2.8,47,249.24,Coimbatore,1,0,0,2026-01,Saturday,Slow,8,2,16
+50113,2026-02-03,1190,Thai Orchid,Thai,11,5.0,38,402.27,Coimbatore,1,1,0,2026-02,Tuesday,Standard,9,2,28
+50114,2026-01-20,1238,Burger Box,Burgers,10,4.0,27,186.24,Bengaluru,1,0,0,2026-01,Tuesday,Fast,1,0,3
+50115,2026-07-27,1115,Biryani Hub,Biryani,6,4.8,33,120.44,Coimbatore,1,0,0,2026-07,Monday,Standard,0,2,2
+50116,2026-06-11,1007,Taco Fiesta,Mexican,13,3.2,20,208.74,Chennai,1,0,0,2026-06,Thursday,Fast,5,1,27
+50117,2026-10-26,1080,Grill Station,Burgers,7,3.5,21,239.36,Hyderabad,1,0,0,2026-10,Monday,Fast,1,3,12
+50118,2026-01-10,1144,Spice Route,North Indian,11,3.3,42,174.12,Coimbatore,1,0,0,2026-01,Saturday,Standard,6,2,24
+50119,2026-04-04,1097,Taco Fiesta,Mexican,7,3.9,48,169.36,Hyderabad,1,0,0,2026-04,Saturday,Slow,5,3,27
+50120,2026-04-17,1004,Royal Biryani,Biryani,17,4.2,29,180.57,Coimbatore,1,0,0,2026-04,Friday,Fast,0,2,22
+50121,2026-04-15,1004,Burger Box,Burgers,12,4.7,34,167.27,Chennai,1,0,0,2026-04,Wednesday,Standard,1,1,3
+50122,2026-03-12,1103,Taco Fiesta,Mexican,7,2.9,41,187.54,Coimbatore,1,0,0,2026-03,Thursday,Standard,5,2,27
+50123,2026-03-25,1040,Spice Route,North Indian,5,4.1,17,373.31,Coimbatore,1,1,0,2026-03,Wednesday,Fast,6,2,24
+50124,2026-07-28,1017,Madras Meals,South Indian,12,4.6,26,65.69,Chennai,1,0,0,2026-07,Tuesday,Fast,8,1,16
+50125,2026-09-16,1101,Punjabi Tadka,North Indian,8,4.7,54,147.33,Coimbatore,1,0,0,2026-09,Wednesday,Slow,6,2,20
+50126,2026-08-27,1103,Wok Express,Chinese,9,3.7,24,107.82,Coimbatore,1,0,0,2026-08,Thursday,Fast,2,2,29
+50127,2026-10-29,1124,Burger Box,Burgers,9,3.7,30,279.04,Bengaluru,1,0,0,2026-10,Thursday,Fast,1,0,3
+50128,2026-08-20,1052,Salsa Kitchen,Mexican,8,3.9,28,153.95,Chennai,1,0,0,2026-08,Thursday,Fast,5,1,23
+50129,2026-10-09,1221,Madras Meals,South Indian,12,4.1,16,211.0,Coimbatore,1,0,0,2026-10,Friday,Fast,8,2,16
+50130,2026-07-25,1052,Roma Cafe,Italian,14,4.8,35,311.78,Chennai,1,0,0,2026-07,Saturday,Standard,4,1,21
+50131,2026-09-21,1164,Chinatown Kitchen,Chinese,10,3.2,34,100.84,Coimbatore,1,0,0,2026-09,Monday,Standard,2,2,6
+50132,2026-11-07,1124,Delhi Darbar,North Indian,12,3.5,36,129.36,Chennai,1,0,0,2026-11,Saturday,Standard,6,1,7
+50133,2026-07-04,1166,Idli House,South Indian,12,3.1,35,297.63,Chennai,1,0,0,2026-07,Saturday,Standard,8,1,13
+50134,2026-04-24,1231,Dragon Bowl,Chinese,12,4.3,29,99.04,Chennai,1,0,0,2026-04,Friday,Fast,2,1,10
+50135,2026-03-20,1178,Thai Orchid,Thai,8,4.7,29,131.34,Chennai,1,0,0,2026-03,Friday,Fast,9,1,28
+50136,2026-10-28,1063,Dragon Bowl,Chinese,3,3.1,29,79.83,Coimbatore,1,0,0,2026-10,Wednesday,Fast,2,2,10
+50137,2026-02-19,1229,Pasta Point,Italian,6,4.1,24,302.93,Hyderabad,1,0,0,2026-02,Thursday,Fast,4,3,18
+50138,2026-11-16,1116,Cheese Crust,Pizza,9,4.7,26,126.27,Coimbatore,1,0,0,2026-11,Monday,Fast,7,2,5
+50139,2026-04-05,1191,Chinatown Kitchen,Chinese,14,4.5,24,192.1,Coimbatore,1,0,0,2026-04,Sunday,Fast,2,2,6
+50140,2026-09-15,1062,Sweet Treats,Desserts,11,,40,222.34,Hyderabad,0,0,0,2026-09,Tuesday,Standard,3,3,26
+50141,2026-03-03,1227,Sugar Cloud,Desserts,8,3.2,37,114.27,Hyderabad,1,0,0,2026-03,Tuesday,Standard,3,3,25
+50142,2026-05-22,1007,Delhi Darbar,North Indian,5,4.5,34,69.63,Hyderabad,1,0,0,2026-05,Friday,Standard,6,3,7
+50143,2026-11-26,1155,Pasta Point,Italian,13,3.9,53,148.6,Chennai,1,0,0,2026-11,Thursday,Slow,4,1,18
+50144,2026-08-10,1092,Spice Route,North Indian,10,,25,147.51,Bengaluru,0,0,0,2026-08,Monday,Fast,6,0,24
+50145,2026-04-21,1214,Punjabi Tadka,North Indian,11,4.3,45,159.62,Bengaluru,1,0,0,2026-04,Tuesday,Standard,6,0,20
+50146,2026-04-14,1014,Madras Meals,South Indian,12,3.5,33,160.01,Bengaluru,1,0,0,2026-04,Tuesday,Standard,8,0,16
+50147,2026-01-15,1199,Dum House,Biryani,5,4.2,38,131.05,Coimbatore,1,0,0,2026-01,Thursday,Standard,0,2,11
+50148,2026-09-27,1229,Roma Cafe,Italian,6,4.5,41,128.78,Chennai,1,0,0,2026-09,Sunday,Standard,4,1,21
+50149,2026-06-08,1086,Madras Meals,South Indian,5,3.7,31,187.54,Hyderabad,1,0,0,2026-06,Monday,Standard,8,3,16
+50150,2026-06-06,1133,Punjabi Tadka,North Indian,9,4.1,23,113.21,Coimbatore,1,0,0,2026-06,Saturday,Fast,6,2,20
+50151,2026-01-27,1183,Bangkok Bites,Thai,10,3.1,25,157.13,Coimbatore,1,0,0,2026-01,Tuesday,Fast,9,2,0
+50152,2026-03-26,1130,Punjabi Tadka,North Indian,3,4.4,13,127.32,Coimbatore,1,0,0,2026-03,Thursday,Fast,6,2,20
+50153,2026-01-09,1062,Dosa Corner,South Indian,12,4.0,42,187.36,Coimbatore,1,0,0,2026-01,Friday,Standard,8,2,9
+50154,2026-10-03,1219,Little Italy,Italian,7,4.6,40,270.12,Chennai,1,0,0,2026-10,Saturday,Standard,4,1,15
+50155,2026-08-15,1149,Sugar Cloud,Desserts,10,4.3,50,275.12,Chennai,1,0,0,2026-08,Saturday,Slow,3,1,25
+50156,2026-07-05,1246,Delhi Darbar,North Indian,15,3.7,38,293.0,Hyderabad,1,0,0,2026-07,Sunday,Standard,6,3,7
+50157,2026-03-20,1230,Pizza Town,Pizza,12,,41,141.13,Coimbatore,0,0,0,2026-03,Friday,Standard,7,2,19
+50158,2026-08-04,1079,Pizza Town,Pizza,9,3.3,33,146.57,Coimbatore,1,0,0,2026-08,Tuesday,Standard,7,2,19
+50159,2026-02-26,1149,Delhi Darbar,North Indian,9,3.7,39,92.66,Bengaluru,1,0,0,2026-02,Thursday,Standard,6,0,7
+50160,2026-05-24,1138,Cheese Crust,Pizza,12,4.6,45,140.59,Coimbatore,1,0,0,2026-05,Sunday,Standard,7,2,5
+50161,2026-11-27,1215,Chinatown Kitchen,Chinese,13,2.9,36,142.87,Chennai,1,0,0,2026-11,Friday,Standard,2,1,6
+50162,2026-03-08,1058,Biryani Hub,Biryani,14,3.3,31,124.25,Coimbatore,1,0,0,2026-03,Sunday,Standard,0,2,2
+50163,2026-10-02,1120,Biryani Hub,Biryani,10,4.6,34,123.99,Chennai,1,0,0,2026-10,Friday,Standard,0,1,2
+50164,2026-04-15,1167,Royal Biryani,Biryani,12,4.9,44,76.4,Chennai,1,0,0,2026-04,Wednesday,Standard,0,1,22
+50165,2026-07-07,1133,Madras Meals,South Indian,6,3.4,31,89.67,Bengaluru,1,0,0,2026-07,Tuesday,Standard,8,0,16
+50166,2026-06-13,1065,Burger Box,Burgers,11,3.3,43,167.34,Hyderabad,1,0,0,2026-06,Saturday,Standard,1,3,3
+50167,2026-09-24,1013,Wok Express,Chinese,9,4.9,53,170.19,Bengaluru,1,0,0,2026-09,Thursday,Slow,2,0,29
+50168,2026-02-20,1213,Spice Route,North Indian,10,3.9,43,203.85,Chennai,1,0,0,2026-02,Friday,Standard,6,1,24
+50169,2026-05-06,1218,Madras Meals,South Indian,7,3.4,43,145.98,Coimbatore,1,0,0,2026-05,Wednesday,Standard,8,2,16
+50170,2026-03-21,1242,Royal Biryani,Biryani,7,4.7,39,164.88,Chennai,1,0,0,2026-03,Saturday,Standard,0,1,22
+50171,2026-07-02,1237,Oven Story,Pizza,12,4.3,26,287.93,Coimbatore,1,0,0,2026-07,Thursday,Fast,7,2,17
+50172,2026-11-06,1213,Madras Meals,South Indian,12,4.5,27,160.16,Chennai,1,0,0,2026-11,Friday,Fast,8,1,16
+50173,2026-01-17,1181,Little Italy,Italian,8,3.5,25,123.42,Hyderabad,1,0,0,2026-01,Saturday,Fast,4,3,15
+50174,2026-06-19,1082,Punjabi Tadka,North Indian,10,4.2,40,95.97,Chennai,1,0,0,2026-06,Friday,Standard,6,1,20
+50175,2026-10-07,1229,Royal Biryani,Biryani,5,4.8,32,234.83,Chennai,1,0,0,2026-10,Wednesday,Standard,0,1,22
+50176,2026-10-31,1173,Spice Route,North Indian,14,4.4,34,76.21,Coimbatore,1,0,0,2026-10,Saturday,Standard,6,2,24
+50177,2026-08-02,1160,Oven Story,Pizza,6,4.6,38,112.47,Chennai,1,0,0,2026-08,Sunday,Standard,7,1,17
+50178,2026-07-17,1164,Wok Express,Chinese,6,4.9,26,198.02,Bengaluru,1,0,0,2026-07,Friday,Fast,2,0,29
+50179,2026-01-07,1209,Thai Orchid,Thai,8,4.3,29,69.55,Hyderabad,1,0,0,2026-01,Wednesday,Fast,9,3,28
+50180,2026-01-11,1227,Idli House,South Indian,9,3.6,39,124.4,Chennai,1,0,0,2026-01,Sunday,Standard,8,1,13
+50181,2026-01-12,1241,Wok Express,Chinese,7,4.6,31,173.84,Coimbatore,1,0,0,2026-01,Monday,Standard,2,2,29
+50182,2026-04-20,1188,Dosa Corner,South Indian,12,3.3,34,138.03,Hyderabad,1,0,0,2026-04,Monday,Standard,8,3,9
+50183,2026-05-13,1139,Bangkok Bites,Thai,9,3.9,24,105.4,Bengaluru,1,0,0,2026-05,Wednesday,Fast,9,0,0
+50184,2026-05-08,1191,Taco Fiesta,Mexican,11,4.4,32,125.58,Hyderabad,1,0,0,2026-05,Friday,Standard,5,3,27
+50185,2026-05-28,1149,Delhi Darbar,North Indian,6,1.9,51,236.9,Chennai,1,0,0,2026-05,Thursday,Slow,6,1,7
+50186,2026-02-23,1052,Royal Biryani,Biryani,8,4.2,32,373.95,Chennai,1,1,0,2026-02,Monday,Standard,0,1,22
+50187,2026-11-07,1183,Burger Box,Burgers,7,4.2,23,174.65,Chennai,1,0,0,2026-11,Saturday,Fast,1,1,3
+50188,2026-03-20,1117,Royal Biryani,Biryani,8,3.3,46,67.04,Chennai,1,0,0,2026-03,Friday,Slow,0,1,22
+50189,2026-04-07,1026,Royal Biryani,Biryani,9,4.2,41,211.8,Bengaluru,1,0,0,2026-04,Tuesday,Standard,0,0,22
+50190,2026-09-06,1196,Punjabi Tadka,North Indian,12,4.1,36,137.23,Chennai,1,0,0,2026-09,Sunday,Standard,6,1,20
+50191,2026-05-07,1034,Dosa Corner,South Indian,10,4.0,23,100.19,Coimbatore,1,0,0,2026-05,Thursday,Fast,8,2,9
+50192,2026-01-30,1052,Salsa Kitchen,Mexican,9,4.8,22,114.42,Chennai,1,0,0,2026-01,Friday,Fast,5,1,23
+50193,2026-01-24,1112,Thai Orchid,Thai,8,4.6,19,116.63,Bengaluru,1,0,0,2026-01,Saturday,Fast,9,0,28
+50194,2026-07-20,1082,Dum House,Biryani,7,4.4,40,86.93,Chennai,1,0,0,2026-07,Monday,Standard,0,1,11
+50195,2026-05-11,1232,Dragon Bowl,Chinese,6,3.3,44,159.43,Chennai,1,0,0,2026-05,Monday,Standard,2,1,10
+50196,2026-05-02,1227,Wok Express,Chinese,10,4.0,39,373.41,Bengaluru,1,1,0,2026-05,Saturday,Standard,2,0,29
+50197,2026-11-23,1233,Cheese Crust,Pizza,7,4.8,53,100.02,Chennai,1,0,0,2026-11,Monday,Slow,7,1,5
+50198,2026-05-30,1221,Taco Fiesta,Mexican,6,3.9,30,368.27,Coimbatore,1,1,0,2026-05,Saturday,Fast,5,2,27
+50199,2026-01-14,1180,Taco Fiesta,Mexican,4,5.0,31,180.13,Coimbatore,1,0,0,2026-01,Wednesday,Standard,5,2,27
+50200,2026-10-31,1157,Big Bite,Burgers,12,4.4,35,157.31,Hyderabad,1,0,0,2026-10,Saturday,Standard,1,3,1
+50201,2026-01-29,1166,Royal Biryani,Biryani,9,5.0,34,141.9,Bengaluru,1,0,0,2026-01,Thursday,Standard,0,0,22
+50202,2026-02-19,1042,Madras Meals,South Indian,10,3.3,41,114.12,Bengaluru,1,0,0,2026-02,Thursday,Standard,8,0,16
+50203,2026-08-28,1021,Idli House,South Indian,8,3.9,30,187.04,Hyderabad,1,0,0,2026-08,Friday,Fast,8,3,13
+50204,2026-10-10,1042,Burrito Bay,Mexican,6,4.0,20,207.45,Hyderabad,1,0,0,2026-10,Saturday,Fast,5,3,4
+50205,2026-06-05,1141,Royal Biryani,Biryani,10,4.4,18,55.07,Bengaluru,1,0,0,2026-06,Friday,Fast,0,0,22
+50206,2026-05-17,1113,Dosa Corner,South Indian,8,3.5,41,515.1,Coimbatore,1,1,0,2026-05,Sunday,Standard,8,2,9
+50207,2026-11-23,1105,Madras Meals,South Indian,6,3.0,31,72.61,Bengaluru,1,0,0,2026-11,Monday,Standard,8,0,16
+50208,2026-06-03,1192,Dum House,Biryani,10,4.2,24,129.66,Coimbatore,1,0,0,2026-06,Wednesday,Fast,0,2,11
+50209,2026-03-22,1017,Madras Meals,South Indian,8,3.8,30,51.87,Hyderabad,1,0,0,2026-03,Sunday,Fast,8,3,16
+50210,2026-03-28,1120,Dosa Corner,South Indian,3,3.7,56,145.39,Bengaluru,1,0,0,2026-03,Saturday,Slow,8,0,9
+50211,2026-09-21,1137,Biryani Hub,Biryani,7,3.5,25,133.27,Chennai,1,0,0,2026-09,Monday,Fast,0,1,2
+50212,2026-09-15,1169,Pizza Town,Pizza,7,4.1,41,130.29,Chennai,1,0,0,2026-09,Tuesday,Standard,7,1,19
+50213,2026-07-04,1129,Biryani Hub,Biryani,8,3.3,40,188.1,Chennai,1,0,0,2026-07,Saturday,Standard,0,1,2
+50214,2026-06-29,1130,Punjabi Tadka,North Indian,11,3.9,47,146.98,Chennai,1,0,0,2026-06,Monday,Slow,6,1,20
+50215,2026-07-05,1060,Oven Story,Pizza,14,3.5,33,208.99,Chennai,1,0,0,2026-07,Sunday,Standard,7,1,17
+50216,2026-05-03,1048,Punjabi Tadka,North Indian,9,3.6,18,93.99,Coimbatore,1,0,0,2026-05,Sunday,Fast,6,2,20
+50217,2026-04-06,1029,Dragon Bowl,Chinese,7,4.2,44,169.83,Chennai,1,0,0,2026-04,Monday,Standard,2,1,10
+50218,2026-04-03,1097,Pizza Town,Pizza,11,4.4,32,123.44,Bengaluru,1,0,0,2026-04,Friday,Standard,7,0,19
+50219,2026-01-03,1010,Royal Biryani,Biryani,11,3.8,49,138.84,Chennai,1,0,0,2026-01,Saturday,Slow,0,1,22
+50220,2026-01-02,1242,Grill Station,Burgers,7,4.6,42,185.24,Chennai,1,0,0,2026-01,Friday,Standard,1,1,12
+50221,2026-11-01,1058,Royal Biryani,Biryani,8,3.4,46,130.72,Coimbatore,1,0,0,2026-11,Sunday,Slow,0,2,22
+50222,2026-05-28,1188,Dum House,Biryani,11,3.0,60,156.44,Hyderabad,1,0,0,2026-05,Thursday,Slow,0,3,11
+50223,2026-10-12,1232,Idli House,South Indian,12,3.1,39,97.57,Coimbatore,1,0,0,2026-10,Monday,Standard,8,2,13
+50224,2026-05-25,1021,Wok Express,Chinese,11,3.3,48,268.53,Coimbatore,1,0,0,2026-05,Monday,Slow,2,2,29
+50225,2026-11-26,1028,Punjabi Tadka,North Indian,6,3.1,30,227.65,Coimbatore,1,0,0,2026-11,Thursday,Fast,6,2,20
+50226,2026-09-19,1203,Punjabi Tadka,North Indian,9,5.0,39,171.57,Chennai,1,0,0,2026-09,Saturday,Standard,6,1,20
+50227,2026-03-03,1247,Dessert Lab,Desserts,19,3.0,29,147.05,Coimbatore,1,0,0,2026-03,Tuesday,Fast,3,2,8
+50228,2026-08-14,1034,Chinatown Kitchen,Chinese,8,4.6,39,156.5,Chennai,1,0,0,2026-08,Friday,Standard,2,1,6
+50229,2026-01-31,1008,Taco Fiesta,Mexican,6,4.0,38,265.95,Coimbatore,1,0,0,2026-01,Saturday,Standard,5,2,27
+50230,2026-07-09,1187,Royal Biryani,Biryani,3,4.1,15,220.51,Bengaluru,1,0,0,2026-07,Thursday,Fast,0,0,22
+50231,2026-09-25,1214,Big Bite,Burgers,9,3.4,28,267.97,Bengaluru,1,0,0,2026-09,Friday,Fast,1,0,1
+50232,2026-01-12,1200,Pasta Point,Italian,7,4.2,36,140.63,Chennai,1,0,0,2026-01,Monday,Standard,4,1,18
+50233,2026-07-10,1177,Biryani Hub,Biryani,6,3.4,13,203.88,Bengaluru,1,0,0,2026-07,Friday,Fast,0,0,2
+50234,2026-01-25,1079,Roma Cafe,Italian,5,4.6,33,280.03,Chennai,1,0,0,2026-01,Sunday,Standard,4,1,21
+50235,2026-04-01,1145,Punjabi Tadka,North Indian,11,4.7,44,108.12,Chennai,1,0,0,2026-04,Wednesday,Standard,6,1,20
+50236,2026-03-29,1188,Pizza Town,Pizza,10,3.9,47,105.1,Chennai,1,0,0,2026-03,Sunday,Slow,7,1,19
+50237,2026-11-28,1087,Punjabi Tadka,North Indian,11,,26,185.65,Coimbatore,0,0,0,2026-11,Saturday,Fast,6,2,20
+50238,2026-10-01,1088,Madras Meals,South Indian,7,4.3,50,94.09,Chennai,1,0,0,2026-10,Thursday,Slow,8,1,16
+50239,2026-10-28,1173,Royal Biryani,Biryani,6,4.2,48,72.45,Bengaluru,1,0,0,2026-10,Wednesday,Slow,0,0,22
+50240,2026-04-21,1211,Spice Route,North Indian,9,4.7,13,278.27,Hyderabad,1,0,0,2026-04,Tuesday,Fast,6,3,24
+50241,2026-03-21,1069,Bangkok Bites,Thai,8,4.6,35,300.97,Chennai,1,0,0,2026-03,Saturday,Standard,9,1,0
+50242,2026-11-20,1160,Sugar Cloud,Desserts,5,4.0,36,96.45,Coimbatore,1,0,0,2026-11,Friday,Standard,3,2,25
+50243,2026-05-20,1172,Thai Orchid,Thai,9,3.7,49,86.11,Chennai,1,0,0,2026-05,Wednesday,Slow,9,1,28
+50244,2026-08-02,1193,Chinatown Kitchen,Chinese,5,4.5,37,122.25,Coimbatore,1,0,0,2026-08,Sunday,Standard,2,2,6
+50245,2026-01-18,1087,Dosa Corner,South Indian,9,3.9,50,288.23,Chennai,1,0,0,2026-01,Sunday,Slow,8,1,9
+50246,2026-02-23,1101,Bangkok Bites,Thai,7,4.1,26,136.34,Hyderabad,1,0,0,2026-02,Monday,Fast,9,3,0
+50247,2026-04-07,1008,Wok Express,Chinese,16,4.3,18,171.16,Coimbatore,1,0,0,2026-04,Tuesday,Fast,2,2,29
+50248,2026-10-10,1077,Sugar Cloud,Desserts,6,4.6,28,189.85,Bengaluru,1,0,0,2026-10,Saturday,Fast,3,0,25
+50249,2026-08-22,1200,Sugar Cloud,Desserts,7,4.2,50,177.37,Chennai,1,0,0,2026-08,Saturday,Slow,3,1,25
+50250,2026-08-28,1249,Salsa Kitchen,Mexican,6,3.6,43,321.29,Bengaluru,1,0,0,2026-08,Friday,Standard,5,0,23
+50251,2026-11-30,1087,Delhi Darbar,North Indian,6,5.0,57,118.63,Hyderabad,1,0,0,2026-11,Monday,Slow,6,3,7
+50252,2026-02-23,1043,Dragon Bowl,Chinese,10,5.0,20,156.65,Bengaluru,1,0,0,2026-02,Monday,Fast,2,0,10
+50253,2026-03-28,1129,Salsa Kitchen,Mexican,10,,44,182.11,Hyderabad,0,0,0,2026-03,Saturday,Standard,5,3,23
+50254,2026-09-18,1109,Punjabi Tadka,North Indian,9,3.4,42,160.45,Chennai,1,0,0,2026-09,Friday,Standard,6,1,20
+50255,2026-08-24,1179,Madras Meals,South Indian,10,3.5,33,94.77,Coimbatore,1,0,0,2026-08,Monday,Standard,8,2,16
+50256,2026-05-03,1152,Royal Biryani,Biryani,10,4.6,44,84.55,Bengaluru,1,0,0,2026-05,Sunday,Standard,0,0,22
+50257,2026-02-23,1227,Lemongrass,Thai,8,5.0,35,83.76,Coimbatore,1,0,0,2026-02,Monday,Standard,9,2,14
+50258,2026-08-04,1152,Oven Story,Pizza,8,3.7,39,227.42,Hyderabad,1,0,0,2026-08,Tuesday,Standard,7,3,17
+50259,2026-07-16,1017,Dum House,Biryani,7,4.1,43,113.39,Chennai,1,0,0,2026-07,Thursday,Standard,0,1,11
+50260,2026-02-08,1133,Madras Meals,South Indian,8,3.5,46,202.59,Chennai,1,0,0,2026-02,Sunday,Slow,8,1,16
+50261,2026-08-16,1148,Biryani Hub,Biryani,5,5.0,37,170.55,Chennai,1,0,0,2026-08,Sunday,Standard,0,1,2
+50262,2026-08-25,1021,Sweet Treats,Desserts,8,4.5,52,105.78,Hyderabad,1,0,0,2026-08,Tuesday,Slow,3,3,26
+50263,2026-05-12,1232,Idli House,South Indian,9,3.5,34,106.97,Hyderabad,1,0,0,2026-05,Tuesday,Standard,8,3,13
+50264,2026-11-26,1058,Little Italy,Italian,9,2.6,53,174.22,Coimbatore,1,0,0,2026-11,Thursday,Slow,4,2,15
+50265,2026-11-17,1159,Taco Fiesta,Mexican,8,4.7,23,169.86,Coimbatore,1,0,0,2026-11,Tuesday,Fast,5,2,27
+50266,2026-06-17,1110,Oven Story,Pizza,12,3.6,24,204.67,Bengaluru,1,0,0,2026-06,Wednesday,Fast,7,0,17
+50267,2026-02-06,1228,Cheese Crust,Pizza,6,4.5,25,133.5,Bengaluru,1,0,0,2026-02,Friday,Fast,7,0,5
+50268,2026-03-08,1139,Pizza Town,Pizza,2,4.2,44,112.05,Chennai,1,0,0,2026-03,Sunday,Standard,7,1,19
+50269,2026-04-21,1180,Wok Express,Chinese,7,2.8,26,172.34,Bengaluru,1,0,0,2026-04,Tuesday,Fast,2,0,29
+50270,2026-08-07,1143,Punjabi Tadka,North Indian,10,3.5,49,310.74,Coimbatore,1,0,0,2026-08,Friday,Slow,6,2,20
+50271,2026-07-28,1211,Big Bite,Burgers,6,3.8,29,70.49,Coimbatore,1,0,0,2026-07,Tuesday,Fast,1,2,1
+50272,2026-03-28,1135,Grill Station,Burgers,9,3.6,38,114.48,Chennai,1,0,0,2026-03,Saturday,Standard,1,1,12
+50273,2026-10-30,1243,Taco Fiesta,Mexican,11,4.1,40,213.94,Bengaluru,1,0,0,2026-10,Friday,Standard,5,0,27
+50274,2026-06-28,1028,Lemongrass,Thai,13,4.3,24,180.8,Bengaluru,1,0,0,2026-06,Sunday,Fast,9,0,14
+50275,2026-01-13,1051,Little Italy,Italian,6,5.0,20,215.35,Bengaluru,1,0,0,2026-01,Tuesday,Fast,4,0,15
+50276,2026-10-27,1235,Roma Cafe,Italian,5,4.3,37,135.19,Bengaluru,1,0,0,2026-10,Tuesday,Standard,4,0,21
+50277,2026-05-05,1186,Grill Station,Burgers,12,5.0,31,79.41,Coimbatore,1,0,0,2026-05,Tuesday,Standard,1,2,12
+50278,2026-08-21,1005,Royal Biryani,Biryani,9,3.7,41,347.99,Bengaluru,1,0,0,2026-08,Friday,Standard,0,0,22
+50279,2026-09-08,1005,Oven Story,Pizza,16,4.8,21,267.13,Coimbatore,1,0,0,2026-09,Tuesday,Fast,7,2,17
+50280,2026-05-06,1094,Burger Box,Burgers,6,3.8,30,162.25,Bengaluru,1,0,0,2026-05,Wednesday,Fast,1,0,3
+50281,2026-08-23,1246,Burrito Bay,Mexican,13,3.4,32,112.31,Coimbatore,1,0,0,2026-08,Sunday,Standard,5,2,4
+50282,2026-05-18,1096,Chinatown Kitchen,Chinese,6,3.4,12,131.53,Bengaluru,1,0,0,2026-05,Monday,Fast,2,0,6
+50283,2026-02-18,1008,Chinatown Kitchen,Chinese,6,2.3,44,181.83,Bengaluru,1,0,0,2026-02,Wednesday,Standard,2,0,6
+50284,2026-07-05,1064,Madras Meals,South Indian,11,,28,146.46,Bengaluru,0,0,0,2026-07,Sunday,Fast,8,0,16
+50285,2026-07-24,1138,Biryani Hub,Biryani,7,3.2,51,162.96,Bengaluru,1,0,0,2026-07,Friday,Slow,0,0,2
+50286,2026-03-19,1038,Dosa Corner,South Indian,12,4.9,29,338.51,Coimbatore,1,0,0,2026-03,Thursday,Fast,8,2,9
+50287,2026-07-13,1111,Little Italy,Italian,9,3.9,29,248.55,Bengaluru,1,0,0,2026-07,Monday,Fast,4,0,15
+50288,2026-04-13,1224,Dum House,Biryani,8,3.0,24,96.85,Coimbatore,1,0,0,2026-04,Monday,Fast,0,2,11
+50289,2026-04-15,1112,Spice Route,North Indian,10,3.3,45,169.8,Hyderabad,1,0,0,2026-04,Wednesday,Standard,6,3,24
+50290,2026-10-14,1220,Biryani Hub,Biryani,14,4.1,41,129.78,Bengaluru,1,0,0,2026-10,Wednesday,Standard,0,0,2
+50291,2026-11-20,1081,Madras Meals,South Indian,6,2.8,50,187.56,Chennai,1,0,0,2026-11,Friday,Slow,8,1,16
+50292,2026-07-30,1223,Dosa Corner,South Indian,6,4.4,34,159.41,Bengaluru,1,0,0,2026-07,Thursday,Standard,8,0,9
+50293,2026-09-07,1136,Grill Station,Burgers,16,3.0,34,623.57,Coimbatore,1,1,0,2026-09,Monday,Standard,1,2,12
+50294,2026-10-20,1104,Dragon Bowl,Chinese,5,3.5,17,198.97,Hyderabad,1,0,0,2026-10,Tuesday,Fast,2,3,10
+50295,2026-07-20,1153,Dosa Corner,South Indian,8,,30,154.41,Bengaluru,0,0,0,2026-07,Monday,Fast,8,0,9
+50296,2026-01-24,1073,Dum House,Biryani,12,,38,375.91,Chennai,0,1,0,2026-01,Saturday,Standard,0,1,11
+50297,2026-10-27,1194,Oven Story,Pizza,11,4.5,38,179.92,Coimbatore,1,0,0,2026-10,Tuesday,Standard,7,2,17
+50298,2026-03-24,1207,Spice Route,North Indian,11,3.2,52,82.81,Coimbatore,1,0,0,2026-03,Tuesday,Slow,6,2,24
+50299,2026-10-24,1178,Dum House,Biryani,19,3.8,17,155.09,Bengaluru,1,0,0,2026-10,Saturday,Fast,0,0,11
+50300,2026-06-28,1195,Madras Meals,South Indian,15,4.7,38,216.19,Bengaluru,1,0,0,2026-06,Sunday,Standard,8,0,16
+50301,2026-10-25,1049,Madras Meals,South Indian,7,3.8,32,203.98,Coimbatore,1,0,0,2026-10,Sunday,Standard,8,2,16
+50302,2026-07-25,1036,Royal Biryani,Biryani,8,4.2,37,257.84,Bengaluru,1,0,0,2026-07,Saturday,Standard,0,0,22
+50303,2026-02-09,1126,Biryani Hub,Biryani,8,4.1,37,175.77,Coimbatore,1,0,0,2026-02,Monday,Standard,0,2,2
+50304,2026-10-31,1068,Royal Biryani,Biryani,10,4.8,34,170.27,Chennai,1,0,0,2026-10,Saturday,Standard,0,1,22
+50305,2026-04-23,1078,Cheese Crust,Pizza,5,3.7,23,87.26,Chennai,1,0,0,2026-04,Thursday,Fast,7,1,5
+50306,2026-01-04,1105,Sweet Treats,Desserts,7,3.1,21,326.29,Chennai,1,0,0,2026-01,Sunday,Fast,3,1,26
+50307,2026-04-18,1169,Roma Cafe,Italian,11,3.4,31,142.95,Chennai,1,0,0,2026-04,Saturday,Standard,4,1,21
+50308,2026-11-12,1217,Wok Express,Chinese,11,4.1,20,105.55,Chennai,1,0,0,2026-11,Thursday,Fast,2,1,29
+50309,2026-04-24,1122,Big Bite,Burgers,5,3.0,33,535.16,Chennai,1,1,0,2026-04,Friday,Standard,1,1,1
+50310,2026-06-16,1119,Punjabi Tadka,North Indian,10,3.6,31,349.34,Hyderabad,1,0,0,2026-06,Tuesday,Standard,6,3,20
+50311,2026-09-18,1190,Dragon Bowl,Chinese,11,4.0,12,134.09,Chennai,1,0,0,2026-09,Friday,Fast,2,1,10
+50312,2026-04-16,1114,Idli House,South Indian,5,3.5,55,70.37,Chennai,1,0,0,2026-04,Thursday,Slow,8,1,13
+50313,2026-08-12,1010,Idli House,South Indian,12,4.2,37,118.71,Chennai,1,0,0,2026-08,Wednesday,Standard,8,1,13
+50314,2026-09-19,1149,Sugar Cloud,Desserts,9,4.5,12,333.82,Coimbatore,1,0,0,2026-09,Saturday,Fast,3,2,25
+50315,2026-09-08,1164,Big Bite,Burgers,8,4.3,36,177.6,Coimbatore,1,0,0,2026-09,Tuesday,Standard,1,2,1
+50316,2026-01-14,1140,Oven Story,Pizza,13,3.0,32,89.37,Chennai,1,0,0,2026-01,Wednesday,Standard,7,1,17
+50317,2026-07-17,1091,Chinatown Kitchen,Chinese,7,4.1,21,233.41,Bengaluru,1,0,0,2026-07,Friday,Fast,2,0,6
+50318,2026-05-06,1232,Delhi Darbar,North Indian,10,4.1,37,149.24,Bengaluru,1,0,0,2026-05,Wednesday,Standard,6,0,7
+50319,2026-07-25,1002,Madras Meals,South Indian,6,3.8,27,122.5,Coimbatore,1,0,0,2026-07,Saturday,Fast,8,2,16
+50320,2026-05-20,1118,Delhi Darbar,North Indian,9,4.2,36,126.75,Coimbatore,1,0,0,2026-05,Wednesday,Standard,6,2,7
+50321,2026-03-03,1013,Dum House,Biryani,9,4.2,29,295.27,Coimbatore,1,0,0,2026-03,Tuesday,Fast,0,2,11
+50322,2026-10-10,1181,Pizza Town,Pizza,7,3.9,25,209.76,Chennai,1,0,0,2026-10,Saturday,Fast,7,1,19
+50323,2026-02-23,1160,Biryani Hub,Biryani,7,3.3,36,84.04,Bengaluru,1,0,0,2026-02,Monday,Standard,0,0,2
+50324,2026-01-12,1095,Spice Route,North Indian,12,,18,193.49,Bengaluru,0,0,0,2026-01,Monday,Fast,6,0,24
+50325,2026-05-16,1144,Sweet Treats,Desserts,10,5.0,33,172.16,Bengaluru,1,0,0,2026-05,Saturday,Standard,3,0,26
+50326,2026-11-26,1032,Pizza Town,Pizza,14,,41,135.75,Chennai,0,0,0,2026-11,Thursday,Standard,7,1,19
+50327,2026-05-24,1032,Royal Biryani,Biryani,8,4.7,49,139.01,Hyderabad,1,0,0,2026-05,Sunday,Slow,0,3,22
+50328,2026-10-09,1124,Royal Biryani,Biryani,6,4.0,47,111.13,Coimbatore,1,0,0,2026-10,Friday,Slow,0,2,22
+50329,2026-05-16,1226,Chinatown Kitchen,Chinese,11,3.5,48,121.74,Chennai,1,0,0,2026-05,Saturday,Slow,2,1,6
+50330,2026-10-28,1011,Punjabi Tadka,North Indian,8,3.8,29,186.86,Coimbatore,1,0,0,2026-10,Wednesday,Fast,6,2,20
+50331,2026-08-09,1010,Wok Express,Chinese,10,4.0,24,144.76,Bengaluru,1,0,0,2026-08,Sunday,Fast,2,0,29
+50332,2026-07-28,1015,Cheese Crust,Pizza,11,4.4,42,209.67,Bengaluru,1,0,0,2026-07,Tuesday,Standard,7,0,5
+50333,2026-05-03,1017,Madras Meals,South Indian,8,5.0,31,115.21,Coimbatore,1,0,0,2026-05,Sunday,Standard,8,2,16
+50334,2026-04-26,1168,Idli House,South Indian,7,4.0,36,225.51,Chennai,1,0,0,2026-04,Sunday,Standard,8,1,13
+50335,2026-06-06,1146,Madras Meals,South Indian,9,3.2,43,296.34,Bengaluru,1,0,0,2026-06,Saturday,Standard,8,0,16
+50336,2026-09-27,1183,Madras Meals,South Indian,8,2.9,56,163.52,Hyderabad,1,0,0,2026-09,Sunday,Slow,8,3,16
+50337,2026-01-17,1201,Salsa Kitchen,Mexican,7,3.7,39,207.32,Chennai,1,0,0,2026-01,Saturday,Standard,5,1,23
+50338,2026-09-26,1153,Cheese Crust,Pizza,11,3.3,36,211.0,Bengaluru,1,0,0,2026-09,Saturday,Standard,7,0,5
+50339,2026-08-07,1232,Roma Cafe,Italian,10,4.4,23,130.85,Coimbatore,1,0,0,2026-08,Friday,Fast,4,2,21
+50340,2026-11-15,1059,Dosa Corner,South Indian,5,4.4,48,211.35,Bengaluru,1,0,0,2026-11,Sunday,Slow,8,0,9
+50341,2026-08-26,1078,Little Italy,Italian,10,3.9,38,59.1,Coimbatore,1,0,0,2026-08,Wednesday,Standard,4,2,15
+50342,2026-02-02,1124,Pasta Point,Italian,15,4.4,31,49.4,Coimbatore,1,0,0,2026-02,Monday,Standard,4,2,18
+50343,2026-10-12,1250,Punjabi Tadka,North Indian,6,4.0,29,141.42,Bengaluru,1,0,0,2026-10,Monday,Fast,6,0,20
+50344,2026-02-06,1217,Chinatown Kitchen,Chinese,12,5.0,30,218.12,Hyderabad,1,0,0,2026-02,Friday,Fast,2,3,6
+50345,2026-04-13,1114,Wok Express,Chinese,3,4.4,34,157.86,Chennai,1,0,0,2026-04,Monday,Standard,2,1,29
+50346,2026-07-30,1022,Royal Biryani,Biryani,5,4.6,21,229.44,Coimbatore,1,0,0,2026-07,Thursday,Fast,0,2,22
+50347,2026-10-07,1244,Dum House,Biryani,10,,48,95.51,Chennai,0,0,0,2026-10,Wednesday,Slow,0,1,11
+50348,2026-05-22,1158,Idli House,South Indian,3,3.2,46,244.03,Chennai,1,0,0,2026-05,Friday,Slow,8,1,13
+50349,2026-08-27,1212,Wok Express,Chinese,11,4.3,32,341.37,Bengaluru,1,0,0,2026-08,Thursday,Standard,2,0,29
+50350,2026-08-17,1213,Biryani Hub,Biryani,9,3.0,32,119.89,Chennai,1,0,0,2026-08,Monday,Standard,0,1,2
+50351,2026-05-13,1172,Roma Cafe,Italian,14,3.6,34,232.05,Bengaluru,1,0,0,2026-05,Wednesday,Standard,4,0,21
+50352,2026-05-05,1032,Salsa Kitchen,Mexican,7,4.8,35,165.71,Coimbatore,1,0,0,2026-05,Tuesday,Standard,5,2,23
+50353,2026-02-22,1179,Biryani Hub,Biryani,12,3.6,33,200.1,Hyderabad,1,0,0,2026-02,Sunday,Standard,0,3,2
+50354,2026-03-29,1174,Madras Meals,South Indian,8,3.2,46,341.06,Chennai,1,0,0,2026-03,Sunday,Slow,8,1,16
+50355,2026-04-08,1113,Madras Meals,South Indian,5,4.4,22,190.05,Chennai,1,0,0,2026-04,Wednesday,Fast,8,1,16
+50356,2026-04-05,1120,Royal Biryani,Biryani,5,5.0,29,231.37,Chennai,1,0,0,2026-04,Sunday,Fast,0,1,22
+50357,2026-07-07,1149,Madras Meals,South Indian,5,3.5,44,92.91,Bengaluru,1,0,0,2026-07,Tuesday,Standard,8,0,16
+50358,2026-09-13,1227,Biryani Hub,Biryani,7,,39,228.18,Coimbatore,0,0,0,2026-09,Sunday,Standard,0,2,2
+50359,2026-03-14,1122,Lemongrass,Thai,6,3.4,27,338.49,Chennai,1,0,0,2026-03,Saturday,Fast,9,1,14
+50360,2026-10-09,1032,Biryani Hub,Biryani,12,3.9,40,108.25,Hyderabad,1,0,0,2026-10,Friday,Standard,0,3,2
+50361,2026-01-18,1222,Wok Express,Chinese,12,4.0,26,141.83,Hyderabad,1,0,0,2026-01,Sunday,Fast,2,3,29
+50362,2026-06-13,1119,Dum House,Biryani,5,3.5,33,223.35,Bengaluru,1,0,0,2026-06,Saturday,Standard,0,0,11
+50363,2026-05-26,1039,Roma Cafe,Italian,7,4.6,44,200.64,Chennai,1,0,0,2026-05,Tuesday,Standard,4,1,21
+50364,2026-11-10,1241,Royal Biryani,Biryani,8,,45,88.95,Coimbatore,0,0,0,2026-11,Tuesday,Standard,0,2,22
+50365,2026-09-10,1012,Bangkok Bites,Thai,7,4.1,37,176.66,Bengaluru,1,0,0,2026-09,Thursday,Standard,9,0,0
+50366,2026-06-09,1233,Wok Express,Chinese,9,4.7,23,141.22,Coimbatore,1,0,0,2026-06,Tuesday,Fast,2,2,29
+50367,2026-02-18,1175,Sweet Treats,Desserts,8,4.5,30,106.07,Chennai,1,0,0,2026-02,Wednesday,Fast,3,1,26
+50368,2026-06-25,1018,Thai Orchid,Thai,5,,35,302.03,Chennai,0,0,0,2026-06,Thursday,Standard,9,1,28
+50369,2026-11-23,1149,Punjabi Tadka,North Indian,9,5.0,49,164.43,Hyderabad,1,0,0,2026-11,Monday,Slow,6,3,20
+50370,2026-03-06,1141,Idli House,South Indian,5,3.9,18,255.28,Chennai,1,0,0,2026-03,Friday,Fast,8,1,13
+50371,2026-10-16,1149,Idli House,South Indian,14,3.0,27,96.73,Bengaluru,1,0,0,2026-10,Friday,Fast,8,0,13
+50372,2026-02-19,1126,Madras Meals,South Indian,8,4.1,47,213.8,Coimbatore,1,0,0,2026-02,Thursday,Slow,8,2,16
+50373,2026-01-04,1136,Madras Meals,South Indian,8,3.9,50,264.48,Bengaluru,1,0,0,2026-01,Sunday,Slow,8,0,16
+50374,2026-04-29,1046,Cheese Crust,Pizza,7,2.6,33,147.09,Bengaluru,1,0,0,2026-04,Wednesday,Standard,7,0,5
+50375,2026-06-13,1104,Idli House,South Indian,10,3.3,51,131.14,Coimbatore,1,0,0,2026-06,Saturday,Slow,8,2,13
+50376,2026-08-11,1238,Punjabi Tadka,North Indian,8,3.2,27,91.2,Coimbatore,1,0,0,2026-08,Tuesday,Fast,6,2,20
+50377,2026-06-05,1135,Burger Box,Burgers,8,3.5,19,110.98,Bengaluru,1,0,0,2026-06,Friday,Fast,1,0,3
+50378,2026-09-19,1151,Madras Meals,South Indian,11,3.8,44,133.8,Chennai,1,0,0,2026-09,Saturday,Standard,8,1,16
+50379,2026-06-22,1236,Big Bite,Burgers,11,3.8,47,105.72,Bengaluru,1,0,0,2026-06,Monday,Slow,1,0,1
+50380,2026-01-23,1224,Delhi Darbar,North Indian,11,3.5,47,116.1,Bengaluru,1,0,0,2026-01,Friday,Slow,6,0,7
+50381,2026-03-02,1203,Idli House,South Indian,4,3.2,27,176.12,Coimbatore,1,0,0,2026-03,Monday,Fast,8,2,13
+50382,2026-11-17,1086,Pizza Town,Pizza,10,4.2,36,185.86,Coimbatore,1,0,0,2026-11,Tuesday,Standard,7,2,19
+50383,2026-05-14,1150,Dum House,Biryani,11,4.1,44,267.97,Chennai,1,0,0,2026-05,Thursday,Standard,0,1,11
+50384,2026-01-24,1235,Burrito Bay,Mexican,11,4.1,37,116.42,Bengaluru,1,0,0,2026-01,Saturday,Standard,5,0,4
+50385,2026-10-20,1089,Cheese Crust,Pizza,9,5.0,48,165.74,Chennai,1,0,0,2026-10,Tuesday,Slow,7,1,5
+50386,2026-02-14,1022,Burger Box,Burgers,10,4.1,30,135.92,Hyderabad,1,0,0,2026-02,Saturday,Fast,1,3,3
+50387,2026-06-28,1092,Delhi Darbar,North Indian,15,3.8,33,131.66,Hyderabad,1,0,0,2026-06,Sunday,Standard,6,3,7
+50388,2026-03-04,1029,Punjabi Tadka,North Indian,10,3.9,36,142.27,Chennai,1,0,0,2026-03,Wednesday,Standard,6,1,20
+50389,2026-01-29,1013,Oven Story,Pizza,12,4.1,42,150.16,Chennai,1,0,0,2026-01,Thursday,Standard,7,1,17
+50390,2026-04-06,1210,Burger Box,Burgers,10,4.4,32,183.59,Coimbatore,1,0,0,2026-04,Monday,Standard,1,2,3
+50391,2026-09-23,1002,Sugar Cloud,Desserts,5,4.0,43,141.36,Hyderabad,1,0,0,2026-09,Wednesday,Standard,3,3,25
+50392,2026-10-18,1029,Dragon Bowl,Chinese,9,2.7,50,284.95,Coimbatore,1,0,0,2026-10,Sunday,Slow,2,2,10
+50393,2026-02-24,1213,Dragon Bowl,Chinese,14,3.7,29,76.17,Coimbatore,1,0,0,2026-02,Tuesday,Fast,2,2,10
+50394,2026-06-02,1207,Burger Box,Burgers,4,4.0,32,263.56,Bengaluru,1,0,0,2026-06,Tuesday,Standard,1,0,3
+50395,2026-08-07,1180,Wok Express,Chinese,10,4.8,44,138.96,Chennai,1,0,0,2026-08,Friday,Standard,2,1,29
+50396,2026-06-22,1027,Bangkok Bites,Thai,9,3.5,53,150.66,Coimbatore,1,0,0,2026-06,Monday,Slow,9,2,0
+50397,2026-04-06,1050,Salsa Kitchen,Mexican,8,2.9,40,163.31,Chennai,1,0,0,2026-04,Monday,Standard,5,1,23
+50398,2026-05-03,1095,Wok Express,Chinese,6,4.0,26,225.32,Bengaluru,1,0,0,2026-05,Sunday,Fast,2,0,29
+50399,2026-01-12,1207,Pizza Town,Pizza,3,4.6,36,110.37,Chennai,1,0,0,2026-01,Monday,Standard,7,1,19
+50400,2026-01-04,1243,Pizza Town,Pizza,7,3.7,44,122.05,Coimbatore,1,0,0,2026-01,Sunday,Standard,7,2,19
+50401,2026-03-08,1151,Madras Meals,South Indian,5,5.0,28,205.46,Hyderabad,1,0,0,2026-03,Sunday,Fast,8,3,16
+50402,2026-05-25,1088,Bangkok Bites,Thai,9,5.0,23,76.39,Coimbatore,1,0,0,2026-05,Monday,Fast,9,2,0
+50403,2026-03-06,1044,Little Italy,Italian,11,4.0,31,161.52,Bengaluru,1,0,0,2026-03,Friday,Standard,4,0,15
+50404,2026-03-23,1205,Grill Station,Burgers,8,4.1,41,114.55,Chennai,1,0,0,2026-03,Monday,Standard,1,1,12
+50405,2026-04-15,1022,Chinatown Kitchen,Chinese,10,4.9,20,104.2,Coimbatore,1,0,0,2026-04,Wednesday,Fast,2,2,6
+50406,2026-06-30,1171,Salsa Kitchen,Mexican,7,3.9,27,78.47,Chennai,1,0,0,2026-06,Tuesday,Fast,5,1,23
+50407,2026-04-15,1165,Dragon Bowl,Chinese,9,3.5,37,232.19,Coimbatore,1,0,0,2026-04,Wednesday,Standard,2,2,10
+50408,2026-08-14,1189,Idli House,South Indian,8,4.6,47,176.17,Chennai,1,0,0,2026-08,Friday,Slow,8,1,13
+50409,2026-01-28,1097,Thai Orchid,Thai,3,4.3,37,121.2,Chennai,1,0,0,2026-01,Wednesday,Standard,9,1,28
+50410,2026-01-16,1184,Dosa Corner,South Indian,10,3.5,40,152.31,Chennai,1,0,0,2026-01,Friday,Standard,8,1,9
+50411,2026-10-04,1003,Punjabi Tadka,North Indian,6,4.2,44,100.3,Chennai,1,0,0,2026-10,Sunday,Standard,6,1,20
+50412,2026-11-29,1191,Dessert Lab,Desserts,12,3.9,50,128.86,Coimbatore,1,0,0,2026-11,Sunday,Slow,3,2,8
+50413,2026-10-25,1118,Sweet Treats,Desserts,11,3.7,49,150.02,Coimbatore,1,0,0,2026-10,Sunday,Slow,3,2,26
+50414,2026-02-23,1019,Royal Biryani,Biryani,8,3.5,16,168.81,Chennai,1,0,0,2026-02,Monday,Fast,0,1,22
+50415,2026-10-15,1023,Dum House,Biryani,10,4.1,37,195.67,Bengaluru,1,0,0,2026-10,Thursday,Standard,0,0,11
+50416,2026-04-24,1157,Roma Cafe,Italian,6,,43,72.77,Coimbatore,0,0,0,2026-04,Friday,Standard,4,2,21
+50417,2026-02-07,1030,Punjabi Tadka,North Indian,7,4.2,51,195.94,Coimbatore,1,0,0,2026-02,Saturday,Slow,6,2,20
+50418,2026-08-18,1039,Wok Express,Chinese,5,4.5,40,75.45,Bengaluru,1,0,0,2026-08,Tuesday,Standard,2,0,29
+50419,2026-06-15,1108,Pizza Town,Pizza,9,4.2,25,199.18,Chennai,1,0,0,2026-06,Monday,Fast,7,1,19
+50420,2026-07-01,1111,Oven Story,Pizza,10,4.2,27,149.01,Chennai,1,0,0,2026-07,Wednesday,Fast,7,1,17
+50421,2026-07-24,1025,Big Bite,Burgers,9,3.6,27,268.05,Coimbatore,1,0,0,2026-07,Friday,Fast,1,2,1
+50422,2026-09-02,1128,Grill Station,Burgers,10,4.8,37,121.08,Hyderabad,1,0,0,2026-09,Wednesday,Standard,1,3,12
+50423,2026-11-29,1229,Madras Meals,South Indian,5,3.4,31,233.08,Coimbatore,1,0,0,2026-11,Sunday,Standard,8,2,16
+50424,2026-11-05,1111,Pasta Point,Italian,10,3.0,12,97.0,Bengaluru,1,0,0,2026-11,Thursday,Fast,4,0,18
+50425,2026-05-01,1136,Madras Meals,South Indian,11,3.3,24,172.03,Bengaluru,1,0,0,2026-05,Friday,Fast,8,0,16
+50426,2026-09-16,1106,Dum House,Biryani,8,4.7,32,65.56,Coimbatore,1,0,0,2026-09,Wednesday,Standard,0,2,11
+50427,2026-07-29,1186,Pasta Point,Italian,6,4.3,20,244.05,Bengaluru,1,0,0,2026-07,Wednesday,Fast,4,0,18
+50428,2026-11-06,1144,Burrito Bay,Mexican,9,4.9,22,356.77,Coimbatore,1,0,0,2026-11,Friday,Fast,5,2,4
+50429,2026-10-23,1072,Wok Express,Chinese,10,3.1,55,119.8,Coimbatore,1,0,0,2026-10,Friday,Slow,2,2,29
+50430,2026-07-13,1129,Dosa Corner,South Indian,10,5.0,36,173.33,Coimbatore,1,0,0,2026-07,Monday,Standard,8,2,9
+50431,2026-03-09,1108,Dosa Corner,South Indian,8,3.8,32,200.28,Bengaluru,1,0,0,2026-03,Monday,Standard,8,0,9
+50432,2026-04-24,1005,Pizza Town,Pizza,6,2.9,41,81.65,Coimbatore,1,0,0,2026-04,Friday,Standard,7,2,19
+50433,2026-08-08,1003,Dum House,Biryani,11,5.0,47,117.09,Chennai,1,0,0,2026-08,Saturday,Slow,0,1,11
+50434,2026-08-08,1193,Dosa Corner,South Indian,7,3.1,58,113.87,Bengaluru,1,0,0,2026-08,Saturday,Slow,8,0,9
+50435,2026-08-06,1132,Dosa Corner,South Indian,11,3.7,53,484.53,Bengaluru,1,1,0,2026-08,Thursday,Slow,8,0,9
+50436,2026-08-25,1104,Oven Story,Pizza,5,3.9,38,262.59,Hyderabad,1,0,0,2026-08,Tuesday,Standard,7,3,17
+50437,2026-10-25,1227,Madras Meals,South Indian,8,4.3,21,148.76,Coimbatore,1,0,0,2026-10,Sunday,Fast,8,2,16
+50438,2026-04-04,1224,Big Bite,Burgers,13,3.5,24,232.89,Chennai,1,0,0,2026-04,Saturday,Fast,1,1,1
+50439,2026-09-10,1064,Oven Story,Pizza,9,4.7,30,180.38,Chennai,1,0,0,2026-09,Thursday,Fast,7,1,17
+50440,2026-08-03,1106,Madras Meals,South Indian,8,4.5,41,214.19,Bengaluru,1,0,0,2026-08,Monday,Standard,8,0,16
+50441,2026-09-15,1098,Idli House,South Indian,7,4.0,37,102.1,Chennai,1,0,0,2026-09,Tuesday,Standard,8,1,13
+50442,2026-08-28,1235,Dessert Lab,Desserts,13,4.9,19,304.3,Hyderabad,1,0,0,2026-08,Friday,Fast,3,3,8
+50443,2026-11-11,1217,Dragon Bowl,Chinese,6,4.0,17,116.11,Chennai,1,0,0,2026-11,Wednesday,Fast,2,1,10
+50444,2026-08-02,1010,Dragon Bowl,Chinese,7,3.8,37,118.84,Hyderabad,1,0,0,2026-08,Sunday,Standard,2,3,10
+50445,2026-04-08,1149,Grill Station,Burgers,6,5.0,35,213.92,Bengaluru,1,0,0,2026-04,Wednesday,Standard,1,0,12
+50446,2026-01-16,1128,Lemongrass,Thai,11,4.2,32,191.63,Hyderabad,1,0,0,2026-01,Friday,Standard,9,3,14
+50447,2026-06-03,1046,Dessert Lab,Desserts,11,3.4,39,165.74,Chennai,1,0,0,2026-06,Wednesday,Standard,3,1,8
+50448,2026-01-16,1231,Oven Story,Pizza,6,3.4,46,239.32,Coimbatore,1,0,0,2026-01,Friday,Slow,7,2,17
+50449,2026-07-17,1219,Chinatown Kitchen,Chinese,12,4.0,37,97.27,Chennai,1,0,0,2026-07,Friday,Standard,2,1,6
+50450,2026-04-18,1155,Dosa Corner,South Indian,9,2.4,27,376.14,Chennai,1,1,0,2026-04,Saturday,Fast,8,1,9
+50451,2026-01-23,1066,Big Bite,Burgers,5,3.6,53,130.94,Chennai,1,0,0,2026-01,Friday,Slow,1,1,1
+50452,2026-02-11,1169,Biryani Hub,Biryani,9,3.9,34,157.62,Bengaluru,1,0,0,2026-02,Wednesday,Standard,0,0,2
+50453,2026-02-06,1112,Chinatown Kitchen,Chinese,4,3.9,34,378.77,Chennai,1,1,0,2026-02,Friday,Standard,2,1,6
+50454,2026-11-24,1013,Lemongrass,Thai,5,3.2,27,119.19,Hyderabad,1,0,0,2026-11,Tuesday,Fast,9,3,14
+50455,2026-06-14,1137,Madras Meals,South Indian,7,3.7,25,259.92,Chennai,1,0,0,2026-06,Sunday,Fast,8,1,16
+50456,2026-04-26,1244,Pasta Point,Italian,14,4.8,24,148.94,Coimbatore,1,0,0,2026-04,Sunday,Fast,4,2,18
+50457,2026-05-30,1164,Madras Meals,South Indian,7,4.6,24,112.3,Chennai,1,0,0,2026-05,Saturday,Fast,8,1,16
+50458,2026-01-06,1086,Pasta Point,Italian,6,4.1,12,138.01,Bengaluru,1,0,0,2026-01,Tuesday,Fast,4,0,18
+50459,2026-02-01,1234,Idli House,South Indian,5,4.0,34,211.63,Chennai,1,0,0,2026-02,Sunday,Standard,8,1,13
+50460,2026-05-25,1090,Idli House,South Indian,9,3.9,47,258.89,Hyderabad,1,0,0,2026-05,Monday,Slow,8,3,13
+50461,2026-10-21,1058,Dosa Corner,South Indian,6,4.2,26,181.55,Coimbatore,1,0,0,2026-10,Wednesday,Fast,8,2,9
+50462,2026-10-20,1054,Dum House,Biryani,7,4.1,62,79.91,Hyderabad,1,0,0,2026-10,Tuesday,Slow,0,3,11
+50463,2026-06-26,1012,Oven Story,Pizza,11,4.2,48,218.33,Chennai,1,0,0,2026-06,Friday,Slow,7,1,17
+50464,2026-06-26,1209,Dum House,Biryani,17,4.3,36,153.86,Coimbatore,1,0,0,2026-06,Friday,Standard,0,2,11
+50465,2026-03-02,1206,Dessert Lab,Desserts,6,3.2,23,99.87,Bengaluru,1,0,0,2026-03,Monday,Fast,3,0,8
+50466,2026-03-18,1014,Chinatown Kitchen,Chinese,11,3.8,18,191.69,Bengaluru,1,0,0,2026-03,Wednesday,Fast,2,0,6
+50467,2026-03-27,1121,Spice Route,North Indian,7,4.1,33,273.21,Coimbatore,1,0,0,2026-03,Friday,Standard,6,2,24
+50468,2026-07-10,1162,Salsa Kitchen,Mexican,11,3.4,35,164.52,Hyderabad,1,0,0,2026-07,Friday,Standard,5,3,23
+50469,2026-01-07,1181,Spice Route,North Indian,7,3.6,32,248.51,Chennai,1,0,0,2026-01,Wednesday,Standard,6,1,24
+50470,2026-03-26,1121,Sugar Cloud,Desserts,10,3.9,45,201.96,Bengaluru,1,0,0,2026-03,Thursday,Standard,3,0,25
+50471,2026-09-19,1020,Madras Meals,South Indian,12,3.9,51,203.14,Chennai,1,0,0,2026-09,Saturday,Slow,8,1,16
+50472,2026-09-16,1075,Dessert Lab,Desserts,5,4.1,39,142.96,Chennai,1,0,0,2026-09,Wednesday,Standard,3,1,8
+50473,2026-02-16,1144,Madras Meals,South Indian,13,3.4,41,237.08,Coimbatore,1,0,0,2026-02,Monday,Standard,8,2,16
+50474,2026-04-04,1243,Burrito Bay,Mexican,11,4.6,31,247.49,Hyderabad,1,0,0,2026-04,Saturday,Standard,5,3,4
+50475,2026-08-12,1223,Royal Biryani,Biryani,7,3.9,36,234.32,Hyderabad,1,0,0,2026-08,Wednesday,Standard,0,3,22
+50476,2026-10-06,1247,Sugar Cloud,Desserts,13,4.1,38,142.42,Coimbatore,1,0,0,2026-10,Tuesday,Standard,3,2,25
+50477,2026-01-03,1070,Idli House,South Indian,11,3.8,33,255.52,Hyderabad,1,0,0,2026-01,Saturday,Standard,8,3,13
+50478,2026-05-09,1056,Biryani Hub,Biryani,7,4.2,43,195.16,Coimbatore,1,0,0,2026-05,Saturday,Standard,0,2,2
+50479,2026-11-19,1211,Dessert Lab,Desserts,11,5.0,23,105.9,Bengaluru,1,0,0,2026-11,Thursday,Fast,3,0,8
+50480,2026-09-06,1101,Dum House,Biryani,9,3.8,29,138.15,Chennai,1,0,0,2026-09,Sunday,Fast,0,1,11
+50481,2026-08-17,1186,Royal Biryani,Biryani,11,3.6,26,129.19,Coimbatore,1,0,0,2026-08,Monday,Fast,0,2,22
+50482,2026-11-23,1132,Oven Story,Pizza,7,3.5,27,67.05,Chennai,1,0,0,2026-11,Monday,Fast,7,1,17
+50483,2026-05-11,1111,Little Italy,Italian,6,4.0,31,257.63,Chennai,1,0,0,2026-05,Monday,Standard,4,1,15
+50484,2026-08-16,1125,Royal Biryani,Biryani,16,4.0,46,662.18,Coimbatore,1,1,0,2026-08,Sunday,Slow,0,2,22
+50485,2026-06-26,1132,Biryani Hub,Biryani,12,4.0,36,282.52,Bengaluru,1,0,0,2026-06,Friday,Standard,0,0,2
+50486,2026-11-19,1020,Thai Orchid,Thai,7,4.3,21,176.49,Coimbatore,1,0,0,2026-11,Thursday,Fast,9,2,28
+50487,2026-11-07,1138,Dosa Corner,South Indian,11,4.2,22,130.05,Hyderabad,1,0,0,2026-11,Saturday,Fast,8,3,9
+50488,2026-01-31,1024,Spice Route,North Indian,9,4.0,30,108.17,Bengaluru,1,0,0,2026-01,Saturday,Fast,6,0,24
+50489,2026-03-07,1246,Dessert Lab,Desserts,14,5.0,42,175.53,Chennai,1,0,0,2026-03,Saturday,Standard,3,1,8
+50490,2026-07-25,1227,Salsa Kitchen,Mexican,6,,48,253.59,Coimbatore,0,0,0,2026-07,Saturday,Slow,5,2,23
+50491,2026-04-11,1154,Roma Cafe,Italian,11,3.3,18,121.08,Bengaluru,1,0,0,2026-04,Saturday,Fast,4,0,21
+50492,2026-11-16,1037,Dum House,Biryani,11,3.0,40,520.05,Hyderabad,1,1,0,2026-11,Monday,Standard,0,3,11
+50493,2026-01-31,1230,Punjabi Tadka,North Indian,3,3.5,30,87.99,Hyderabad,1,0,0,2026-01,Saturday,Fast,6,3,20
+50494,2026-07-10,1213,Punjabi Tadka,North Indian,10,4.1,31,181.46,Bengaluru,1,0,0,2026-07,Friday,Standard,6,0,20
+50495,2026-03-07,1054,Roma Cafe,Italian,9,3.5,23,169.29,Coimbatore,1,0,0,2026-03,Saturday,Fast,4,2,21
+50496,2026-10-30,1232,Wok Express,Chinese,13,3.6,32,164.51,Bengaluru,1,0,0,2026-10,Friday,Standard,2,0,29
+50497,2026-08-23,1103,Royal Biryani,Biryani,8,4.0,25,126.98,Chennai,1,0,0,2026-08,Sunday,Fast,0,1,22
+50498,2026-10-05,1149,Idli House,South Indian,12,3.8,33,170.22,Chennai,1,0,0,2026-10,Monday,Standard,8,1,13
+50499,2026-07-21,1202,Dessert Lab,Desserts,8,2.7,45,133.97,Bengaluru,1,0,0,2026-07,Tuesday,Standard,3,0,8
+50500,2026-08-13,1038,Dessert Lab,Desserts,9,4.7,40,292.82,Hyderabad,1,0,0,2026-08,Thursday,Standard,3,3,8
+50501,2026-03-24,1174,Oven Story,Pizza,11,4.5,53,340.14,Hyderabad,1,0,0,2026-03,Tuesday,Slow,7,3,17
+50502,2026-02-15,1004,Royal Biryani,Biryani,8,3.2,41,137.71,Chennai,1,0,0,2026-02,Sunday,Standard,0,1,22
+50503,2026-03-30,1188,Delhi Darbar,North Indian,10,4.0,36,78.24,Bengaluru,1,0,0,2026-03,Monday,Standard,6,0,7
+50504,2026-07-05,1057,Burger Box,Burgers,9,3.3,40,189.23,Hyderabad,1,0,0,2026-07,Sunday,Standard,1,3,3
+50505,2026-07-08,1173,Pizza Town,Pizza,8,3.6,26,186.18,Bengaluru,1,0,0,2026-07,Wednesday,Fast,7,0,19
+50506,2026-09-03,1020,Idli House,South Indian,10,4.3,15,171.97,Chennai,1,0,0,2026-09,Thursday,Fast,8,1,13
+50507,2026-02-15,1017,Lemongrass,Thai,11,4.5,42,208.48,Bengaluru,1,0,0,2026-02,Sunday,Standard,9,0,14
+50508,2026-09-14,1119,Grill Station,Burgers,7,4.5,16,305.42,Coimbatore,1,0,0,2026-09,Monday,Fast,1,2,12
+50509,2026-03-02,1071,Lemongrass,Thai,4,4.2,45,238.61,Bengaluru,1,0,0,2026-03,Monday,Standard,9,0,14
+50510,2026-04-15,1004,Cheese Crust,Pizza,8,4.8,42,208.33,Bengaluru,1,0,0,2026-04,Wednesday,Standard,7,0,5
+50511,2026-01-14,1221,Biryani Hub,Biryani,3,,28,230.27,Bengaluru,0,0,0,2026-01,Wednesday,Fast,0,0,2
+50512,2026-10-28,1014,Wok Express,Chinese,11,3.7,30,183.67,Chennai,1,0,0,2026-10,Wednesday,Fast,2,1,29
+50513,2026-03-18,1003,Bangkok Bites,Thai,5,2.3,34,107.18,Coimbatore,1,0,0,2026-03,Wednesday,Standard,9,2,0
+50514,2026-08-18,1216,Salsa Kitchen,Mexican,8,,25,315.04,Coimbatore,0,0,0,2026-08,Tuesday,Fast,5,2,23
+50515,2026-06-16,1229,Idli House,South Indian,14,4.4,41,171.77,Chennai,1,0,0,2026-06,Tuesday,Standard,8,1,13
+50516,2026-03-07,1080,Dosa Corner,South Indian,8,4.2,42,107.16,Hyderabad,1,0,0,2026-03,Saturday,Standard,8,3,9
+50517,2026-02-01,1186,Chinatown Kitchen,Chinese,9,3.6,20,98.73,Chennai,1,0,0,2026-02,Sunday,Fast,2,1,6
+50518,2026-04-06,1055,Burger Box,Burgers,6,4.5,26,108.53,Coimbatore,1,0,0,2026-04,Monday,Fast,1,2,3
+50519,2026-02-27,1244,Dessert Lab,Desserts,9,4.0,34,94.19,Hyderabad,1,0,0,2026-02,Friday,Standard,3,3,8
+50520,2026-04-14,1132,Dosa Corner,South Indian,9,4.5,47,221.63,Chennai,1,0,0,2026-04,Tuesday,Slow,8,1,9
+50521,2026-11-08,1120,Royal Biryani,Biryani,7,4.3,43,151.59,Bengaluru,1,0,0,2026-11,Sunday,Standard,0,0,22
+50522,2026-05-14,1024,Dragon Bowl,Chinese,10,,12,232.57,Coimbatore,0,0,0,2026-05,Thursday,Fast,2,2,10
+50523,2026-08-05,1162,Sweet Treats,Desserts,14,4.2,31,277.62,Chennai,1,0,0,2026-08,Wednesday,Standard,3,1,26
+50524,2026-03-08,1158,Burger Box,Burgers,10,4.4,39,247.11,Hyderabad,1,0,0,2026-03,Sunday,Standard,1,3,3
+50525,2026-06-27,1082,Grill Station,Burgers,11,4.0,26,218.18,Chennai,1,0,0,2026-06,Saturday,Fast,1,1,12
+50526,2026-09-04,1147,Little Italy,Italian,12,3.7,25,186.68,Coimbatore,1,0,0,2026-09,Friday,Fast,4,2,15
+50527,2026-10-21,1159,Wok Express,Chinese,9,4.3,27,150.56,Chennai,1,0,0,2026-10,Wednesday,Fast,2,1,29
+50528,2026-08-23,1188,Spice Route,North Indian,8,5.0,31,155.14,Chennai,1,0,0,2026-08,Sunday,Standard,6,1,24
+50529,2026-05-11,1060,Dosa Corner,South Indian,5,3.6,26,213.36,Hyderabad,1,0,0,2026-05,Monday,Fast,8,3,9
+50530,2026-04-22,1147,Burrito Bay,Mexican,4,,41,106.42,Bengaluru,0,0,0,2026-04,Wednesday,Standard,5,0,4
+50531,2026-02-23,1049,Burger Box,Burgers,11,4.0,25,160.09,Chennai,1,0,0,2026-02,Monday,Fast,1,1,3
+50532,2026-10-17,1063,Dessert Lab,Desserts,13,4.4,24,117.42,Bengaluru,1,0,0,2026-10,Saturday,Fast,3,0,8
+50533,2026-08-27,1110,Dessert Lab,Desserts,9,4.2,30,278.06,Bengaluru,1,0,0,2026-08,Thursday,Fast,3,0,8
+50534,2026-08-28,1211,Royal Biryani,Biryani,11,4.6,51,226.48,Hyderabad,1,0,0,2026-08,Friday,Slow,0,3,22
+50535,2026-10-22,1150,Oven Story,Pizza,7,5.0,39,429.17,Coimbatore,1,1,0,2026-10,Thursday,Standard,7,2,17
+50536,2026-04-22,1152,Bangkok Bites,Thai,7,3.6,40,116.63,Hyderabad,1,0,0,2026-04,Wednesday,Standard,9,3,0
+50537,2026-03-29,1109,Big Bite,Burgers,9,4.4,37,122.4,Coimbatore,1,0,0,2026-03,Sunday,Standard,1,2,1
+50538,2026-08-16,1076,Delhi Darbar,North Indian,9,4.2,25,168.32,Bengaluru,1,0,0,2026-08,Sunday,Fast,6,0,7
+50539,2026-10-31,1030,Roma Cafe,Italian,12,4.0,28,118.34,Hyderabad,1,0,0,2026-10,Saturday,Fast,4,3,21
+50540,2026-11-01,1058,Idli House,South Indian,8,4.4,28,208.92,Chennai,1,0,0,2026-11,Sunday,Fast,8,1,13
+50541,2026-10-17,1230,Dessert Lab,Desserts,10,3.8,45,160.3,Chennai,1,0,0,2026-10,Saturday,Standard,3,1,8
+50542,2026-07-27,1117,Dum House,Biryani,11,4.2,39,131.65,Chennai,1,0,0,2026-07,Monday,Standard,0,1,11
+50543,2026-10-01,1159,Punjabi Tadka,North Indian,9,3.2,17,267.58,Chennai,1,0,0,2026-10,Thursday,Fast,6,1,20
+50544,2026-03-11,1100,Cheese Crust,Pizza,5,,49,71.36,Chennai,0,0,0,2026-03,Wednesday,Slow,7,1,5
+50545,2026-08-08,1192,Biryani Hub,Biryani,10,4.7,33,209.34,Bengaluru,1,0,0,2026-08,Saturday,Standard,0,0,2
+50546,2026-08-19,1019,Dragon Bowl,Chinese,4,4.7,41,127.99,Coimbatore,1,0,0,2026-08,Wednesday,Standard,2,2,10
+50547,2026-10-17,1176,Dosa Corner,South Indian,13,4.2,47,236.88,Coimbatore,1,0,0,2026-10,Saturday,Slow,8,2,9
+50548,2026-11-03,1173,Cheese Crust,Pizza,10,3.7,12,263.83,Coimbatore,1,0,0,2026-11,Tuesday,Fast,7,2,5
+50549,2026-09-12,1228,Biryani Hub,Biryani,8,4.5,41,58.89,Chennai,1,0,0,2026-09,Saturday,Standard,0,1,2
+50550,2026-05-22,1094,Big Bite,Burgers,10,4.8,31,149.12,Coimbatore,1,0,0,2026-05,Friday,Standard,1,2,1
+50551,2026-03-10,1183,Dum House,Biryani,5,3.7,12,168.37,Bengaluru,1,0,0,2026-03,Tuesday,Fast,0,0,11
+50552,2026-03-30,1113,Burrito Bay,Mexican,7,3.1,23,56.77,Chennai,1,0,0,2026-03,Monday,Fast,5,1,4
+50553,2026-05-16,1183,Royal Biryani,Biryani,6,4.3,31,181.72,Hyderabad,1,0,0,2026-05,Saturday,Standard,0,3,22
+50554,2026-05-23,1225,Dum House,Biryani,10,4.6,44,129.33,Coimbatore,1,0,0,2026-05,Saturday,Standard,0,2,11
+50555,2026-07-06,1146,Burrito Bay,Mexican,13,4.4,32,95.34,Hyderabad,1,0,0,2026-07,Monday,Standard,5,3,4
+50556,2026-01-11,1063,Dragon Bowl,Chinese,6,5.0,35,122.4,Chennai,1,0,0,2026-01,Sunday,Standard,2,1,10
+50557,2026-05-28,1116,Madras Meals,South Indian,9,5.0,32,113.24,Bengaluru,1,0,0,2026-05,Thursday,Standard,8,0,16
+50558,2026-10-19,1113,Idli House,South Indian,8,3.8,47,126.86,Bengaluru,1,0,0,2026-10,Monday,Slow,8,0,13
+50559,2026-02-07,1220,Pizza Town,Pizza,11,4.1,39,178.27,Bengaluru,1,0,0,2026-02,Saturday,Standard,7,0,19
+50560,2026-07-27,1047,Biryani Hub,Biryani,9,3.7,38,255.08,Bengaluru,1,0,0,2026-07,Monday,Standard,0,0,2
+50561,2026-07-29,1203,Oven Story,Pizza,9,3.3,23,158.38,Hyderabad,1,0,0,2026-07,Wednesday,Fast,7,3,17
+50562,2026-01-01,1057,Punjabi Tadka,North Indian,11,3.4,35,269.41,Bengaluru,1,0,0,2026-01,Thursday,Standard,6,0,20
+50563,2026-03-06,1118,Dosa Corner,South Indian,11,4.5,64,102.44,Bengaluru,1,0,0,2026-03,Friday,Slow,8,0,9
+50564,2026-01-01,1045,Madras Meals,South Indian,8,4.2,44,175.7,Hyderabad,1,0,0,2026-01,Thursday,Standard,8,3,16
+50565,2026-08-31,1161,Dragon Bowl,Chinese,9,4.6,27,423.26,Bengaluru,1,1,0,2026-08,Monday,Fast,2,0,10
+50566,2026-11-12,1145,Biryani Hub,Biryani,13,5.0,55,80.18,Coimbatore,1,0,0,2026-11,Thursday,Slow,0,2,2
+50567,2026-01-25,1198,Chinatown Kitchen,Chinese,3,4.3,26,78.81,Chennai,1,0,0,2026-01,Sunday,Fast,2,1,6
+50568,2026-02-19,1004,Dragon Bowl,Chinese,12,3.5,41,291.78,Hyderabad,1,0,0,2026-02,Thursday,Standard,2,3,10
+50569,2026-08-29,1148,Lemongrass,Thai,11,4.7,34,181.13,Coimbatore,1,0,0,2026-08,Saturday,Standard,9,2,14
+50570,2026-02-01,1240,Wok Express,Chinese,8,3.5,36,125.13,Bengaluru,1,0,0,2026-02,Sunday,Standard,2,0,29
+50571,2026-02-02,1047,Little Italy,Italian,16,5.0,36,98.66,Chennai,1,0,0,2026-02,Monday,Standard,4,1,15
+50572,2026-07-19,1219,Big Bite,Burgers,6,2.7,32,161.39,Coimbatore,1,0,0,2026-07,Sunday,Standard,1,2,1
+50573,2026-08-22,1143,Dragon Bowl,Chinese,3,3.6,30,174.18,Bengaluru,1,0,0,2026-08,Saturday,Fast,2,0,10
+50574,2026-01-26,1198,Biryani Hub,Biryani,10,,23,174.57,Coimbatore,0,0,0,2026-01,Monday,Fast,0,2,2
+50575,2026-02-11,1047,Salsa Kitchen,Mexican,15,4.8,23,98.22,Coimbatore,1,0,0,2026-02,Wednesday,Fast,5,2,23
+50576,2026-03-02,1078,Thai Orchid,Thai,8,3.6,37,140.95,Chennai,1,0,0,2026-03,Monday,Standard,9,1,28
+50577,2026-02-10,1124,Dosa Corner,South Indian,6,3.4,29,127.02,Chennai,1,0,0,2026-02,Tuesday,Fast,8,1,9
+50578,2026-05-10,1075,Bangkok Bites,Thai,10,4.1,25,219.4,Bengaluru,1,0,0,2026-05,Sunday,Fast,9,0,0
+50579,2026-07-17,1103,Roma Cafe,Italian,9,5.0,62,100.87,Chennai,1,0,0,2026-07,Friday,Slow,4,1,21
+50580,2026-10-14,1137,Punjabi Tadka,North Indian,10,3.0,59,169.73,Bengaluru,1,0,0,2026-10,Wednesday,Slow,6,0,20
+50581,2026-05-31,1090,Pasta Point,Italian,9,3.8,40,536.68,Coimbatore,1,1,0,2026-05,Sunday,Standard,4,2,18
+50582,2026-07-23,1144,Sugar Cloud,Desserts,8,4.2,41,97.81,Hyderabad,1,0,0,2026-07,Thursday,Standard,3,3,25
+50583,2026-07-01,1069,Pasta Point,Italian,9,3.5,26,117.18,Chennai,1,0,0,2026-07,Wednesday,Fast,4,1,18
+50584,2026-07-26,1249,Wok Express,Chinese,8,3.5,22,157.24,Chennai,1,0,0,2026-07,Sunday,Fast,2,1,29
+50585,2026-05-27,1244,Royal Biryani,Biryani,11,3.8,33,43.64,Coimbatore,1,0,0,2026-05,Wednesday,Standard,0,2,22
+50586,2026-07-23,1061,Spice Route,North Indian,9,4.2,34,86.31,Coimbatore,1,0,0,2026-07,Thursday,Standard,6,2,24
+50587,2026-02-17,1138,Idli House,South Indian,6,3.9,43,188.63,Chennai,1,0,0,2026-02,Tuesday,Standard,8,1,13
+50588,2026-09-15,1050,Idli House,South Indian,7,5.0,18,151.55,Bengaluru,1,0,0,2026-09,Tuesday,Fast,8,0,13
+50589,2026-05-19,1003,Madras Meals,South Indian,9,,57,263.65,Coimbatore,0,0,0,2026-05,Tuesday,Slow,8,2,16
+50590,2026-06-21,1205,Idli House,South Indian,9,4.2,38,147.35,Chennai,1,0,0,2026-06,Sunday,Standard,8,1,13
+50591,2026-04-11,1107,Madras Meals,South Indian,10,4.7,20,141.63,Chennai,1,0,0,2026-04,Saturday,Fast,8,1,16
+50592,2026-07-06,1113,Dum House,Biryani,12,4.3,38,119.55,Hyderabad,1,0,0,2026-07,Monday,Standard,0,3,11
+50593,2026-11-11,1094,Delhi Darbar,North Indian,13,3.7,25,140.57,Chennai,1,0,0,2026-11,Wednesday,Fast,6,1,7
+50594,2026-10-21,1118,Wok Express,Chinese,10,3.8,24,95.09,Chennai,1,0,0,2026-10,Wednesday,Fast,2,1,29
+50595,2026-01-21,1237,Burrito Bay,Mexican,6,3.3,23,153.49,Chennai,1,0,0,2026-01,Wednesday,Fast,5,1,4
+50596,2026-10-25,1198,Little Italy,Italian,4,5.0,31,105.95,Bengaluru,1,0,0,2026-10,Sunday,Standard,4,0,15
+50597,2026-01-10,1081,Biryani Hub,Biryani,14,4.6,57,95.12,Bengaluru,1,0,0,2026-01,Saturday,Slow,0,0,2
+50598,2026-07-06,1109,Punjabi Tadka,North Indian,13,2.3,35,123.01,Chennai,1,0,0,2026-07,Monday,Standard,6,1,20
+50599,2026-05-13,1051,Punjabi Tadka,North Indian,17,4.9,41,200.94,Chennai,1,0,0,2026-05,Wednesday,Standard,6,1,20
+50600,2026-02-02,1245,Idli House,South Indian,9,3.0,45,174.87,Chennai,1,0,0,2026-02,Monday,Standard,8,1,13
+50601,2026-03-10,1147,Dosa Corner,South Indian,14,4.3,35,221.5,Bengaluru,1,0,0,2026-03,Tuesday,Standard,8,0,9
+50602,2026-03-21,1170,Punjabi Tadka,North Indian,11,2.6,22,108.26,Chennai,1,0,0,2026-03,Saturday,Fast,6,1,20
+50603,2026-07-10,1035,Delhi Darbar,North Indian,9,3.7,18,163.05,Hyderabad,1,0,0,2026-07,Friday,Fast,6,3,7
+50604,2026-04-11,1046,Dosa Corner,South Indian,14,4.9,32,352.77,Chennai,1,0,0,2026-04,Saturday,Standard,8,1,9
+50605,2026-10-12,1154,Idli House,South Indian,11,4.9,47,307.63,Chennai,1,0,0,2026-10,Monday,Slow,8,1,13
+50606,2026-08-09,1243,Pasta Point,Italian,13,4.2,43,92.43,Chennai,1,0,0,2026-08,Sunday,Standard,4,1,18
+50607,2026-02-22,1069,Spice Route,North Indian,9,4.5,37,104.19,Bengaluru,1,0,0,2026-02,Sunday,Standard,6,0,24
+50608,2026-06-09,1093,Wok Express,Chinese,10,3.1,38,352.08,Bengaluru,1,0,0,2026-06,Tuesday,Standard,2,0,29
+50609,2026-02-11,1064,Pasta Point,Italian,10,4.3,33,200.98,Hyderabad,1,0,0,2026-02,Wednesday,Standard,4,3,18
+50610,2026-02-16,1165,Pizza Town,Pizza,7,4.6,29,150.53,Chennai,1,0,0,2026-02,Monday,Fast,7,1,19
+50611,2026-06-08,1212,Dosa Corner,South Indian,7,5.0,29,143.15,Chennai,1,0,0,2026-06,Monday,Fast,8,1,9
+50612,2026-07-03,1049,Big Bite,Burgers,12,3.6,19,181.7,Coimbatore,1,0,0,2026-07,Friday,Fast,1,2,1
+50613,2026-09-03,1149,Royal Biryani,Biryani,8,4.0,54,182.73,Coimbatore,1,0,0,2026-09,Thursday,Slow,0,2,22
+50614,2026-01-11,1074,Madras Meals,South Indian,12,4.1,38,129.03,Coimbatore,1,0,0,2026-01,Sunday,Standard,8,2,16
+50615,2026-06-03,1192,Salsa Kitchen,Mexican,11,4.5,30,152.41,Chennai,1,0,0,2026-06,Wednesday,Fast,5,1,23
+50616,2026-08-08,1005,Thai Orchid,Thai,8,4.6,52,127.01,Chennai,1,0,0,2026-08,Saturday,Slow,9,1,28
+50617,2026-06-04,1100,Madras Meals,South Indian,6,4.7,56,176.96,Chennai,1,0,0,2026-06,Thursday,Slow,8,1,16
+50618,2026-10-10,1070,Delhi Darbar,North Indian,4,4.6,61,117.69,Bengaluru,1,0,0,2026-10,Saturday,Slow,6,0,7
+50619,2026-07-06,1090,Grill Station,Burgers,6,3.0,32,92.71,Coimbatore,1,0,0,2026-07,Monday,Standard,1,2,12
+50620,2026-03-03,1004,Pizza Town,Pizza,5,2.3,35,318.59,Bengaluru,1,0,0,2026-03,Tuesday,Standard,7,0,19
+50621,2026-05-28,1126,Spice Route,North Indian,10,3.7,41,158.97,Chennai,1,0,0,2026-05,Thursday,Standard,6,1,24
+50622,2026-05-24,1231,Punjabi Tadka,North Indian,12,4.0,51,352.02,Bengaluru,1,0,0,2026-05,Sunday,Slow,6,0,20
+50623,2026-04-13,1039,Dragon Bowl,Chinese,3,3.6,35,68.75,Coimbatore,1,0,0,2026-04,Monday,Standard,2,2,10
+50624,2026-10-27,1242,Pasta Point,Italian,12,3.7,24,85.43,Chennai,1,0,0,2026-10,Tuesday,Fast,4,1,18
+50625,2026-04-03,1163,Biryani Hub,Biryani,14,3.8,28,202.36,Hyderabad,1,0,0,2026-04,Friday,Fast,0,3,2
+50626,2026-10-13,1129,Chinatown Kitchen,Chinese,11,4.4,46,159.03,Coimbatore,1,0,0,2026-10,Tuesday,Slow,2,2,6
+50627,2026-04-29,1024,Roma Cafe,Italian,11,3.3,40,97.42,Bengaluru,1,0,0,2026-04,Wednesday,Standard,4,0,21
+50628,2026-01-29,1057,Oven Story,Pizza,11,3.9,32,273.53,Bengaluru,1,0,0,2026-01,Thursday,Standard,7,0,17
+50629,2026-01-30,1100,Dosa Corner,South Indian,12,4.0,34,110.89,Coimbatore,1,0,0,2026-01,Friday,Standard,8,2,9
+50630,2026-10-15,1070,Punjabi Tadka,North Indian,12,4.4,32,281.28,Bengaluru,1,0,0,2026-10,Thursday,Standard,6,0,20
+50631,2026-05-18,1041,Cheese Crust,Pizza,9,4.8,46,158.9,Hyderabad,1,0,0,2026-05,Monday,Slow,7,3,5
+50632,2026-02-20,1182,Taco Fiesta,Mexican,8,5.0,26,101.35,Coimbatore,1,0,0,2026-02,Friday,Fast,5,2,27
+50633,2026-10-19,1174,Pasta Point,Italian,9,3.5,22,121.4,Bengaluru,1,0,0,2026-10,Monday,Fast,4,0,18
+50634,2026-08-22,1060,Biryani Hub,Biryani,7,2.7,54,304.13,Bengaluru,1,0,0,2026-08,Saturday,Slow,0,0,2
+50635,2026-02-24,1108,Idli House,South Indian,12,3.8,36,143.45,Chennai,1,0,0,2026-02,Tuesday,Standard,8,1,13
+50636,2026-10-19,1188,Little Italy,Italian,8,3.0,33,254.06,Chennai,1,0,0,2026-10,Monday,Standard,4,1,15
+50637,2026-08-28,1057,Dum House,Biryani,11,5.0,43,308.03,Chennai,1,0,0,2026-08,Friday,Standard,0,1,11
+50638,2026-11-08,1031,Punjabi Tadka,North Indian,10,3.4,24,158.19,Bengaluru,1,0,0,2026-11,Sunday,Fast,6,0,20
+50639,2026-02-05,1084,Delhi Darbar,North Indian,12,4.4,42,148.35,Bengaluru,1,0,0,2026-02,Thursday,Standard,6,0,7
+50640,2026-03-30,1152,Chinatown Kitchen,Chinese,7,4.6,30,136.7,Bengaluru,1,0,0,2026-03,Monday,Fast,2,0,6
+50641,2026-07-31,1217,Idli House,South Indian,6,4.2,47,192.18,Chennai,1,0,0,2026-07,Friday,Slow,8,1,13
+50642,2026-11-14,1036,Dragon Bowl,Chinese,7,5.0,19,323.01,Coimbatore,1,0,0,2026-11,Saturday,Fast,2,2,10
+50643,2026-09-02,1213,Delhi Darbar,North Indian,11,3.9,39,94.43,Bengaluru,1,0,0,2026-09,Wednesday,Standard,6,0,7
+50644,2026-03-28,1158,Wok Express,Chinese,11,3.5,32,181.02,Chennai,1,0,0,2026-03,Saturday,Standard,2,1,29
+50645,2026-08-28,1152,Madras Meals,South Indian,8,3.4,29,177.53,Bengaluru,1,0,0,2026-08,Friday,Fast,8,0,16
+50646,2026-11-16,1108,Taco Fiesta,Mexican,6,4.5,42,72.83,Bengaluru,1,0,0,2026-11,Monday,Standard,5,0,27
+50647,2026-07-07,1106,Biryani Hub,Biryani,5,3.9,35,110.02,Chennai,1,0,0,2026-07,Tuesday,Standard,0,1,2
+50648,2026-02-26,1158,Cheese Crust,Pizza,12,3.4,39,120.65,Chennai,1,0,0,2026-02,Thursday,Standard,7,1,5
+50649,2026-04-23,1086,Big Bite,Burgers,14,4.3,47,231.32,Coimbatore,1,0,0,2026-04,Thursday,Slow,1,2,1
+50650,2026-08-11,1220,Roma Cafe,Italian,6,4.5,42,250.27,Bengaluru,1,0,0,2026-08,Tuesday,Standard,4,0,21
+50651,2026-03-11,1135,Idli House,South Indian,11,4.2,25,70.53,Hyderabad,1,0,0,2026-03,Wednesday,Fast,8,3,13
+50652,2026-08-15,1163,Dum House,Biryani,6,4.6,31,218.69,Bengaluru,1,0,0,2026-08,Saturday,Standard,0,0,11
+50653,2026-09-13,1183,Royal Biryani,Biryani,13,4.1,41,206.33,Coimbatore,1,0,0,2026-09,Sunday,Standard,0,2,22
+50654,2026-06-29,1220,Oven Story,Pizza,11,3.6,42,212.78,Chennai,1,0,0,2026-06,Monday,Standard,7,1,17
+50655,2026-07-03,1014,Chinatown Kitchen,Chinese,11,4.5,30,175.69,Bengaluru,1,0,0,2026-07,Friday,Fast,2,0,6
+50656,2026-07-10,1120,Madras Meals,South Indian,5,3.4,38,251.56,Chennai,1,0,0,2026-07,Friday,Standard,8,1,16
+50657,2026-08-20,1138,Punjabi Tadka,North Indian,6,3.3,36,277.88,Bengaluru,1,0,0,2026-08,Thursday,Standard,6,0,20
+50658,2026-10-03,1080,Dragon Bowl,Chinese,14,4.8,37,78.63,Chennai,1,0,0,2026-10,Saturday,Standard,2,1,10
+50659,2026-08-21,1144,Dum House,Biryani,7,3.8,24,160.46,Chennai,1,0,0,2026-08,Friday,Fast,0,1,11
+50660,2026-02-23,1182,Royal Biryani,Biryani,13,5.0,22,146.27,Chennai,1,0,0,2026-02,Monday,Fast,0,1,22
+50661,2026-09-14,1223,Dragon Bowl,Chinese,6,4.6,12,126.76,Chennai,1,0,0,2026-09,Monday,Fast,2,1,10
+50662,2026-03-31,1106,Sweet Treats,Desserts,11,3.7,35,133.68,Bengaluru,1,0,0,2026-03,Tuesday,Standard,3,0,26
+50663,2026-08-14,1217,Biryani Hub,Biryani,5,4.3,22,178.4,Chennai,1,0,0,2026-08,Friday,Fast,0,1,2
+50664,2026-09-04,1205,Spice Route,North Indian,12,5.0,55,91.52,Hyderabad,1,0,0,2026-09,Friday,Slow,6,3,24
+50665,2026-05-31,1070,Dosa Corner,South Indian,6,4.5,43,221.8,Coimbatore,1,0,0,2026-05,Sunday,Standard,8,2,9
+50666,2026-04-23,1044,Madras Meals,South Indian,9,4.4,24,138.92,Coimbatore,1,0,0,2026-04,Thursday,Fast,8,2,16
+50667,2026-09-26,1073,Punjabi Tadka,North Indian,10,3.6,45,243.13,Coimbatore,1,0,0,2026-09,Saturday,Standard,6,2,20
+50668,2026-06-06,1045,Idli House,South Indian,11,5.0,47,124.09,Coimbatore,1,0,0,2026-06,Saturday,Slow,8,2,13
+50669,2026-10-26,1228,Delhi Darbar,North Indian,5,4.9,46,121.1,Chennai,1,0,0,2026-10,Monday,Slow,6,1,7
+50670,2026-06-08,1184,Spice Route,North Indian,8,3.6,26,107.18,Hyderabad,1,0,0,2026-06,Monday,Fast,6,3,24
+50671,2026-11-26,1107,Delhi Darbar,North Indian,8,5.0,41,124.4,Coimbatore,1,0,0,2026-11,Thursday,Standard,6,2,7
+50672,2026-08-13,1084,Taco Fiesta,Mexican,5,4.1,46,114.36,Chennai,1,0,0,2026-08,Thursday,Slow,5,1,27
+50673,2026-01-14,1082,Idli House,South Indian,19,3.5,52,199.46,Coimbatore,1,0,0,2026-01,Wednesday,Slow,8,2,13
+50674,2026-04-19,1250,Royal Biryani,Biryani,8,,21,262.75,Coimbatore,0,0,0,2026-04,Sunday,Fast,0,2,22
+50675,2026-04-06,1107,Dragon Bowl,Chinese,8,4.6,32,195.3,Chennai,1,0,0,2026-04,Monday,Standard,2,1,10
+50676,2026-07-14,1185,Sugar Cloud,Desserts,2,3.5,26,158.41,Hyderabad,1,0,0,2026-07,Tuesday,Fast,3,3,25
+50677,2026-02-27,1021,Madras Meals,South Indian,9,3.3,55,204.2,Chennai,1,0,0,2026-02,Friday,Slow,8,1,16
+50678,2026-10-21,1196,Dragon Bowl,Chinese,9,3.7,39,161.36,Coimbatore,1,0,0,2026-10,Wednesday,Standard,2,2,10
+50679,2026-06-03,1178,Dessert Lab,Desserts,7,3.8,43,166.14,Hyderabad,1,0,0,2026-06,Wednesday,Standard,3,3,8
+50680,2026-03-05,1161,Burrito Bay,Mexican,10,3.6,39,142.88,Chennai,1,0,0,2026-03,Thursday,Standard,5,1,4
+50681,2026-06-07,1219,Burger Box,Burgers,5,,38,239.0,Chennai,0,0,0,2026-06,Sunday,Standard,1,1,3
+50682,2026-09-22,1007,Delhi Darbar,North Indian,7,4.6,25,51.69,Chennai,1,0,0,2026-09,Tuesday,Fast,6,1,7
+50683,2026-05-01,1070,Spice Route,North Indian,13,4.2,30,62.82,Chennai,1,0,0,2026-05,Friday,Fast,6,1,24
+50684,2026-10-15,1127,Biryani Hub,Biryani,16,3.7,37,260.41,Chennai,1,0,0,2026-10,Thursday,Standard,0,1,2
+50685,2026-01-11,1143,Lemongrass,Thai,4,3.7,28,150.14,Bengaluru,1,0,0,2026-01,Sunday,Fast,9,0,14
+50686,2026-08-02,1210,Biryani Hub,Biryani,10,3.9,28,247.83,Bengaluru,1,0,0,2026-08,Sunday,Fast,0,0,2
+50687,2026-06-11,1160,Dum House,Biryani,7,4.0,34,124.76,Bengaluru,1,0,0,2026-06,Thursday,Standard,0,0,11
+50688,2026-04-15,1248,Punjabi Tadka,North Indian,6,4.0,28,348.42,Coimbatore,1,0,0,2026-04,Wednesday,Fast,6,2,20
+50689,2026-05-27,1203,Pizza Town,Pizza,5,4.6,34,154.25,Bengaluru,1,0,0,2026-05,Wednesday,Standard,7,0,19
+50690,2026-07-01,1148,Spice Route,North Indian,14,4.1,30,200.78,Coimbatore,1,0,0,2026-07,Wednesday,Fast,6,2,24
+50691,2026-02-06,1216,Chinatown Kitchen,Chinese,8,4.1,27,134.13,Chennai,1,0,0,2026-02,Friday,Fast,2,1,6
+50692,2026-03-23,1143,Dragon Bowl,Chinese,9,4.9,25,109.54,Coimbatore,1,0,0,2026-03,Monday,Fast,2,2,10
+50693,2026-01-12,1176,Pasta Point,Italian,9,5.0,34,74.93,Chennai,1,0,0,2026-01,Monday,Standard,4,1,18
+50694,2026-01-04,1199,Punjabi Tadka,North Indian,10,3.2,43,233.59,Hyderabad,1,0,0,2026-01,Sunday,Standard,6,3,20
+50695,2026-02-12,1149,Dosa Corner,South Indian,11,3.0,43,195.97,Bengaluru,1,0,0,2026-02,Thursday,Standard,8,0,9
+50696,2026-02-20,1170,Dum House,Biryani,15,3.8,21,171.09,Bengaluru,1,0,0,2026-02,Friday,Fast,0,0,11
+50697,2026-09-18,1154,Delhi Darbar,North Indian,4,4.5,43,98.26,Bengaluru,1,0,0,2026-09,Friday,Standard,6,0,7
+50698,2026-05-14,1236,Dum House,Biryani,5,4.2,42,310.12,Bengaluru,1,0,0,2026-05,Thursday,Standard,0,0,11
+50699,2026-03-28,1120,Madras Meals,South Indian,9,4.7,45,172.03,Chennai,1,0,0,2026-03,Saturday,Standard,8,1,16
+50700,2026-02-25,1128,Little Italy,Italian,10,3.7,45,225.04,Coimbatore,1,0,0,2026-02,Wednesday,Standard,4,2,15
+50701,2026-08-05,1142,Royal Biryani,Biryani,14,2.7,29,163.8,Bengaluru,1,0,0,2026-08,Wednesday,Fast,0,0,22
+50702,2026-03-09,1057,Dosa Corner,South Indian,6,3.1,33,100.46,Chennai,1,0,0,2026-03,Monday,Standard,8,1,9
+50703,2026-02-13,1165,Wok Express,Chinese,9,4.4,52,256.36,Hyderabad,1,0,0,2026-02,Friday,Slow,2,3,29
+50704,2026-05-23,1058,Dosa Corner,South Indian,5,4.7,53,200.91,Coimbatore,1,0,0,2026-05,Saturday,Slow,8,2,9
+50705,2026-02-11,1021,Dosa Corner,South Indian,9,2.8,35,151.16,Chennai,1,0,0,2026-02,Wednesday,Standard,8,1,9
+50706,2026-05-19,1082,Sweet Treats,Desserts,6,4.9,40,199.37,Coimbatore,1,0,0,2026-05,Tuesday,Standard,3,2,26
+50707,2026-03-14,1069,Wok Express,Chinese,13,4.3,41,236.96,Bengaluru,1,0,0,2026-03,Saturday,Standard,2,0,29
+50708,2026-09-24,1131,Burger Box,Burgers,7,4.0,52,220.76,Coimbatore,1,0,0,2026-09,Thursday,Slow,1,2,3
+50709,2026-07-13,1087,Punjabi Tadka,North Indian,10,3.6,37,75.94,Bengaluru,1,0,0,2026-07,Monday,Standard,6,0,20
+50710,2026-06-04,1218,Cheese Crust,Pizza,9,5.0,22,83.88,Coimbatore,1,0,0,2026-06,Thursday,Fast,7,2,5
+50711,2026-09-03,1165,Pizza Town,Pizza,13,4.6,29,228.1,Bengaluru,1,0,0,2026-09,Thursday,Fast,7,0,19
+50712,2026-11-10,1216,Royal Biryani,Biryani,12,4.3,67,119.91,Chennai,1,0,1,2026-11,Tuesday,Slow,0,1,22
+50713,2026-08-06,1049,Little Italy,Italian,7,3.5,21,102.32,Chennai,1,0,0,2026-08,Thursday,Fast,4,1,15
+50714,2026-09-10,1147,Wok Express,Chinese,8,5.0,35,193.92,Chennai,1,0,0,2026-09,Thursday,Standard,2,1,29
+50715,2026-10-04,1115,Dragon Bowl,Chinese,4,4.0,57,100.93,Chennai,1,0,0,2026-10,Sunday,Slow,2,1,10
+50716,2026-10-04,1089,Bangkok Bites,Thai,11,4.2,26,132.21,Chennai,1,0,0,2026-10,Sunday,Fast,9,1,0
+50717,2026-03-13,1085,Grill Station,Burgers,5,4.0,12,240.69,Bengaluru,1,0,0,2026-03,Friday,Fast,1,0,12
+50718,2026-05-09,1128,Sugar Cloud,Desserts,10,3.5,12,82.98,Coimbatore,1,0,0,2026-05,Saturday,Fast,3,2,25
+50719,2026-07-05,1140,Madras Meals,South Indian,14,4.2,28,88.61,Chennai,1,0,0,2026-07,Sunday,Fast,8,1,16
+50720,2026-01-13,1249,Oven Story,Pizza,14,4.5,16,79.44,Chennai,1,0,0,2026-01,Tuesday,Fast,7,1,17
+50721,2026-11-25,1189,Bangkok Bites,Thai,12,3.7,44,111.33,Chennai,1,0,0,2026-11,Wednesday,Standard,9,1,0
+50722,2026-08-08,1169,Punjabi Tadka,North Indian,12,4.2,37,170.24,Coimbatore,1,0,0,2026-08,Saturday,Standard,6,2,20
+50723,2026-01-06,1161,Dosa Corner,South Indian,7,4.0,15,124.16,Chennai,1,0,0,2026-01,Tuesday,Fast,8,1,9
+50724,2026-08-27,1178,Cheese Crust,Pizza,5,4.6,18,322.63,Coimbatore,1,0,0,2026-08,Thursday,Fast,7,2,5
+50725,2026-04-22,1117,Royal Biryani,Biryani,12,3.8,48,201.32,Coimbatore,1,0,0,2026-04,Wednesday,Slow,0,2,22
+50726,2026-08-16,1196,Burger Box,Burgers,7,4.1,36,162.64,Coimbatore,1,0,0,2026-08,Sunday,Standard,1,2,3
+50727,2026-01-17,1127,Idli House,South Indian,4,4.3,50,290.13,Bengaluru,1,0,0,2026-01,Saturday,Slow,8,0,13
+50728,2026-03-14,1234,Burger Box,Burgers,16,3.8,45,90.12,Chennai,1,0,0,2026-03,Saturday,Standard,1,1,3
+50729,2026-01-12,1249,Delhi Darbar,North Indian,5,3.5,22,242.25,Chennai,1,0,0,2026-01,Monday,Fast,6,1,7
+50730,2026-03-27,1071,Madras Meals,South Indian,15,3.6,45,147.48,Chennai,1,0,0,2026-03,Friday,Standard,8,1,16
+50731,2026-06-29,1086,Idli House,South Indian,8,4.3,42,133.63,Chennai,1,0,0,2026-06,Monday,Standard,8,1,13
+50732,2026-05-02,1247,Burger Box,Burgers,8,3.8,14,215.94,Chennai,1,0,0,2026-05,Saturday,Fast,1,1,3
+50733,2026-07-23,1033,Biryani Hub,Biryani,12,3.8,22,136.23,Bengaluru,1,0,0,2026-07,Thursday,Fast,0,0,2
+50734,2026-03-11,1081,Royal Biryani,Biryani,6,4.4,60,178.01,Chennai,1,0,0,2026-03,Wednesday,Slow,0,1,22
+50735,2026-04-18,1152,Wok Express,Chinese,9,4.7,25,156.81,Hyderabad,1,0,0,2026-04,Saturday,Fast,2,3,29
+50736,2026-07-20,1061,Burrito Bay,Mexican,8,4.8,38,188.27,Chennai,1,0,0,2026-07,Monday,Standard,5,1,4
+50737,2026-02-21,1061,Chinatown Kitchen,Chinese,4,3.6,32,130.56,Bengaluru,1,0,0,2026-02,Saturday,Standard,2,0,6
+50738,2026-02-06,1098,Big Bite,Burgers,8,4.6,36,248.9,Bengaluru,1,0,0,2026-02,Friday,Standard,1,0,1
+50739,2026-04-27,1028,Wok Express,Chinese,9,5.0,33,65.37,Chennai,1,0,0,2026-04,Monday,Standard,2,1,29
+50740,2026-09-16,1186,Chinatown Kitchen,Chinese,7,4.1,44,218.85,Chennai,1,0,0,2026-09,Wednesday,Standard,2,1,6
+50741,2026-09-21,1043,Pasta Point,Italian,6,4.0,43,70.03,Coimbatore,1,0,0,2026-09,Monday,Standard,4,2,18
+50742,2026-10-30,1169,Punjabi Tadka,North Indian,9,3.8,35,116.86,Hyderabad,1,0,0,2026-10,Friday,Standard,6,3,20
+50743,2026-03-05,1167,Pizza Town,Pizza,6,3.3,25,207.49,Coimbatore,1,0,0,2026-03,Thursday,Fast,7,2,19
+50744,2026-02-11,1086,Pasta Point,Italian,10,4.5,28,66.28,Chennai,1,0,0,2026-02,Wednesday,Fast,4,1,18
+50745,2026-02-12,1177,Punjabi Tadka,North Indian,7,4.0,18,176.78,Coimbatore,1,0,0,2026-02,Thursday,Fast,6,2,20
+50746,2026-05-05,1017,Salsa Kitchen,Mexican,10,3.9,31,88.49,Chennai,1,0,0,2026-05,Tuesday,Standard,5,1,23
+50747,2026-09-27,1098,Dragon Bowl,Chinese,13,4.4,16,106.05,Hyderabad,1,0,0,2026-09,Sunday,Fast,2,3,10
+50748,2026-08-21,1198,Dum House,Biryani,13,4.5,38,103.88,Bengaluru,1,0,0,2026-08,Friday,Standard,0,0,11
+50749,2026-05-12,1238,Lemongrass,Thai,6,3.6,37,89.61,Chennai,1,0,0,2026-05,Tuesday,Standard,9,1,14
+50750,2026-01-02,1198,Royal Biryani,Biryani,9,3.6,46,75.31,Chennai,1,0,0,2026-01,Friday,Slow,0,1,22
+50751,2026-04-25,1098,Madras Meals,South Indian,7,3.6,24,416.56,Chennai,1,1,0,2026-04,Saturday,Fast,8,1,16
+50752,2026-01-01,1065,Bangkok Bites,Thai,5,5.0,22,151.09,Bengaluru,1,0,0,2026-01,Thursday,Fast,9,0,0
+50753,2026-11-27,1074,Dum House,Biryani,7,5.0,51,93.99,Hyderabad,1,0,0,2026-11,Friday,Slow,0,3,11
+50754,2026-03-06,1085,Dragon Bowl,Chinese,9,4.5,20,127.36,Chennai,1,0,0,2026-03,Friday,Fast,2,1,10
+50755,2026-05-05,1005,Madras Meals,South Indian,6,3.8,57,166.75,Coimbatore,1,0,0,2026-05,Tuesday,Slow,8,2,16
+50756,2026-09-13,1002,Burger Box,Burgers,8,,25,138.32,Hyderabad,0,0,0,2026-09,Sunday,Fast,1,3,3
+50757,2026-11-18,1022,Royal Biryani,Biryani,10,4.2,27,92.75,Chennai,1,0,0,2026-11,Wednesday,Fast,0,1,22
+50758,2026-05-23,1112,Biryani Hub,Biryani,8,5.0,44,109.44,Chennai,1,0,0,2026-05,Saturday,Standard,0,1,2
+50759,2026-11-24,1057,Burrito Bay,Mexican,13,4.2,39,279.66,Chennai,1,0,0,2026-11,Tuesday,Standard,5,1,4
+50760,2026-09-03,1066,Grill Station,Burgers,11,4.3,50,87.25,Chennai,1,0,0,2026-09,Thursday,Slow,1,1,12
+50761,2026-04-26,1074,Madras Meals,South Indian,14,2.3,17,66.78,Chennai,1,0,0,2026-04,Sunday,Fast,8,1,16
+50762,2026-10-30,1098,Punjabi Tadka,North Indian,5,,39,137.75,Hyderabad,0,0,0,2026-10,Friday,Standard,6,3,20
+50763,2026-03-31,1144,Punjabi Tadka,North Indian,11,3.1,34,68.77,Coimbatore,1,0,0,2026-03,Tuesday,Standard,6,2,20
+50764,2026-10-23,1112,Oven Story,Pizza,9,3.7,23,108.92,Chennai,1,0,0,2026-10,Friday,Fast,7,1,17
+50765,2026-02-11,1179,Dosa Corner,South Indian,7,4.0,55,93.38,Coimbatore,1,0,0,2026-02,Wednesday,Slow,8,2,9
+50766,2026-02-04,1125,Biryani Hub,Biryani,7,3.8,38,93.74,Bengaluru,1,0,0,2026-02,Wednesday,Standard,0,0,2
+50767,2026-02-10,1167,Oven Story,Pizza,13,3.6,33,169.24,Coimbatore,1,0,0,2026-02,Tuesday,Standard,7,2,17
+50768,2026-05-04,1086,Taco Fiesta,Mexican,14,3.6,39,184.14,Chennai,1,0,0,2026-05,Monday,Standard,5,1,27
+50769,2026-02-26,1076,Chinatown Kitchen,Chinese,12,3.9,17,114.13,Chennai,1,0,0,2026-02,Thursday,Fast,2,1,6
+50770,2026-10-21,1088,Big Bite,Burgers,12,3.8,22,157.2,Bengaluru,1,0,0,2026-10,Wednesday,Fast,1,0,1
+50771,2026-08-23,1239,Idli House,South Indian,6,4.0,33,111.6,Chennai,1,0,0,2026-08,Sunday,Standard,8,1,13
+50772,2026-04-06,1168,Big Bite,Burgers,9,4.0,37,196.44,Chennai,1,0,0,2026-04,Monday,Standard,1,1,1
+50773,2026-11-15,1038,Madras Meals,South Indian,10,4.8,49,84.36,Coimbatore,1,0,0,2026-11,Sunday,Slow,8,2,16
+50774,2026-05-12,1188,Dragon Bowl,Chinese,16,,25,176.68,Chennai,0,0,0,2026-05,Tuesday,Fast,2,1,10
+50775,2026-06-25,1059,Grill Station,Burgers,13,4.2,23,182.82,Hyderabad,1,0,0,2026-06,Thursday,Fast,1,3,12
+50776,2026-02-21,1138,Idli House,South Indian,8,4.0,41,469.28,Bengaluru,1,1,0,2026-02,Saturday,Standard,8,0,13
+50777,2026-02-07,1099,Spice Route,North Indian,10,3.9,33,74.48,Chennai,1,0,0,2026-02,Saturday,Standard,6,1,24
+50778,2026-01-05,1192,Pizza Town,Pizza,8,3.5,15,541.91,Chennai,1,1,0,2026-01,Monday,Fast,7,1,19
+50779,2026-08-01,1243,Pizza Town,Pizza,8,3.9,25,230.56,Coimbatore,1,0,0,2026-08,Saturday,Fast,7,2,19
+50780,2026-04-30,1063,Royal Biryani,Biryani,4,2.9,34,373.27,Coimbatore,1,1,0,2026-04,Thursday,Standard,0,2,22
+50781,2026-11-22,1049,Cheese Crust,Pizza,10,4.1,32,246.5,Bengaluru,1,0,0,2026-11,Sunday,Standard,7,0,5
+50782,2026-07-28,1192,Royal Biryani,Biryani,11,4.3,37,107.28,Coimbatore,1,0,0,2026-07,Tuesday,Standard,0,2,22
+50783,2026-08-05,1032,Spice Route,North Indian,11,3.5,21,220.53,Coimbatore,1,0,0,2026-08,Wednesday,Fast,6,2,24
+50784,2026-01-24,1135,Wok Express,Chinese,12,5.0,33,121.57,Hyderabad,1,0,0,2026-01,Saturday,Standard,2,3,29
+50785,2026-07-24,1021,Spice Route,North Indian,7,3.9,43,157.64,Coimbatore,1,0,0,2026-07,Friday,Standard,6,2,24
+50786,2026-08-14,1020,Thai Orchid,Thai,6,4.0,12,96.68,Coimbatore,1,0,0,2026-08,Friday,Fast,9,2,28
+50787,2026-08-06,1154,Royal Biryani,Biryani,5,4.9,33,120.85,Bengaluru,1,0,0,2026-08,Thursday,Standard,0,0,22
+50788,2026-07-30,1127,Chinatown Kitchen,Chinese,7,5.0,17,245.58,Bengaluru,1,0,0,2026-07,Thursday,Fast,2,0,6
+50789,2026-01-26,1068,Roma Cafe,Italian,12,3.3,34,199.75,Bengaluru,1,0,0,2026-01,Monday,Standard,4,0,21
+50790,2026-09-09,1110,Thai Orchid,Thai,11,3.6,19,260.06,Bengaluru,1,0,0,2026-09,Wednesday,Fast,9,0,28
+50791,2026-01-03,1116,Dosa Corner,South Indian,16,3.9,37,87.44,Coimbatore,1,0,0,2026-01,Saturday,Standard,8,2,9
+50792,2026-01-02,1214,Dum House,Biryani,10,3.5,52,70.69,Coimbatore,1,0,0,2026-01,Friday,Slow,0,2,11
+50793,2026-04-02,1143,Roma Cafe,Italian,5,4.5,24,269.29,Chennai,1,0,0,2026-04,Thursday,Fast,4,1,21
+50794,2026-01-02,1120,Dum House,Biryani,12,3.4,28,260.46,Bengaluru,1,0,0,2026-01,Friday,Fast,0,0,11
+50795,2026-05-30,1232,Madras Meals,South Indian,12,4.8,31,180.4,Chennai,1,0,0,2026-05,Saturday,Standard,8,1,16
+50796,2026-03-12,1213,Taco Fiesta,Mexican,10,4.4,37,198.08,Chennai,1,0,0,2026-03,Thursday,Standard,5,1,27
+50797,2026-01-04,1079,Thai Orchid,Thai,12,4.8,24,242.08,Hyderabad,1,0,0,2026-01,Sunday,Fast,9,3,28
+50798,2026-02-07,1214,Dum House,Biryani,10,3.4,32,177.98,Chennai,1,0,0,2026-02,Saturday,Standard,0,1,11
+50799,2026-03-11,1116,Cheese Crust,Pizza,5,3.8,27,208.83,Chennai,1,0,0,2026-03,Wednesday,Fast,7,1,5
+50800,2026-07-20,1092,Thai Orchid,Thai,12,4.6,29,236.67,Chennai,1,0,0,2026-07,Monday,Fast,9,1,28
+50801,2026-11-04,1014,Cheese Crust,Pizza,4,4.5,37,157.26,Chennai,1,0,0,2026-11,Wednesday,Standard,7,1,5
+50802,2026-09-09,1155,Idli House,South Indian,9,3.8,42,140.4,Coimbatore,1,0,0,2026-09,Wednesday,Standard,8,2,13
+50803,2026-10-14,1125,Dum House,Biryani,9,3.9,21,194.79,Chennai,1,0,0,2026-10,Wednesday,Fast,0,1,11
+50804,2026-10-19,1233,Dum House,Biryani,5,3.7,39,454.44,Chennai,1,1,0,2026-10,Monday,Standard,0,1,11
+50805,2026-06-03,1168,Dragon Bowl,Chinese,4,3.9,65,112.0,Chennai,1,0,1,2026-06,Wednesday,Slow,2,1,10
+50806,2026-05-13,1058,Oven Story,Pizza,5,3.4,49,135.12,Chennai,1,0,0,2026-05,Wednesday,Slow,7,1,17
+50807,2026-03-15,1028,Thai Orchid,Thai,7,3.3,28,74.41,Chennai,1,0,0,2026-03,Sunday,Fast,9,1,28
+50808,2026-10-01,1026,Thai Orchid,Thai,9,4.7,35,199.47,Coimbatore,1,0,0,2026-10,Thursday,Standard,9,2,28
+50809,2026-09-28,1113,Little Italy,Italian,10,3.9,34,129.22,Chennai,1,0,0,2026-09,Monday,Standard,4,1,15
+50810,2026-07-04,1191,Dosa Corner,South Indian,6,4.7,41,87.34,Chennai,1,0,0,2026-07,Saturday,Standard,8,1,9
+50811,2026-01-05,1066,Dessert Lab,Desserts,9,4.4,30,159.39,Hyderabad,1,0,0,2026-01,Monday,Fast,3,3,8
+50812,2026-10-20,1153,Big Bite,Burgers,8,4.2,31,321.37,Hyderabad,1,0,0,2026-10,Tuesday,Standard,1,3,1
+50813,2026-03-27,1248,Idli House,South Indian,10,3.5,29,139.99,Chennai,1,0,0,2026-03,Friday,Fast,8,1,13
+50814,2026-08-02,1131,Lemongrass,Thai,7,3.2,45,145.88,Chennai,1,0,0,2026-08,Sunday,Standard,9,1,14
+50815,2026-01-15,1200,Burrito Bay,Mexican,6,3.7,37,315.79,Coimbatore,1,0,0,2026-01,Thursday,Standard,5,2,4
+50816,2026-09-30,1044,Roma Cafe,Italian,2,5.0,37,163.65,Bengaluru,1,0,0,2026-09,Wednesday,Standard,4,0,21
+50817,2026-02-20,1097,Biryani Hub,Biryani,10,4.6,48,95.26,Hyderabad,1,0,0,2026-02,Friday,Slow,0,3,2
+50818,2026-09-10,1042,Chinatown Kitchen,Chinese,9,3.6,46,223.64,Coimbatore,1,0,0,2026-09,Thursday,Slow,2,2,6
+50819,2026-02-14,1244,Idli House,South Indian,4,3.7,46,272.07,Bengaluru,1,0,0,2026-02,Saturday,Slow,8,0,13
+50820,2026-07-10,1227,Chinatown Kitchen,Chinese,8,3.4,46,149.88,Hyderabad,1,0,0,2026-07,Friday,Slow,2,3,6
+50821,2026-05-02,1006,Burger Box,Burgers,10,3.0,50,173.94,Coimbatore,1,0,0,2026-05,Saturday,Slow,1,2,3
+50822,2026-07-06,1167,Madras Meals,South Indian,7,4.1,26,90.92,Chennai,1,0,0,2026-07,Monday,Fast,8,1,16
+50823,2026-08-02,1180,Wok Express,Chinese,6,5.0,31,110.86,Coimbatore,1,0,0,2026-08,Sunday,Standard,2,2,29
+50824,2026-05-29,1023,Dragon Bowl,Chinese,6,5.0,41,141.19,Chennai,1,0,0,2026-05,Friday,Standard,2,1,10
+50825,2026-06-19,1089,Dum House,Biryani,10,4.4,27,169.8,Chennai,1,0,0,2026-06,Friday,Fast,0,1,11
+50826,2026-07-28,1123,Lemongrass,Thai,9,3.6,30,124.1,Bengaluru,1,0,0,2026-07,Tuesday,Fast,9,0,14
+50827,2026-03-23,1178,Dragon Bowl,Chinese,10,3.1,36,138.82,Chennai,1,0,0,2026-03,Monday,Standard,2,1,10
+50828,2026-07-15,1171,Wok Express,Chinese,7,4.7,32,155.13,Chennai,1,0,0,2026-07,Wednesday,Standard,2,1,29
+50829,2026-09-03,1147,Pizza Town,Pizza,8,4.3,35,104.68,Hyderabad,1,0,0,2026-09,Thursday,Standard,7,3,19
+50830,2026-02-09,1197,Little Italy,Italian,7,3.8,23,145.33,Coimbatore,1,0,0,2026-02,Monday,Fast,4,2,15
+50831,2026-06-17,1051,Spice Route,North Indian,9,3.7,34,275.94,Chennai,1,0,0,2026-06,Wednesday,Standard,6,1,24
+50832,2026-02-12,1011,Roma Cafe,Italian,11,4.4,35,125.44,Chennai,1,0,0,2026-02,Thursday,Standard,4,1,21
+50833,2026-11-25,1248,Dosa Corner,South Indian,15,3.5,52,109.35,Chennai,1,0,0,2026-11,Wednesday,Slow,8,1,9
+50834,2026-07-30,1012,Spice Route,North Indian,12,4.2,31,419.18,Chennai,1,1,0,2026-07,Thursday,Standard,6,1,24
+50835,2026-06-28,1074,Little Italy,Italian,16,3.2,27,181.55,Bengaluru,1,0,0,2026-06,Sunday,Fast,4,0,15
+50836,2026-01-23,1008,Dragon Bowl,Chinese,7,5.0,41,115.84,Chennai,1,0,0,2026-01,Friday,Standard,2,1,10
+50837,2026-04-05,1152,Thai Orchid,Thai,11,3.6,12,219.11,Coimbatore,1,0,0,2026-04,Sunday,Fast,9,2,28
+50838,2026-06-09,1220,Dragon Bowl,Chinese,5,4.4,31,184.06,Chennai,1,0,0,2026-06,Tuesday,Standard,2,1,10
+50839,2026-09-01,1041,Biryani Hub,Biryani,6,3.2,31,126.9,Hyderabad,1,0,0,2026-09,Tuesday,Standard,0,3,2
+50840,2026-01-17,1164,Dum House,Biryani,8,3.9,39,160.45,Bengaluru,1,0,0,2026-01,Saturday,Standard,0,0,11
+50841,2026-04-22,1229,Dosa Corner,South Indian,12,4.6,48,143.86,Hyderabad,1,0,0,2026-04,Wednesday,Slow,8,3,9
+50842,2026-04-13,1085,Royal Biryani,Biryani,6,4.7,52,256.09,Coimbatore,1,0,0,2026-04,Monday,Slow,0,2,22
+50843,2026-11-10,1072,Delhi Darbar,North Indian,9,4.5,36,222.87,Bengaluru,1,0,0,2026-11,Tuesday,Standard,6,0,7
+50844,2026-03-27,1055,Dessert Lab,Desserts,10,3.9,18,62.53,Hyderabad,1,0,0,2026-03,Friday,Fast,3,3,8
+50845,2026-02-04,1137,Dosa Corner,South Indian,16,3.6,31,386.18,Bengaluru,1,1,0,2026-02,Wednesday,Standard,8,0,9
+50846,2026-01-30,1047,Wok Express,Chinese,7,3.3,30,144.06,Chennai,1,0,0,2026-01,Friday,Fast,2,1,29
+50847,2026-07-11,1143,Madras Meals,South Indian,7,5.0,40,356.05,Chennai,1,0,0,2026-07,Saturday,Standard,8,1,16
+50848,2026-06-28,1176,Sweet Treats,Desserts,8,4.1,35,226.38,Chennai,1,0,0,2026-06,Sunday,Standard,3,1,26
+50849,2026-04-14,1238,Little Italy,Italian,7,4.2,27,183.41,Chennai,1,0,0,2026-04,Tuesday,Fast,4,1,15
+50850,2026-06-14,1104,Royal Biryani,Biryani,5,4.8,23,157.22,Bengaluru,1,0,0,2026-06,Sunday,Fast,0,0,22
+50851,2026-05-02,1210,Dosa Corner,South Indian,4,4.4,27,567.62,Coimbatore,1,1,0,2026-05,Saturday,Fast,8,2,9
+50852,2026-05-14,1042,Oven Story,Pizza,9,3.9,25,145.15,Coimbatore,1,0,0,2026-05,Thursday,Fast,7,2,17
+50853,2026-10-17,1060,Spice Route,North Indian,9,4.5,50,121.26,Chennai,1,0,0,2026-10,Saturday,Slow,6,1,24
+50854,2026-11-08,1212,Salsa Kitchen,Mexican,5,3.6,26,126.27,Chennai,1,0,0,2026-11,Sunday,Fast,5,1,23
+50855,2026-08-12,1198,Delhi Darbar,North Indian,6,3.0,35,164.1,Chennai,1,0,0,2026-08,Wednesday,Standard,6,1,7
+50856,2026-01-25,1012,Punjabi Tadka,North Indian,12,4.9,44,163.97,Coimbatore,1,0,0,2026-01,Sunday,Standard,6,2,20
+50857,2026-01-13,1130,Madras Meals,South Indian,8,3.6,38,257.7,Bengaluru,1,0,0,2026-01,Tuesday,Standard,8,0,16
+50858,2026-11-15,1007,Roma Cafe,Italian,11,,23,230.72,Chennai,0,0,0,2026-11,Sunday,Fast,4,1,21
+50859,2026-08-18,1080,Dum House,Biryani,10,3.9,46,230.85,Bengaluru,1,0,0,2026-08,Tuesday,Slow,0,0,11
+50860,2026-04-12,1131,Dosa Corner,South Indian,9,3.6,40,148.01,Coimbatore,1,0,0,2026-04,Sunday,Standard,8,2,9
+50861,2026-07-22,1109,Big Bite,Burgers,9,4.7,12,222.39,Hyderabad,1,0,0,2026-07,Wednesday,Fast,1,3,1
+50862,2026-09-24,1003,Little Italy,Italian,12,4.2,46,233.13,Chennai,1,0,0,2026-09,Thursday,Slow,4,1,15
+50863,2026-08-10,1027,Biryani Hub,Biryani,13,3.8,45,158.27,Coimbatore,1,0,0,2026-08,Monday,Standard,0,2,2
+50864,2026-04-14,1114,Roma Cafe,Italian,9,3.2,37,185.98,Chennai,1,0,0,2026-04,Tuesday,Standard,4,1,21
+50865,2026-04-21,1107,Wok Express,Chinese,9,4.2,50,232.99,Chennai,1,0,0,2026-04,Tuesday,Slow,2,1,29
+50866,2026-03-10,1040,Royal Biryani,Biryani,7,2.4,45,180.37,Coimbatore,1,0,0,2026-03,Tuesday,Standard,0,2,22
+50867,2026-09-15,1230,Madras Meals,South Indian,14,4.2,47,188.29,Bengaluru,1,0,0,2026-09,Tuesday,Slow,8,0,16
+50868,2026-06-17,1161,Punjabi Tadka,North Indian,5,4.9,44,308.95,Chennai,1,0,0,2026-06,Wednesday,Standard,6,1,20
+50869,2026-10-20,1220,Salsa Kitchen,Mexican,13,4.0,42,181.01,Chennai,1,0,0,2026-10,Tuesday,Standard,5,1,23
+50870,2026-02-18,1129,Thai Orchid,Thai,5,4.8,16,124.78,Bengaluru,1,0,0,2026-02,Wednesday,Fast,9,0,28
+50871,2026-09-07,1247,Wok Express,Chinese,13,3.2,17,89.52,Coimbatore,1,0,0,2026-09,Monday,Fast,2,2,29
+50872,2026-11-27,1008,Delhi Darbar,North Indian,10,5.0,43,172.59,Coimbatore,1,0,0,2026-11,Friday,Standard,6,2,7
+50873,2026-03-16,1101,Biryani Hub,Biryani,11,4.7,48,141.29,Bengaluru,1,0,0,2026-03,Monday,Slow,0,0,2
+50874,2026-07-20,1160,Chinatown Kitchen,Chinese,11,4.3,27,235.98,Coimbatore,1,0,0,2026-07,Monday,Fast,2,2,6
+50875,2026-02-03,1124,Idli House,South Indian,9,3.6,25,333.61,Bengaluru,1,0,0,2026-02,Tuesday,Fast,8,0,13
+50876,2026-11-10,1176,Idli House,South Indian,7,3.5,39,103.2,Bengaluru,1,0,0,2026-11,Tuesday,Standard,8,0,13
+50877,2026-04-21,1107,Cheese Crust,Pizza,12,4.0,19,110.1,Bengaluru,1,0,0,2026-04,Tuesday,Fast,7,0,5
+50878,2026-11-12,1101,Dum House,Biryani,9,4.8,34,162.25,Bengaluru,1,0,0,2026-11,Thursday,Standard,0,0,11
+50879,2026-08-25,1004,Dosa Corner,South Indian,9,3.1,32,114.44,Chennai,1,0,0,2026-08,Tuesday,Standard,8,1,9
+50880,2026-02-01,1222,Delhi Darbar,North Indian,11,4.0,32,148.43,Chennai,1,0,0,2026-02,Sunday,Standard,6,1,7
+50881,2026-07-28,1198,Punjabi Tadka,North Indian,10,4.5,53,128.86,Hyderabad,1,0,0,2026-07,Tuesday,Slow,6,3,20
+50882,2026-05-12,1110,Pizza Town,Pizza,9,4.6,28,104.22,Chennai,1,0,0,2026-05,Tuesday,Fast,7,1,19
+50883,2026-04-16,1246,Dosa Corner,South Indian,4,4.5,37,237.85,Coimbatore,1,0,0,2026-04,Thursday,Standard,8,2,9
+50884,2026-02-02,1019,Madras Meals,South Indian,10,3.1,23,169.67,Bengaluru,1,0,0,2026-02,Monday,Fast,8,0,16
+50885,2026-02-12,1032,Burger Box,Burgers,11,4.7,43,373.78,Coimbatore,1,1,0,2026-02,Thursday,Standard,1,2,3
+50886,2026-04-17,1137,Delhi Darbar,North Indian,7,4.0,32,192.78,Coimbatore,1,0,0,2026-04,Friday,Standard,6,2,7
+50887,2026-09-22,1012,Royal Biryani,Biryani,7,3.3,48,292.9,Chennai,1,0,0,2026-09,Tuesday,Slow,0,1,22
+50888,2026-08-14,1139,Spice Route,North Indian,7,4.0,12,118.16,Coimbatore,1,0,0,2026-08,Friday,Fast,6,2,24
+50889,2026-06-28,1046,Dosa Corner,South Indian,8,2.7,35,117.5,Chennai,1,0,0,2026-06,Sunday,Standard,8,1,9
+50890,2026-08-10,1119,Delhi Darbar,North Indian,12,4.4,35,445.59,Hyderabad,1,1,0,2026-08,Monday,Standard,6,3,7
+50891,2026-05-05,1016,Cheese Crust,Pizza,8,3.9,43,124.71,Bengaluru,1,0,0,2026-05,Tuesday,Standard,7,0,5
+50892,2026-10-03,1129,Burrito Bay,Mexican,9,3.2,28,107.01,Bengaluru,1,0,0,2026-10,Saturday,Fast,5,0,4
+50893,2026-06-16,1063,Grill Station,Burgers,8,3.8,42,96.83,Coimbatore,1,0,0,2026-06,Tuesday,Standard,1,2,12
+50894,2026-05-31,1109,Wok Express,Chinese,10,3.5,29,388.42,Chennai,1,1,0,2026-05,Sunday,Fast,2,1,29
+50895,2026-02-10,1119,Royal Biryani,Biryani,4,3.6,37,144.95,Chennai,1,0,0,2026-02,Tuesday,Standard,0,1,22
+50896,2026-10-27,1245,Punjabi Tadka,North Indian,5,2.5,43,196.67,Chennai,1,0,0,2026-10,Tuesday,Standard,6,1,20
+50897,2026-02-04,1021,Punjabi Tadka,North Indian,15,2.9,25,175.59,Coimbatore,1,0,0,2026-02,Wednesday,Fast,6,2,20
+50898,2026-11-10,1158,Salsa Kitchen,Mexican,13,3.9,41,118.45,Coimbatore,1,0,0,2026-11,Tuesday,Standard,5,2,23
+50899,2026-10-31,1013,Idli House,South Indian,13,3.7,39,143.55,Coimbatore,1,0,0,2026-10,Saturday,Standard,8,2,13
+50900,2026-08-19,1162,Madras Meals,South Indian,5,4.6,33,239.98,Coimbatore,1,0,0,2026-08,Wednesday,Standard,8,2,16
+50901,2026-08-03,1004,Spice Route,North Indian,10,3.6,27,94.48,Hyderabad,1,0,0,2026-08,Monday,Fast,6,3,24
+50902,2026-11-10,1156,Madras Meals,South Indian,10,3.7,15,222.16,Chennai,1,0,0,2026-11,Tuesday,Fast,8,1,16
+50903,2026-04-11,1102,Delhi Darbar,North Indian,10,3.7,33,312.72,Bengaluru,1,0,0,2026-04,Saturday,Standard,6,0,7
+50904,2026-02-26,1250,Dum House,Biryani,6,3.9,33,187.09,Chennai,1,0,0,2026-02,Thursday,Standard,0,1,11
+50905,2026-08-03,1223,Chinatown Kitchen,Chinese,13,4.1,40,298.88,Coimbatore,1,0,0,2026-08,Monday,Standard,2,2,6
+50906,2026-06-05,1059,Taco Fiesta,Mexican,12,3.7,39,88.49,Chennai,1,0,0,2026-06,Friday,Standard,5,1,27
+50907,2026-03-05,1247,Grill Station,Burgers,4,4.4,45,71.99,Coimbatore,1,0,0,2026-03,Thursday,Standard,1,2,12
+50908,2026-03-03,1128,Wok Express,Chinese,2,5.0,45,182.95,Chennai,1,0,0,2026-03,Tuesday,Standard,2,1,29
+50909,2026-03-03,1027,Punjabi Tadka,North Indian,10,3.5,66,125.98,Chennai,1,0,1,2026-03,Tuesday,Slow,6,1,20
+50910,2026-04-04,1069,Chinatown Kitchen,Chinese,10,4.3,39,243.58,Bengaluru,1,0,0,2026-04,Saturday,Standard,2,0,6
+50911,2026-01-26,1025,Biryani Hub,Biryani,7,4.0,27,142.64,Chennai,1,0,0,2026-01,Monday,Fast,0,1,2
+50912,2026-05-01,1131,Punjabi Tadka,North Indian,13,4.7,42,175.25,Coimbatore,1,0,0,2026-05,Friday,Standard,6,2,20
+50913,2026-02-19,1097,Royal Biryani,Biryani,11,4.1,52,170.11,Coimbatore,1,0,0,2026-02,Thursday,Slow,0,2,22
+50914,2026-09-09,1196,Dragon Bowl,Chinese,9,3.5,39,172.57,Coimbatore,1,0,0,2026-09,Wednesday,Standard,2,2,10
+50915,2026-02-05,1025,Biryani Hub,Biryani,9,3.2,15,128.48,Bengaluru,1,0,0,2026-02,Thursday,Fast,0,0,2
+50916,2026-10-16,1148,Chinatown Kitchen,Chinese,8,4.4,40,88.76,Coimbatore,1,0,0,2026-10,Friday,Standard,2,2,6
+50917,2026-04-10,1162,Punjabi Tadka,North Indian,11,3.3,28,148.62,Chennai,1,0,0,2026-04,Friday,Fast,6,1,20
+50918,2026-11-20,1154,Thai Orchid,Thai,12,4.8,21,314.98,Chennai,1,0,0,2026-11,Friday,Fast,9,1,28
+50919,2026-11-25,1126,Oven Story,Pizza,8,4.4,36,124.71,Bengaluru,1,0,0,2026-11,Wednesday,Standard,7,0,17
+50920,2026-05-16,1133,Dosa Corner,South Indian,9,4.1,21,124.41,Coimbatore,1,0,0,2026-05,Saturday,Fast,8,2,9
+50921,2026-07-13,1227,Salsa Kitchen,Mexican,14,3.1,44,176.08,Hyderabad,1,0,0,2026-07,Monday,Standard,5,3,23
+50922,2026-08-09,1189,Pasta Point,Italian,10,4.4,41,96.57,Coimbatore,1,0,0,2026-08,Sunday,Standard,4,2,18
+50923,2026-10-06,1220,Burrito Bay,Mexican,3,5.0,33,257.64,Bengaluru,1,0,0,2026-10,Tuesday,Standard,5,0,4
+50924,2026-11-22,1221,Grill Station,Burgers,7,3.7,28,100.81,Hyderabad,1,0,0,2026-11,Sunday,Fast,1,3,12
+50925,2026-02-24,1009,Chinatown Kitchen,Chinese,4,3.5,32,144.0,Bengaluru,1,0,0,2026-02,Tuesday,Standard,2,0,6
+50926,2026-04-20,1116,Madras Meals,South Indian,6,3.9,26,514.15,Coimbatore,1,1,0,2026-04,Monday,Fast,8,2,16
+50927,2026-05-29,1230,Punjabi Tadka,North Indian,13,4.3,33,98.09,Coimbatore,1,0,0,2026-05,Friday,Standard,6,2,20
+50928,2026-09-22,1178,Dum House,Biryani,8,3.7,12,318.16,Coimbatore,1,0,0,2026-09,Tuesday,Fast,0,2,11
+50929,2026-06-11,1134,Royal Biryani,Biryani,9,4.6,37,173.22,Coimbatore,1,0,0,2026-06,Thursday,Standard,0,2,22
+50930,2026-07-06,1211,Delhi Darbar,North Indian,6,5.0,35,184.57,Chennai,1,0,0,2026-07,Monday,Standard,6,1,7
+50931,2026-05-09,1060,Madras Meals,South Indian,10,4.2,44,113.95,Bengaluru,1,0,0,2026-05,Saturday,Standard,8,0,16
+50932,2026-04-18,1172,Grill Station,Burgers,9,3.8,37,234.97,Chennai,1,0,0,2026-04,Saturday,Standard,1,1,12
+50933,2026-03-09,1121,Sugar Cloud,Desserts,12,4.3,44,139.12,Chennai,1,0,0,2026-03,Monday,Standard,3,1,25
+50934,2026-03-07,1139,Dum House,Biryani,6,4.8,41,97.86,Bengaluru,1,0,0,2026-03,Saturday,Standard,0,0,11
+50935,2026-05-24,1194,Delhi Darbar,North Indian,8,4.1,44,315.78,Chennai,1,0,0,2026-05,Sunday,Standard,6,1,7
+50936,2026-02-22,1175,Punjabi Tadka,North Indian,8,4.3,60,137.88,Bengaluru,1,0,0,2026-02,Sunday,Slow,6,0,20
+50937,2026-05-08,1108,Idli House,South Indian,4,4.5,40,71.04,Hyderabad,1,0,0,2026-05,Friday,Standard,8,3,13
+50938,2026-11-17,1108,Bangkok Bites,Thai,11,3.4,36,145.34,Hyderabad,1,0,0,2026-11,Tuesday,Standard,9,3,0
+50939,2026-07-26,1201,Idli House,South Indian,8,4.3,48,235.95,Bengaluru,1,0,0,2026-07,Sunday,Slow,8,0,13
+50940,2026-11-16,1213,Dum House,Biryani,6,3.1,31,219.59,Coimbatore,1,0,0,2026-11,Monday,Standard,0,2,11
+50941,2026-08-04,1216,Delhi Darbar,North Indian,8,3.6,33,122.93,Coimbatore,1,0,0,2026-08,Tuesday,Standard,6,2,7
+50942,2026-03-09,1226,Dum House,Biryani,6,4.7,40,105.65,Coimbatore,1,0,0,2026-03,Monday,Standard,0,2,11
+50943,2026-03-03,1214,Biryani Hub,Biryani,8,4.6,37,88.7,Chennai,1,0,0,2026-03,Tuesday,Standard,0,1,2
+50944,2026-07-29,1131,Burger Box,Burgers,12,3.8,35,162.35,Chennai,1,0,0,2026-07,Wednesday,Standard,1,1,3
+50945,2026-11-23,1076,Punjabi Tadka,North Indian,5,5.0,43,175.55,Bengaluru,1,0,0,2026-11,Monday,Standard,6,0,20
+50946,2026-02-21,1220,Idli House,South Indian,11,3.1,19,225.66,Chennai,1,0,0,2026-02,Saturday,Fast,8,1,13
+50947,2026-04-26,1030,Idli House,South Indian,10,3.9,56,153.38,Chennai,1,0,0,2026-04,Sunday,Slow,8,1,13
+50948,2026-03-06,1218,Thai Orchid,Thai,11,4.2,39,151.35,Bengaluru,1,0,0,2026-03,Friday,Standard,9,0,28
+50949,2026-05-10,1240,Salsa Kitchen,Mexican,11,,30,144.7,Chennai,0,0,0,2026-05,Sunday,Fast,5,1,23
+50950,2026-06-26,1021,Dum House,Biryani,8,3.9,52,175.69,Chennai,1,0,0,2026-06,Friday,Slow,0,1,11
+50951,2026-10-05,1156,Dum House,Biryani,6,3.3,37,154.45,Chennai,1,0,0,2026-10,Monday,Standard,0,1,11
+50952,2026-06-12,1248,Dum House,Biryani,8,3.3,37,250.28,Bengaluru,1,0,0,2026-06,Friday,Standard,0,0,11
+50953,2026-11-28,1218,Punjabi Tadka,North Indian,6,3.8,32,188.65,Bengaluru,1,0,0,2026-11,Saturday,Standard,6,0,20
+50954,2026-06-01,1190,Lemongrass,Thai,4,2.8,49,172.19,Bengaluru,1,0,0,2026-06,Monday,Slow,9,0,14
+50955,2026-08-24,1161,Wok Express,Chinese,4,3.5,34,160.97,Chennai,1,0,0,2026-08,Monday,Standard,2,1,29
+50956,2026-06-07,1213,Chinatown Kitchen,Chinese,10,2.8,28,107.36,Bengaluru,1,0,0,2026-06,Sunday,Fast,2,0,6
+50957,2026-11-23,1163,Little Italy,Italian,11,4.1,44,163.97,Coimbatore,1,0,0,2026-11,Monday,Standard,4,2,15
+50958,2026-04-16,1180,Dosa Corner,South Indian,9,4.1,48,122.62,Coimbatore,1,0,0,2026-04,Thursday,Slow,8,2,9
+50959,2026-11-02,1034,Idli House,South Indian,7,3.8,52,191.7,Coimbatore,1,0,0,2026-11,Monday,Slow,8,2,13
+50960,2026-09-12,1041,Cheese Crust,Pizza,6,4.6,40,149.31,Coimbatore,1,0,0,2026-09,Saturday,Standard,7,2,5
+50961,2026-04-23,1051,Madras Meals,South Indian,8,3.8,47,346.87,Coimbatore,1,0,0,2026-04,Thursday,Slow,8,2,16
+50962,2026-01-30,1175,Biryani Hub,Biryani,8,4.0,33,92.96,Bengaluru,1,0,0,2026-01,Friday,Standard,0,0,2
+50963,2026-01-12,1082,Punjabi Tadka,North Indian,9,3.4,44,40.64,Chennai,1,0,0,2026-01,Monday,Standard,6,1,20
+50964,2026-06-26,1058,Wok Express,Chinese,10,2.5,41,185.02,Coimbatore,1,0,0,2026-06,Friday,Standard,2,2,29
+50965,2026-02-15,1075,Delhi Darbar,North Indian,12,3.9,39,122.8,Coimbatore,1,0,0,2026-02,Sunday,Standard,6,2,7
+50966,2026-06-20,1185,Wok Express,Chinese,7,3.8,18,176.35,Coimbatore,1,0,0,2026-06,Saturday,Fast,2,2,29
+50967,2026-05-10,1023,Oven Story,Pizza,9,5.0,30,94.06,Coimbatore,1,0,0,2026-05,Sunday,Fast,7,2,17
+50968,2026-09-02,1176,Delhi Darbar,North Indian,10,4.4,34,387.24,Hyderabad,1,1,0,2026-09,Wednesday,Standard,6,3,7
+50969,2026-07-22,1128,Dum House,Biryani,8,3.7,41,137.84,Bengaluru,1,0,0,2026-07,Wednesday,Standard,0,0,11
+50970,2026-08-14,1150,Roma Cafe,Italian,7,4.1,58,119.27,Bengaluru,1,0,0,2026-08,Friday,Slow,4,0,21
+50971,2026-03-21,1017,Biryani Hub,Biryani,9,4.6,45,384.03,Bengaluru,1,1,0,2026-03,Saturday,Standard,0,0,2
+50972,2026-11-06,1069,Thai Orchid,Thai,10,4.3,26,239.4,Chennai,1,0,0,2026-11,Friday,Fast,9,1,28
+50973,2026-02-04,1108,Oven Story,Pizza,9,5.0,29,306.52,Bengaluru,1,0,0,2026-02,Wednesday,Fast,7,0,17
+50974,2026-02-21,1139,Delhi Darbar,North Indian,14,3.5,48,151.79,Coimbatore,1,0,0,2026-02,Saturday,Slow,6,2,7
+50975,2026-06-10,1094,Dosa Corner,South Indian,10,4.6,31,167.52,Chennai,1,0,0,2026-06,Wednesday,Standard,8,1,9
+50976,2026-03-25,1015,Delhi Darbar,North Indian,10,3.7,44,125.4,Chennai,1,0,0,2026-03,Wednesday,Standard,6,1,7
+50977,2026-11-24,1091,Biryani Hub,Biryani,12,4.1,37,118.98,Chennai,1,0,0,2026-11,Tuesday,Standard,0,1,2
+50978,2026-01-26,1163,Idli House,South Indian,8,3.6,34,196.21,Chennai,1,0,0,2026-01,Monday,Standard,8,1,13
+50979,2026-08-13,1033,Little Italy,Italian,8,3.9,29,138.96,Chennai,1,0,0,2026-08,Thursday,Fast,4,1,15
+50980,2026-11-13,1212,Biryani Hub,Biryani,7,4.1,12,445.58,Chennai,1,1,0,2026-11,Friday,Fast,0,1,2
+50981,2026-06-03,1125,Dragon Bowl,Chinese,7,4.4,39,239.64,Bengaluru,1,0,0,2026-06,Wednesday,Standard,2,0,10
+50982,2026-10-20,1016,Burger Box,Burgers,13,4.0,23,382.78,Chennai,1,1,0,2026-10,Tuesday,Fast,1,1,3
+50983,2026-04-05,1162,Dosa Corner,South Indian,9,2.4,22,60.17,Coimbatore,1,0,0,2026-04,Sunday,Fast,8,2,9
+50984,2026-08-13,1066,Madras Meals,South Indian,9,3.9,38,384.88,Bengaluru,1,1,0,2026-08,Thursday,Standard,8,0,16
+50985,2026-09-24,1227,Cheese Crust,Pizza,4,5.0,44,56.08,Chennai,1,0,0,2026-09,Thursday,Standard,7,1,5
+50986,2026-02-10,1168,Pasta Point,Italian,12,3.9,17,93.0,Bengaluru,1,0,0,2026-02,Tuesday,Fast,4,0,18
+50987,2026-05-13,1248,Pizza Town,Pizza,10,5.0,44,74.54,Bengaluru,1,0,0,2026-05,Wednesday,Standard,7,0,19
+50988,2026-03-07,1156,Wok Express,Chinese,13,3.9,25,182.98,Chennai,1,0,0,2026-03,Saturday,Fast,2,1,29
+50989,2026-07-29,1047,Spice Route,North Indian,9,3.0,40,162.68,Chennai,1,0,0,2026-07,Wednesday,Standard,6,1,24
+50990,2026-06-02,1167,Big Bite,Burgers,6,3.7,40,234.56,Chennai,1,0,0,2026-06,Tuesday,Standard,1,1,1
+50991,2026-06-21,1198,Grill Station,Burgers,7,3.6,32,157.62,Chennai,1,0,0,2026-06,Sunday,Standard,1,1,12
+50992,2026-11-21,1201,Cheese Crust,Pizza,6,3.9,34,284.66,Chennai,1,0,0,2026-11,Saturday,Standard,7,1,5
+50993,2026-02-28,1148,Delhi Darbar,North Indian,8,3.2,30,107.8,Chennai,1,0,0,2026-02,Saturday,Fast,6,1,7
+50994,2026-07-03,1124,Dum House,Biryani,11,,39,287.63,Chennai,0,0,0,2026-07,Friday,Standard,0,1,11
+50995,2026-06-29,1001,Chinatown Kitchen,Chinese,7,3.8,37,161.77,Coimbatore,1,0,0,2026-06,Monday,Standard,2,2,6
+50996,2026-11-18,1200,Madras Meals,South Indian,7,4.8,27,473.49,Chennai,1,1,0,2026-11,Wednesday,Fast,8,1,16
+50997,2026-11-20,1247,Lemongrass,Thai,9,3.2,20,242.83,Bengaluru,1,0,0,2026-11,Friday,Fast,9,0,14
+50998,2026-01-12,1087,Madras Meals,South Indian,8,4.2,46,143.07,Chennai,1,0,0,2026-01,Monday,Slow,8,1,16
+50999,2026-03-09,1128,Sugar Cloud,Desserts,10,4.3,36,161.53,Bengaluru,1,0,0,2026-03,Monday,Standard,3,0,25
+51000,2026-11-25,1191,Roma Cafe,Italian,4,4.5,43,104.16,Chennai,1,0,0,2026-11,Wednesday,Standard,4,1,21

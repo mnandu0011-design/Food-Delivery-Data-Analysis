@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Project methodology">
+  <title>About Project | Food Delivery Data Analysis</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8D%AB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body data-page="about" data-title="About Project">
+  <div class="page-loader" id="page-loader" role="status"><div class="loader-cup"></div><p>Preparing your analysis…</p></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar navigation"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+<main class="content">
+      <div class="page-head page-enter"><span class="eyebrow">About Project</span><h1>About This Project</h1><p>Objectives, dataset, preprocessing, technology, SQL analysis and visualisation methods.</p></div>
+      <div id="page-error"></div>
+      <div class="grid two">
+        <div class="card reveal prose"><h3>Project objectives</h3><ul style="margin-top:10px"><li>Analyse delivery time and delivery performance.</li><li>Study restaurant ratings and customer satisfaction.</li>
+          <li>Understand customer ordering behaviour and order patterns.</li><li>Find popular cuisines and restaurant preferences.</li><li>Measure overall food delivery business performance.</li></ul></div>
+        <div class="card reveal prose" style="--d:.1s"><h3>Dataset details</h3><p style="margin-top:10px"><strong>File:</strong> food_delivery_analysis_dataset.csv (original kept unchanged; cleaned copy saved separately).</p>
+          <p><strong>Columns:</strong> order_id, order_date, customer_id, restaurant_name, cuisine_type, customer_orders, restaurant_rating, delivery_time_minutes, order_amount, city.</p>
+          <p id="datasetSource"><strong>Source:</strong> loading…</p></div>
+      </div>
+      <div class="card reveal" style="margin-bottom:22px"><h3>Data preprocessing &amp; cleaning report</h3><p class="sub">Live values from the cleaning run stored in the database.</p>
+        <div id="cleaning"><div class="state"><div class="spinner"></div></div></div><div id="cleaningTable"></div><ol class="prose" id="methods" style="margin-top:14px;padding-left:20px"></ol></div>
+      <div class="grid two">
+        <div class="card reveal"><h3>Technologies used</h3><div class="tech-list" style="margin-top:12px"><span>Python</span><span>Flask</span><span>Pandas</span><span>NumPy</span><span>SQLite</span><span>Matplotlib</span><span>Seaborn</span><span>Chart.js</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GitHub</span><span>Render</span></div></div>
+        <div class="card reveal prose" style="--d:.1s"><h3>Visualisation methods</h3><p style="margin-top:10px"><strong>Static:</strong> Matplotlib &amp; Seaborn charts generated from the database (gallery below).</p>
+          <p><strong>Interactive:</strong> Chart.js charts fed by Flask REST APIs with tooltips, legends and animated loading.</p></div>
+      </div>
+      <h2 style="margin:28px 0 6px">SQL analysis</h2><p class="sub">Each query from <code>sql/queries.sql</code> is executed on the SQLite database right now; the output below is real.</p>
+      <div id="sqlList"><div class="state"><div class="spinner"></div></div></div>
+      <h2 style="margin:28px 0 12px">Matplotlib / Seaborn charts</h2><div class="gallery" id="gallery"><div class="state"><div class="spinner"></div></div></div>
+      </main>
+      <footer class="footer" id="footer"></footer>
+    </div>
+  </div>
+  <script src="/js/script.js"></script>
+</body>
+</html>

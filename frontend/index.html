@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Food Delivery Data Analysis - FDE mini project">
+  <title>Home | Food Delivery Data Analysis</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8D%AB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body data-page="home" data-title="Home">
+  <div class="page-loader" id="page-loader" role="status"><div class="loader-cup"></div><p>Preparing your analysis…</p></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar navigation"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+<section class="hero" id="top">
+        <span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span>
+        <div class="hero-inner">
+          <div class="fade-in">
+            <span class="eyebrow">Foundation of Data Engineering · Mini Project</span>
+            <h1>Food Delivery <em>Data Analysis</em></h1>
+            <p class="lead">From raw CSV to clean data, a SQLite database, SQL insights and interactive charts: understand delivery speed, restaurant ratings, customer behaviour and cuisine popularity in one place.</p>
+            <div class="hero-actions">
+              <a class="btn" href="/dashboard">Explore Dashboard →</a>
+              <a class="btn outline" href="#objective">Project Objective</a>
+            </div>
+          </div>
+          <div class="hero-art fade-in" style="--d:.2s">
+            <svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="heroArtTitle">
+              <title id="heroArtTitle">Food delivery rider on a scooter carrying an insulated delivery bag to a customer location</title>
+              <!-- ground shadow + speed lines -->
+              <ellipse cx="205" cy="294" rx="160" ry="13" fill="#2a1a17" opacity=".35"/>
+              <path d="M8 246h34M0 262h42M12 278h30" stroke="#C68E50" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+              <!-- headlight beam -->
+              <path d="M322 160 L392 138 L392 184 Z" fill="#FFF8E7" opacity=".14"/>
+              <!-- delivery destination pin + dotted route -->
+              <path d="M300 96 C 270 62 190 70 128 112" fill="none" stroke="#C68E50" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" opacity=".8"/>
+              <circle cx="335" cy="64" r="30" fill="#FFF8E7"/>
+              <path d="M335 84 C326 72 321 65 321 58 A14 14 0 1 1 349 58 C349 65 344 72 335 84 Z" fill="#A9702F"/>
+              <circle cx="335" cy="58" r="5.5" fill="#FFF8E7"/>
+              <!-- wheels -->
+              <circle cx="105" cy="262" r="31" fill="#2a1a17" stroke="#FFF8E7" stroke-width="9"/><circle cx="105" cy="262" r="9" fill="#C68E50"/>
+              <circle cx="305" cy="262" r="31" fill="#2a1a17" stroke="#FFF8E7" stroke-width="9"/><circle cx="305" cy="262" r="9" fill="#C68E50"/>
+              <!-- scooter body -->
+              <rect x="170" y="236" width="98" height="14" rx="7" fill="#E8DCC8"/>
+              <path d="M62 240 C60 214 84 204 118 204 L182 204 C192 218 192 232 184 244 L96 244 Z" fill="#C68E50"/>
+              <path d="M66 238 C80 244 130 246 184 244" fill="none" stroke="#A9702F" stroke-width="3" opacity=".6"/>
+              <path d="M262 240 L292 152" stroke="#E8DCC8" stroke-width="13" stroke-linecap="round"/>
+              <path d="M292 152 L305 262" stroke="#E8DCC8" stroke-width="8" stroke-linecap="round"/>
+              <path d="M278 236 Q305 208 336 236" fill="none" stroke="#C68E50" stroke-width="10" stroke-linecap="round"/>
+              <rect x="120" y="190" width="72" height="15" rx="7.5" fill="#5D4037" stroke="#E8DCC8" stroke-width="2"/>
+              <!-- windshield, handlebar, headlight -->
+              <path d="M297 148 L289 112 Q306 108 318 118 L312 148 Z" fill="#FFF8E7" opacity=".28" stroke="#E8DCC8" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M280 148 L308 143" stroke="#E8DCC8" stroke-width="10" stroke-linecap="round"/>
+              <circle cx="321" cy="160" r="10" fill="#FFF8E7"/><circle cx="321" cy="160" r="5" fill="#C68E50"/>
+              <!-- rear rack + insulated delivery bag -->
+              <rect x="18" y="198" width="98" height="8" rx="4" fill="#E8DCC8"/>
+              <rect x="18" y="116" width="98" height="84" rx="14" fill="#C68E50" stroke="#A9702F" stroke-width="3"/>
+              <path d="M18 130 a14 14 0 0 1 14 -14 h70 a14 14 0 0 1 14 14 v8 h-98 Z" fill="#A9702F"/>
+              <rect x="52" y="124" width="30" height="7" rx="3.5" fill="#FFF8E7" opacity=".9"/>
+              <circle cx="67" cy="168" r="19" fill="#FFF8E7"/>
+              <path d="M53 168 h28 a14 14 0 0 1 -28 0 Z" fill="#5D4037"/>
+              <path d="M60 160 q-3 -5 0 -9 M67 160 q-3 -5 0 -9 M74 160 q-3 -5 0 -9" fill="none" stroke="#C68E50" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M28 142 v50 M106 142 v50" stroke="#A9702F" stroke-width="3" opacity=".55"/>
+              <!-- rider: legs, torso, arm, head, helmet -->
+              <path d="M158 196 L214 202 L228 238" fill="none" stroke="#A1887F" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+              <ellipse cx="236" cy="240" rx="15" ry="7" fill="#3E2723"/>
+              <path d="M136 196 C132 152 150 120 178 114 C202 109 214 126 210 152 L202 196 Z" fill="#FFF8E7"/>
+              <path d="M146 150 C160 158 184 160 206 150" fill="none" stroke="#C68E50" stroke-width="5" stroke-linecap="round"/>
+              <path d="M196 130 Q242 128 282 148" fill="none" stroke="#E8DCC8" stroke-width="15" stroke-linecap="round"/>
+              <circle cx="286" cy="148" r="8" fill="#D9A878"/>
+              <circle cx="190" cy="88" r="20" fill="#D9A878"/>
+              <path d="M165 88 A25 25 0 0 1 215 88 Z" fill="#C68E50" stroke="#A9702F" stroke-width="3" stroke-linejoin="round"/>
+              <rect x="195" y="82" width="23" height="8" rx="4" fill="#3E2723"/>
+            </svg>
+          </div>
+        </div>
+      </section>
+      <section class="stats-strip" id="hero-stats">
+        <div id="hero-stats-error"></div>
+        <div class="grid">
+          <div class="card kpi reveal" style="--d:0s"><div class="icon" aria-hidden="true">🧾</div><div class="label">Total Orders</div>
+          <div class="value"><span class="counter" data-key="total_orders" data-decimals="0" data-prefix="" data-suffix="">0</span></div><div class="hint">From the database</div></div>
+          <div class="card kpi reveal" style="--d:0.08s"><div class="icon" aria-hidden="true">👥</div><div class="label">Customers</div>
+          <div class="value"><span class="counter" data-key="total_customers" data-decimals="0" data-prefix="" data-suffix="">0</span></div><div class="hint">Unique customers</div></div>
+          <div class="card kpi reveal" style="--d:0.16s"><div class="icon" aria-hidden="true">⭐</div><div class="label">Avg Rating</div>
+          <div class="value"><span class="counter" data-key="avg_rating" data-decimals="2" data-prefix="" data-suffix="">0</span></div><div class="hint">Out of 5</div></div>
+          <div class="card kpi reveal" style="--d:0.24s"><div class="icon" aria-hidden="true">🛵</div><div class="label">Avg Delivery</div>
+          <div class="value"><span class="counter" data-key="avg_delivery_time" data-decimals="1" data-prefix="" data-suffix="">0</span></div><div class="hint">Minutes</div></div>
+        </div>
+      </section>
+      <section class="section" id="objective">
+        <span class="eyebrow">Project objective</span>
+        <h2>What does this project answer?</h2>
+        <p class="lead">The goal is to analyse food delivery data to understand how fast food arrives, how customers rate restaurants, how people order, which cuisines win, and how the business performs overall.</p>
+        <div class="grid three">
+          <a class="card feature reveal" href="/delivery" aria-label="Delivery performance: open page"><span class="emoji" aria-hidden="true">🛵</span><h3>Delivery performance</h3><p class="sub">Average, fastest and slowest delivery times, distribution and speed categories.</p><span class="go" aria-hidden="true">Open page <b>→</b></span></a>
+          <a class="card feature reveal" style="--d:.1s" href="/restaurants" aria-label="Ratings and satisfaction: open page"><span class="emoji" aria-hidden="true">⭐</span><h3>Ratings &amp; satisfaction</h3><p class="sub">Best and weakest restaurants, rating distribution and restaurant comparison.</p><span class="go" aria-hidden="true">Open page <b>→</b></span></a>
+          <a class="card feature reveal" style="--d:.2s" href="/customers" aria-label="Customer behaviour: open page"><span class="emoji" aria-hidden="true">👥</span><h3>Customer behaviour</h3><p class="sub">Most active customers, repeat orders, trends over time and city-wise orders.</p><span class="go" aria-hidden="true">Open page <b>→</b></span></a>
+          <a class="card feature reveal" href="/cuisines" aria-label="Popular cuisines: open page"><span class="emoji" aria-hidden="true">🍛</span><h3>Popular cuisines</h3><p class="sub">Order counts, revenue and popularity comparison across cuisines.</p><span class="go" aria-hidden="true">Open page <b>→</b></span></a>
+          <a class="card feature reveal" style="--d:.1s" href="/about" aria-label="SQL and database: open page"><span class="emoji" aria-hidden="true">🗄️</span><h3>SQL &amp; database</h3><p class="sub">Ten SQL queries on SQLite with their real outputs shown on the About page.</p><span class="go" aria-hidden="true">Open page <b>→</b></span></a>
+          <a class="card feature reveal" style="--d:.2s" href="/explorer" aria-label="Data explorer: open page"><span class="emoji" aria-hidden="true">🔎</span><h3>Data explorer</h3><p class="sub">Search, sort, filter and page through the cleaned dataset.</p><span class="go" aria-hidden="true">Open page <b>→</b></span></a>
+        </div>
+        <div class="note-banner reveal" id="dataset-note">Loading dataset information…</div>
+        <p style="text-align:center;margin:26px 0 40px"><a class="btn" href="/dashboard">Explore Dashboard →</a></p>
+      </section>
+      <footer class="footer" id="footer"></footer>
+    </div>
+  </div>
+  <script src="/js/script.js"></script>
+</body>
+</html>
