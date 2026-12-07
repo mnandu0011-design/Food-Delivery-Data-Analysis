@@ -5,7 +5,25 @@ A college mini-project that cleans a real food-delivery dataset, stores it in SQ
 **Theme colours:** Forest Green `#123C32` · Warm Cream `#F5F1E8` · Emerald Green `#087F5B`
 
 ---
+## 📊 Dataset Source
 
+The Food Delivery Data Analysis project uses the `food_order.csv` dataset obtained from Hugging Face.
+
+**Original Dataset Details:**
+- **Dataset Name:** Ahsan81 Food Ordering and Delivery App Dataset
+- **CSV File:** `food_order.csv`
+- **Source Platform:** Hugging Face
+- **Dataset Repository:** [jason1966/ahsan81_food-ordering-and-delivery-app-dataset](https://huggingface.co/datasets/jason1966/ahsan81_food-ordering-and-delivery-app-dataset)
+- **Original CSV File:** [View food_order.csv](https://huggingface.co/datasets/jason1966/ahsan81_food-ordering-and-delivery-app-dataset/blob/main/food_order.csv)
+- **Direct Download:** [Download CSV](https://huggingface.co/datasets/jason1966/ahsan81_food-ordering-and-delivery-app-dataset/resolve/main/food_order.csv)
+
+**Dataset Location in This Project:**
+
+`data/food_order.csv`
+
+The downloaded CSV is used as the input dataset for data cleaning, preprocessing, exploratory data analysis, visualization, and SQL-based analysis.
+
+**Note:** The dataset is sourced from Hugging Face. Please check the dataset's licence and usage terms before redistributing it.
 ## 1. Project description
 Online food-delivery companies want to know: *How fast do orders arrive? Which restaurants and cuisines are popular? Who orders the most? How are ratings spread?*
 This project answers these questions from the **original `food_order.csv` file** (1,898 orders). No data was invented or generated. Every number on the website is calculated from the database at the moment the page opens.
