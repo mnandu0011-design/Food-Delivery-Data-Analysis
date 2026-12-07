@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Noodle bowl"><circle cx="100" cy="100" r="92" fill="#D6E6DD"/>
+<path d="M60 40c-8 14 8 20 0 34M95 32c-8 14 8 20 0 34M130 40c-8 14 8 20 0 34" stroke="#087F5B" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7"/>
+<path d="M45 95 H155 C155 140 130 160 100 160 C70 160 45 140 45 95Z" fill="#123C32"/>
+<path d="M55 95 q10 -22 22 0 t22 0 t22 0 t22 0" fill="none" stroke="#F5F1E8" stroke-width="7" stroke-linecap="round"/>
+<path d="M60 108 q10 -18 20 0 t20 0 t20 0 t20 0" fill="none" stroke="#9CC9B8" stroke-width="6" stroke-linecap="round"/>
+<circle cx="120" cy="88" r="14" fill="#F5F1E8" stroke="#087F5B" stroke-width="4"/><circle cx="120" cy="88" r="5" fill="#087F5B"/>
+<path d="M135 50 L168 120M150 46 L180 112" stroke="#123C32" stroke-width="6" stroke-linecap="round"/></svg>

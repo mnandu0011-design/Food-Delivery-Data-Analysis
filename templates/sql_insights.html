@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}SQL Insights{% endblock %}
+{% block crumb %}SQL Insights{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>SQL insights</h1><p id="sqlSub">Each query below is read from <code>sql/queries.sql</code> and executed on <code>database/food_delivery.db</code> when this page loads. Both the SQL text and the live result are shown.</p></div><img class="art" src="{{ url_for('static', filename='images/food-box.svg') }}" alt="Food packaging box" width="104" height="104"></div>
+<section id="sqlList" class="sql-list"><div class="loader" role="status" aria-label="Loading"></div></section>
+{% endblock %}

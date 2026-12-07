@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Food Delivery Data Analysis{% endblock %} · Food Delivery Data Analysis</title>
+  <meta name="description" content="Food delivery analytics: delivery time, restaurant ratings, customer orders and popular cuisines.">
+  <meta name="theme-color" content="#123C32">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="icon" href="{{ url_for('static', filename='images/delivery-bag.svg') }}" type="image/svg+xml">
+</head>
+<body data-page="{{ page }}">
+<a class="skip" href="#main">Skip to content</a>
+<div class="page-progress" id="pageProgress"></div>
+<div class="bg-orbs" aria-hidden="true"><i></i><i></i></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-dash" viewBox="0 0 24 24"><path d="M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-clean" viewBox="0 0 24 24"><path d="M4 20l9-9M12 6l6 6M14 4l2-2 6 6-2 2zM4 20l3-1 8-8-2-2-8 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l2-5h14l2 5M3 9h18v2a3 3 0 01-6 0 3 3 0 01-6 0 3 3 0 01-6 0zM5 14v6h14v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-fork" viewBox="0 0 24 24"><path d="M7 3v8M4 3v5a3 3 0 006 0V3M7 11v10M17 21V3c-3 2-4 5-4 8h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2 20c0-4 3-6 7-6s7 2 7 6M16 4.5a3.5 3.5 0 010 7M18 14c2.5.6 4 2.4 4 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M3 15h18M9 4v16" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.5v.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 3v18M16.5 7.5C15.6 6.4 14 6 12 6c-2.5 0-4 1.1-4 2.8 0 4 8.5 1.8 8.5 6.2 0 1.8-1.8 3-4.5 3-2 0-3.8-.6-4.8-1.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-pot" viewBox="0 0 24 24"><path d="M4 11h16v4a5 5 0 01-5 5H9a5 5 0 01-5-5zM2 11h20M9 3c-1 1.2 1 2 0 3.5M14 3c-1 1.2 1 2 0 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 10-2.3 5.7M20 4v7h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-bike" viewBox="0 0 24 24"><circle cx="6" cy="17" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="17" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 17l4-8h5l3 8M9 9H7M13 6h3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+{% set nav = [
+ ('home','/','Home','i-home'),('dashboard','/dashboard','Dashboard','i-dash'),('cleaning','/cleaning','Data Cleaning','i-clean'),
+ ('visualizations','/visualizations','Visualizations','i-chart'),('restaurants','/restaurants','Restaurant Analysis','i-store'),
+ ('cuisines','/cuisines','Cuisine Analysis','i-fork'),('delivery','/delivery','Delivery Time','i-clock'),
+ ('customers','/customers','Customer Insights','i-users'),('sql','/sql-insights','SQL Insights','i-db'),
+ ('dataset','/dataset','Dataset Preview','i-table'),('about','/about','About Project','i-info')] %}
+
+<aside class="sidebar" id="sidebar" aria-label="Main navigation">
+  <a class="brand" href="/"><img src="{{ url_for('static', filename='images/delivery-bag.svg') }}" alt="" width="42" height="42"><span>Food Delivery<small>Data Analysis</small></span></a>
+  <nav>
+    {% for key, href, label, icon in nav %}
+    <a href="{{ href }}" class="nav-link{% if page == key %} active{% endif %}" title="{{ label }}"{% if page == key %} aria-current="page"{% endif %}>
+      <svg class="ico" aria-hidden="true"><use href="#{{ icon }}"/></svg><span>{{ label }}</span>
+    </a>
+    {% endfor %}
+  </nav>
+  <div class="side-foot">
+    <span id="dbPill" class="pill" role="status"><span>Checking database…</span></span>
+    <button class="collapse-btn" id="collapseBtn" type="button" aria-label="Collapse sidebar"><svg class="ico"><use href="#i-left"/></svg><span>Collapse</span></button>
+  </div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<div class="shell">
+  <header class="topbar">
+    <button class="icon-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false"><svg class="ico"><use href="#i-menu"/></svg></button>
+    <div class="crumb"><span>Food Delivery Data Analysis</span><b>{% block crumb %}{% endblock %}</b></div>
+    <nav class="top-links" aria-label="Quick links">
+      <a href="/dashboard">Dashboard</a><a href="/visualizations">Charts</a><a href="/sql-insights">SQL</a><a href="/dataset" class="btn btn-sm">Explore data</a>
+    </nav>
+  </header>
+  <main id="main" class="page" tabindex="-1">
+    {% block content %}{% endblock %}
+    <footer class="footer">Food Delivery Data Analysis · FDE mini project · Dataset: food_order.csv (Hugging Face: jason1966/ahsan81_food-ordering-and-delivery-app-dataset)</footer>
+  </main>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Chart preview"><button class="btn btn-sm x" type="button" id="lbClose" aria-label="Close preview"><svg class="ico"><use href="#i-x"/></svg>Close</button><figure><div id="lbBox"></div><figcaption id="lbCap"></figcaption></figure></div>
+<script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</body>
+</html>

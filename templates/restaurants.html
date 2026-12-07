@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Restaurant Analysis{% endblock %}
+{% block crumb %}Restaurant Analysis{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Restaurant analysis</h1><p id="restSub">Loading…</p></div><img class="art" src="{{ url_for('static', filename='images/kitchen.svg') }}" alt="Restaurant kitchen" width="104" height="104"></div>
+<section class="card" style="margin-bottom:20px">
+  <div class="filters">
+    <label>Cuisine<select id="rCuisine"><option value="">All cuisines</option></select></label>
+    <label>Minimum ratings (best-rated list)<select id="rMin"><option>5</option><option selected>10</option><option>20</option><option>30</option></select></label>
+    <label>Rows in detail table<select id="rLimit"><option>15</option><option selected>25</option><option>50</option><option>100</option></select></label>
+    <label>Find a restaurant<input id="rSearch" type="search" placeholder="Type a name" autocomplete="off"></label>
+    <button class="btn btn-sm btn-line" id="rClear" type="button">Clear filters</button>
+  </div>
+</section>
+<section class="grid g2">
+  <div class="card"><h2>Most ordered restaurants</h2><div id="restBars" class="bars"></div></div>
+  <div class="card"><h2>Best rated restaurants</h2><p class="muted card-sub" id="bestSub"></p><div id="bestRated" class="bars"></div></div>
+</section>
+<section class="card"><h2>Restaurant details</h2><p class="muted card-sub">Click a restaurant name to see all of its orders in the dataset preview.</p><div class="table-wrap" id="restTable"></div></section>
+{% endblock %}

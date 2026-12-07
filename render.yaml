@@ -1,0 +1,17 @@
+# Render Blueprint: New + > Blueprint, pick this repository.
+services:
+  - type: web
+    name: food-delivery-data-analysis
+    runtime: python
+    plan: free
+    # "bash build.sh" works even if the executable bit was lost when zipping / pushing to GitHub
+    buildCommand: "bash build.sh"
+    startCommand: "gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 60"
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: MPLBACKEND
+        value: Agg

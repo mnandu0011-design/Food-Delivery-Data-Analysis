@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Cuisine Analysis{% endblock %}
+{% block crumb %}Cuisine Analysis{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Cuisine analysis</h1><p id="cuiSub">Loading…</p></div><img class="art" src="{{ url_for('static', filename='images/noodles.svg') }}" alt="Bowl of noodles" width="104" height="104"></div>
+<section id="cuiCards" class="grid g4"><div class="skeleton" style="height:90px"></div></section>
+<section class="grid g2">
+  <div class="card"><h2>Share of orders by cuisine</h2><div id="cuiDonut"><div class="loader"></div></div></div>
+  <div class="card"><h2>Orders per cuisine</h2><div id="cuiBars" class="bars"></div></div>
+</section>
+<section class="card"><h2>All cuisines</h2><p class="muted card-sub">Click a column heading to sort. Click a cuisine to see its orders.</p><div class="table-wrap" id="cuiTable"></div></section>
+{% endblock %}

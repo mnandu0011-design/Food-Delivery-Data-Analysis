@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Food packaging box"><circle cx="100" cy="100" r="92" fill="#D6E6DD"/>
+<path d="M40 82 L100 56 L160 82 L100 108Z" fill="#9CC9B8" stroke="#123C32" stroke-width="6" stroke-linejoin="round"/>
+<path d="M40 82 V138 L100 164 V108Z" fill="#087F5B" stroke="#123C32" stroke-width="6" stroke-linejoin="round"/>
+<path d="M160 82 V138 L100 164 V108Z" fill="#123C32" stroke="#123C32" stroke-width="6" stroke-linejoin="round"/>
+<path d="M70 69 L130 95" stroke="#F5F1E8" stroke-width="6"/><circle cx="130" cy="136" r="12" fill="#F5F1E8"/><path d="M124 136l5 5 8-9" fill="none" stroke="#087F5B" stroke-width="4" stroke-linecap="round"/></svg>

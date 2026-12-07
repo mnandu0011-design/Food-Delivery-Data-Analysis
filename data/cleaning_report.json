@@ -1,0 +1,244 @@
+{
+  "shape_before": {
+    "rows": 1898,
+    "columns": 9
+  },
+  "shape_after": {
+    "rows": 1898,
+    "columns": 14
+  },
+  "rows_removed": 0,
+  "missing_values": [
+    {
+      "column": "order_id",
+      "before": 0,
+      "after": 0,
+      "percent_before": 0.0
+    },
+    {
+      "column": "customer_id",
+      "before": 0,
+      "after": 0,
+      "percent_before": 0.0
+    },
+    {
+      "column": "restaurant_name",
+      "before": 0,
+      "after": 0,
+      "percent_before": 0.0
+    },
+    {
+      "column": "cuisine_type",
+      "before": 0,
+      "after": 0,
+      "percent_before": 0.0
+    },
+    {
+      "column": "cost_of_the_order",
+      "before": 0,
+      "after": 0,
+      "percent_before": 0.0
+    },
+    {
+      "column": "day_of_the_week",
+      "before": 0,
+      "after": 0,
+      "percent_before": 0.0
+    },
+    {
+      "column": "rating",
+      "before": 736,
+      "after": 736,
+      "percent_before": 38.78
+    },
+    {
+      "column": "food_preparation_time",
+      "before": 0,
+      "after": 0,
+      "percent_before": 0.0
+    },
+    {
+      "column": "delivery_time",
+      "before": 0,
+      "after": 0,
+      "percent_before": 0.0
+    }
+  ],
+  "rating_missing": 736,
+  "rating_available": 1162,
+  "rating_not_given_as_zero": 0,
+  "duplicates": {
+    "full_row_duplicates": 0,
+    "duplicate_order_ids": 0,
+    "duplicates_ignoring_order_id": 0,
+    "removed": 0
+  },
+  "outlier_method": "Tukey IQR rule: a value is an outlier if it is below Q1 - 1.5*IQR or above Q3 + 1.5*IQR",
+  "outliers": [
+    {
+      "column": "cost_of_the_order",
+      "min": 4.47,
+      "q1": 12.08,
+      "median": 14.14,
+      "q3": 22.2975,
+      "max": 35.41,
+      "lower_bound": -3.25,
+      "upper_bound": 37.62,
+      "outliers": 0,
+      "action": "none needed"
+    },
+    {
+      "column": "food_preparation_time",
+      "min": 20.0,
+      "q1": 23.0,
+      "median": 27.0,
+      "q3": 31.0,
+      "max": 35.0,
+      "lower_bound": 11.0,
+      "upper_bound": 43.0,
+      "outliers": 0,
+      "action": "none needed"
+    },
+    {
+      "column": "delivery_time",
+      "min": 15.0,
+      "q1": 20.0,
+      "median": 25.0,
+      "q3": 28.0,
+      "max": 33.0,
+      "lower_bound": 8.0,
+      "upper_bound": 40.0,
+      "outliers": 0,
+      "action": "none needed"
+    }
+  ],
+  "outliers_total": 0,
+  "restaurant_name_fixes": [
+    {
+      "before": "Big Wong Restaurant _¤¾Ñ¼",
+      "after": "Big Wong Restaurant",
+      "rows": 1
+    },
+    {
+      "before": "CafÌ© China",
+      "after": "Café China",
+      "rows": 6
+    },
+    {
+      "before": "Chipotle Mexican Grill $1.99 Delivery",
+      "after": "Chipotle Mexican Grill",
+      "rows": 23
+    },
+    {
+      "before": "DespaÌ±a",
+      "after": "Despaña",
+      "rows": 2
+    },
+    {
+      "before": "Dirty Bird To Go (archived)",
+      "after": "Dirty Bird to Go",
+      "rows": 3
+    },
+    {
+      "before": "Empanada Mama (closed)",
+      "after": "Empanada Mama",
+      "rows": 13
+    },
+    {
+      "before": "Joe's Shanghai _Àü£¾÷´",
+      "after": "Joe's Shanghai",
+      "rows": 4
+    }
+  ],
+  "whitespace_fixes": [
+    {
+      "before": "Bubby's ",
+      "after": "Bubby's",
+      "rows": 3
+    }
+  ],
+  "text_standardisation": {
+    "cuisine_type_changed": 0,
+    "day_of_the_week_changed": 0,
+    "rule": "Leading/trailing spaces trimmed; cuisine and day converted to Title Case"
+  },
+  "unique_restaurants_before": 178,
+  "unique_restaurants_after": 177,
+  "dtypes_before": {
+    "order_id": "int64",
+    "customer_id": "int64",
+    "restaurant_name": "str",
+    "cuisine_type": "str",
+    "cost_of_the_order": "float64",
+    "day_of_the_week": "str",
+    "rating": "str",
+    "food_preparation_time": "int64",
+    "delivery_time": "int64"
+  },
+  "dtypes_after": {
+    "order_id": "int64",
+    "customer_id": "int64",
+    "restaurant_name": "str",
+    "cuisine_type": "str",
+    "cost_of_the_order": "float64",
+    "day_of_the_week": "str",
+    "rating": "Int64",
+    "food_preparation_time": "int64",
+    "delivery_time": "int64",
+    "is_weekend": "int64",
+    "cuisine_code": "int64",
+    "rating_available": "int64",
+    "total_time": "int64",
+    "delivery_speed": "str"
+  },
+  "encoding": [
+    {
+      "column": "is_weekend",
+      "rule": "Binary encoding: Weekend = 1, Weekday = 0"
+    },
+    {
+      "column": "cuisine_code",
+      "rule": "Label encoding of 14 cuisines in alphabetical order (0..13)"
+    },
+    {
+      "column": "rating_available",
+      "rule": "Binary flag: 1 if the customer gave a rating, 0 if 'Not given'"
+    }
+  ],
+  "cuisine_code_map": {
+    "American": 0,
+    "Chinese": 1,
+    "French": 2,
+    "Indian": 3,
+    "Italian": 4,
+    "Japanese": 5,
+    "Korean": 6,
+    "Mediterranean": 7,
+    "Mexican": 8,
+    "Middle Eastern": 9,
+    "Southern": 10,
+    "Spanish": 11,
+    "Thai": 12,
+    "Vietnamese": 13
+  },
+  "derived_columns": [
+    {
+      "column": "total_time",
+      "rule": "food_preparation_time + delivery_time (minutes)"
+    },
+    {
+      "column": "delivery_speed",
+      "rule": "Fast (<= 24 min), Standard (25-30 min), Slow (> 30 min) from delivery_time"
+    }
+  ],
+  "decisions": [
+    "736 'Not given' ratings were converted to missing values (NaN / NULL), not 0, so they never lower the average rating. The rows were kept because cost, times and cuisine are still valid.",
+    "All other columns were checked for empty values: 0 found, so no imputation was needed.",
+    "Checked full-row duplicates and repeated order_id values: 0 records removed (order_id must be unique).",
+    "Fixed 7 inconsistent restaurant name variants (52 rows): corrupted characters, promo text such as '$1.99 Delivery', '(closed)' / '(archived)' notes and a case-only difference.",
+    "Trimmed stray leading/trailing spaces in 1 restaurant name(s) (3 rows).",
+    "Data types: rating text -> nullable integer (Int64); cost -> float (2 decimals); ids and times -> int64; text columns -> string.",
+    "Outliers were detected with the Tukey 1.5 x IQR rule on cost, preparation time and delivery time. Any flagged value would be kept (real orders can be expensive or slow) - see the Outlier Analysis table for the actual counts.",
+    "Categorical encoding added: is_weekend, cuisine_code, rating_available. Derived: total_time, delivery_speed."
+  ]
+}

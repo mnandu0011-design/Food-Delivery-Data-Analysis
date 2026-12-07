@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Burger"><circle cx="100" cy="100" r="92" fill="#D6E6DD"/>
+<path d="M45 95 C45 50 155 50 155 95Z" fill="#087F5B" stroke="#123C32" stroke-width="6" stroke-linejoin="round"/>
+<g fill="#F5F1E8"><circle cx="75" cy="76" r="3"/><circle cx="100" cy="68" r="3"/><circle cx="125" cy="76" r="3"/><circle cx="90" cy="84" r="3"/><circle cx="115" cy="86" r="3"/></g>
+<path d="M40 104 q15 -12 30 0 q15 12 30 0 q15 -12 30 0 q15 12 30 0 v8 H40Z" fill="#9CC9B8" stroke="#123C32" stroke-width="5" stroke-linejoin="round"/>
+<rect x="42" y="113" width="116" height="20" rx="10" fill="#123C32"/>
+<path d="M45 138 H155 V146 C155 160 140 165 125 165 H75 C60 165 45 160 45 146Z" fill="#087F5B" stroke="#123C32" stroke-width="6" stroke-linejoin="round"/></svg>

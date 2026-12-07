@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}{{ title }}{% endblock %}
+{% block crumb %}{{ title }}{% endblock %}
+{% block content %}
+<div class="card notice"><div class="err"><img src="{{ url_for('static', filename='images/food-box.svg') }}" alt="" width="80" height="80"><b>{{ code }} · {{ title }}</b><p>{{ message }}</p><a class="btn" href="/">Back to home</a></div></div>
+{% endblock %}

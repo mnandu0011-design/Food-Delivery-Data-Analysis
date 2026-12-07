@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Customer Insights{% endblock %}
+{% block crumb %}Customer Insights{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Customer insights</h1><p>Ordering behaviour across customer IDs. No personal details exist in the dataset.</p></div><img class="art" src="{{ url_for('static', filename='images/phone-order.svg') }}" alt="Food ordering smartphone" width="104" height="104"></div>
+<section id="custCards" class="grid g4"><div class="skeleton" style="height:90px"></div></section>
+<section class="grid g2">
+  <div class="card"><h2>Orders per customer</h2><p class="muted card-sub">How many customers placed 1, 2, 3… orders</p><div id="freqBars" class="colchart"></div></div>
+  <div class="card"><h2>One-time vs repeat customers</h2><div id="repeatDonut"><div class="loader"></div></div></div>
+</section>
+<section class="card"><h2>Most frequent customers</h2><p class="muted card-sub">Click a customer ID to see their orders.</p><div class="table-wrap" id="custTable"></div></section>
+{% endblock %}

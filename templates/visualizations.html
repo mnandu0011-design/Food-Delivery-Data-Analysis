@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Visualizations{% endblock %}
+{% block crumb %}Visualizations{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Visualizations</h1><p>Seven charts generated with Matplotlib and Seaborn from <code>cleaned_food_order.csv</code> by <code>visualizations/generate_charts.py</code>. Click a chart to enlarge it.</p></div><img class="art" src="{{ url_for('static', filename='images/phone-order.svg') }}" alt="Food ordering smartphone" width="104" height="104"></div>
+<section class="grid g2 charts" id="chartGrid">
+  {% for f, t, d in charts %}
+  <figure class="card chart-card"><h2>{{ loop.index }}. {{ t }}</h2>
+    <div class="frame loading" data-full="{{ url_for('static', filename='charts/' ~ f) }}" data-title="{{ t }}" role="button" tabindex="0" aria-label="Enlarge chart: {{ t }}">
+      <img src="{{ url_for('static', filename='charts/' ~ f) }}" alt="{{ t }} chart" width="1190" height="700" decoding="async"{% if loop.index > 2 %} loading="lazy"{% endif %}>
+      <div class="ph"><div><b>Chart not available</b><p class="muted">Run <code>python visualizations/generate_charts.py</code> to create it.</p></div></div>
+    </div>
+    <figcaption>{{ d }}</figcaption></figure>
+  {% endfor %}
+</section>
+{% endblock %}

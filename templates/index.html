@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block crumb %}Project Overview{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <div class="badge-row"><span class="badge">Flask</span><span class="badge">Pandas</span><span class="badge">SQLite</span><span class="badge">Matplotlib · Seaborn</span></div>
+    <h1>Every order, minute and rating, measured.</h1>
+    <p>An analysis of food delivery orders: how long deliveries take, which restaurants earn their ratings, what customers order and which cuisines lead the menu.</p>
+    <div class="hero-actions"><a class="btn" href="/dashboard">Open dashboard</a><a class="btn btn-ghost" href="/cleaning">See how data was cleaned</a></div>
+  </div>
+  <div class="hero-art"><img src="{{ url_for('static', filename='images/hero-rider.svg') }}" alt="Delivery rider on a scooter with a delivery bag" width="520" height="380"></div>
+</section>
+
+<section id="hero-stats" class="stat-row" aria-label="Dataset at a glance">
+  <div class="stat"><b data-stat="total_orders">0</b><span>orders analysed</span></div>
+  <div class="stat"><b data-stat="restaurants">0</b><span>restaurants</span></div>
+  <div class="stat"><b data-stat="cuisines">0</b><span>cuisines</span></div>
+  <div class="stat"><b data-stat="avg_delivery" data-suffix=" min" data-dec="1">0</b><span>average delivery time</span></div>
+</section>
+
+<section class="section">
+  <h2>What this project answers</h2>
+  <div class="grid g4">
+    <a class="card link-card" href="/delivery"><img src="{{ url_for('static', filename='images/delivery-bag.svg') }}" alt="" width="84" height="84"><h3>Delivery time</h3><p>How fast orders arrive and what slows them down.</p><span class="go">Explore</span></a>
+    <a class="card link-card" href="/restaurants"><img src="{{ url_for('static', filename='images/kitchen.svg') }}" alt="" width="84" height="84"><h3>Restaurant ratings</h3><p>Which kitchens earn the best feedback.</p><span class="go">Explore</span></a>
+    <a class="card link-card" href="/customers"><img src="{{ url_for('static', filename='images/phone-order.svg') }}" alt="" width="52" height="84"><h3>Customer orders</h3><p>Repeat behaviour and spending patterns.</p><span class="go">Explore</span></a>
+    <a class="card link-card" href="/cuisines"><img src="{{ url_for('static', filename='images/food-box.svg') }}" alt="" width="84" height="84"><h3>Popular cuisines</h3><p>What people actually order the most.</p><span class="go">Explore</span></a>
+  </div>
+</section>
+
+<section class="section dark-band">
+  <h2>From CSV to insight</h2>
+  <ol class="steps">
+    <li><h3>Raw orders</h3><p>The original food_order.csv is kept untouched.</p></li>
+    <li><h3>Pandas cleaning</h3><p>Ratings, names, types and outliers are checked and documented.</p></li>
+    <li><h3>SQLite database</h3><p>Cleaned records are stored and queried with SQL.</p></li>
+    <li><h3>Flask and charts</h3><p>API endpoints feed the pages and the Matplotlib charts.</p></li>
+  </ol>
+</section>
+
+<section class="section">
+  <h2>On the menu</h2>
+  <div class="dish-row">
+    <figure><img src="{{ url_for('static', filename='images/pizza.svg') }}" alt="Pizza" width="110" height="110"><figcaption>Italian<small id="cnt-Italian">&nbsp;</small></figcaption></figure>
+    <figure><img src="{{ url_for('static', filename='images/burger.svg') }}" alt="Burger" width="110" height="110"><figcaption>American<small id="cnt-American">&nbsp;</small></figcaption></figure>
+    <figure><img src="{{ url_for('static', filename='images/noodles.svg') }}" alt="Noodles" width="110" height="110"><figcaption>Chinese<small id="cnt-Chinese">&nbsp;</small></figcaption></figure>
+    <figure><img src="{{ url_for('static', filename='images/sushi.svg') }}" alt="Sushi" width="110" height="110"><figcaption>Japanese<small id="cnt-Japanese">&nbsp;</small></figcaption></figure>
+  </div>
+</section>
+{% endblock %}

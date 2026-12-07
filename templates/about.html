@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}About Project{% endblock %}
+{% block crumb %}About Project{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>About this project</h1><p>Food Delivery Data Analysis: delivery time, restaurant ratings, customer orders and popular cuisines.</p></div><img class="art" src="{{ url_for('static', filename='images/sushi.svg') }}" alt="Sushi" width="104" height="104"></div>
+<section class="card" style="margin-bottom:20px"><h2>How the pieces fit together</h2><div class="pipeline"><span>food_order.csv</span><em>→</em><span>Pandas cleaning</span><em>→</em><span>cleaned CSV + report</span><em>→</em><span>SQLite database</span><em>→</em><span>Flask API</span><em>→</em><span>Pages and charts</span></div></section>
+<section class="grid g2">
+  <div class="card"><h2>Dataset</h2><p>The original <code>food_order.csv</code> from the Hugging Face dataset <em>jason1966/ahsan81_food-ordering-and-delivery-app-dataset</em> is used unchanged as the raw source. A separate cleaned copy feeds the database, charts and pages. No records were invented.</p>
+    <div class="table-wrap"><table><thead><tr><th>Column</th><th>Meaning</th></tr></thead><tbody>
+    <tr><td>order_id</td><td>Unique order number</td></tr><tr><td>customer_id</td><td>Customer identifier</td></tr><tr><td>restaurant_name</td><td>Restaurant that prepared the order</td></tr>
+    <tr><td>cuisine_type</td><td>Cuisine of the restaurant</td></tr><tr><td>cost_of_the_order</td><td>Order cost in dollars</td></tr><tr><td>day_of_the_week</td><td>Weekday or Weekend</td></tr>
+    <tr><td>rating</td><td>3 to 5 stars, or "Not given" (missing)</td></tr><tr><td>food_preparation_time</td><td>Minutes to prepare the order</td></tr><tr><td>delivery_time</td><td>Minutes to deliver the order</td></tr></tbody></table></div></div>
+  <div class="card"><h2>Technology</h2><ul class="ticks">
+    <li>Python, Pandas and NumPy for cleaning</li><li>Matplotlib and Seaborn for the seven charts</li><li>SQLite for storage and SQL queries</li><li>Flask for the backend and JSON API</li><li>HTML5, CSS3 and vanilla JavaScript for the interface</li><li>Gunicorn and Render for deployment</li></ul>
+    <h3>Live database status</h3><div id="aboutHealth" class="mini-stats"></div></div>
+</section>
+<section class="card"><h2>API endpoints</h2><p class="muted card-sub">All endpoints return JSON except the download routes. Click a link to open it.</p><div class="table-wrap"><table><thead><tr><th>Endpoint</th><th>Returns</th></tr></thead><tbody>
+  <tr><td><a href="/api/health">/api/health</a></td><td>Database connectivity and row count</td></tr><tr><td><a href="/api/stats">/api/stats</a></td><td>Dashboard KPIs</td></tr><tr><td><a href="/api/dashboard">/api/dashboard</a></td><td>Everything the dashboard charts need</td></tr>
+  <tr><td><a href="/api/restaurants">/api/restaurants</a></td><td>Restaurant analysis (filters: cuisine, limit, min_ratings)</td></tr><tr><td><a href="/api/cuisines">/api/cuisines</a></td><td>Cuisine analysis</td></tr>
+  <tr><td><a href="/api/delivery">/api/delivery</a></td><td>Delivery time insights (filters: cuisine, day, speed, min_delivery, max_delivery)</td></tr><tr><td><a href="/api/customers">/api/customers</a></td><td>Customer insights</td></tr>
+  <tr><td><a href="/api/sql">/api/sql</a></td><td>SQL text and live results of every query</td></tr><tr><td><a href="/api/cleaning-report">/api/cleaning-report</a></td><td>Cleaning report</td></tr>
+  <tr><td><a href="/api/dataset?page=1&amp;size=15">/api/dataset</a></td><td>Paginated, sortable, filterable records</td></tr><tr><td><a href="/api/dataset/export">/api/dataset/export</a></td><td>CSV of the filtered records</td></tr>
+  <tr><td><a href="/api/charts">/api/charts</a></td><td>Chart manifest with file check</td></tr><tr><td><a href="/api/recent-orders">/api/recent-orders</a></td><td>Latest orders</td></tr><tr><td><a href="/api/filters">/api/filters</a></td><td>Filter options from the data</td></tr>
+  </tbody></table></div></section>
+{% endblock %}

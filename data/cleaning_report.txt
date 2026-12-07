@@ -1,0 +1,57 @@
+FOOD DELIVERY DATA ANALYSIS - DATA CLEANING REPORT
+====================================================
+
+Original rows : 1898  (9 columns)
+Cleaned rows  : 1898  (14 columns, incl. derived)
+Rows removed  : 0
+
+MISSING VALUES (before -> after)
+  order_id                    0 -> 0    
+  customer_id                 0 -> 0    
+  restaurant_name             0 -> 0    
+  cuisine_type                0 -> 0    
+  cost_of_the_order           0 -> 0    
+  day_of_the_week             0 -> 0    
+  rating                    736 -> 736  
+  food_preparation_time       0 -> 0    
+  delivery_time               0 -> 0    
+
+DUPLICATES
+  full-row duplicates      : 0
+  repeated order_id        : 0
+  duplicates ignoring id   : 0
+  records removed          : 0
+
+OUTLIERS - Tukey IQR rule: a value is an outlier if it is below Q1 - 1.5*IQR or above Q3 + 1.5*IQR
+  cost_of_the_order       fences [-3.25, 37.62]  outliers=0  (none needed)
+  food_preparation_time   fences [11.0, 43.0]  outliers=0  (none needed)
+  delivery_time           fences [8.0, 40.0]  outliers=0  (none needed)
+
+INCONSISTENT VALUES CORRECTED
+  name: 'Big Wong Restaurant _¤¾Ñ¼' -> 'Big Wong Restaurant' (1 rows)
+  name: 'CafÌ© China' -> 'Café China' (6 rows)
+  name: 'Chipotle Mexican Grill $1.99 Delivery' -> 'Chipotle Mexican Grill' (23 rows)
+  name: 'DespaÌ±a' -> 'Despaña' (2 rows)
+  name: 'Dirty Bird To Go (archived)' -> 'Dirty Bird to Go' (3 rows)
+  name: 'Empanada Mama (closed)' -> 'Empanada Mama' (13 rows)
+  name: 'Joe's Shanghai _Àü£¾÷´' -> 'Joe's Shanghai' (4 rows)
+  whitespace trimmed: 'Bubby's ' -> 'Bubby's' (3 rows)
+
+ENCODING
+  is_weekend: Binary encoding: Weekend = 1, Weekday = 0
+  cuisine_code: Label encoding of 14 cuisines in alphabetical order (0..13)
+  rating_available: Binary flag: 1 if the customer gave a rating, 0 if 'Not given'
+
+DERIVED COLUMNS
+  total_time: food_preparation_time + delivery_time (minutes)
+  delivery_speed: Fast (<= 24 min), Standard (25-30 min), Slow (> 30 min) from delivery_time
+
+DECISIONS
+  1. 736 'Not given' ratings were converted to missing values (NaN / NULL), not 0, so they never lower the average rating. The rows were kept because cost, times and cuisine are still valid.
+  2. All other columns were checked for empty values: 0 found, so no imputation was needed.
+  3. Checked full-row duplicates and repeated order_id values: 0 records removed (order_id must be unique).
+  4. Fixed 7 inconsistent restaurant name variants (52 rows): corrupted characters, promo text such as '$1.99 Delivery', '(closed)' / '(archived)' notes and a case-only difference.
+  5. Trimmed stray leading/trailing spaces in 1 restaurant name(s) (3 rows).
+  6. Data types: rating text -> nullable integer (Int64); cost -> float (2 decimals); ids and times -> int64; text columns -> string.
+  7. Outliers were detected with the Tukey 1.5 x IQR rule on cost, preparation time and delivery time. Any flagged value would be kept (real orders can be expensive or slow) - see the Outlier Analysis table for the actual counts.
+  8. Categorical encoding added: is_weekend, cuisine_code, rating_available. Derived: total_time, delivery_speed.

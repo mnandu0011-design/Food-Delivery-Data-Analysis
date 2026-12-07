@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Dataset Preview{% endblock %}
+{% block crumb %}Dataset Preview{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Dataset preview</h1><p>Browse, search, sort and filter the cleaned records. An empty rating means the customer chose "Not given".</p></div><img class="art" src="{{ url_for('static', filename='images/burger.svg') }}" alt="Burger" width="104" height="104"></div>
+<section class="card">
+  <div class="filters">
+    <label>Search<input id="fq" type="search" placeholder="Name or ID" autocomplete="off"></label>
+    <label>Cuisine<select id="fc"><option value="">All cuisines</option></select></label>
+    <label>Restaurant<input id="fr" list="restList" placeholder="Choose or type" autocomplete="off"><datalist id="restList"></datalist></label>
+    <label>Day<select id="fd"><option value="">Any day</option><option>Weekday</option><option>Weekend</option></select></label>
+    <label>Delivery speed<select id="fs"><option value="">All speeds</option><option>Fast</option><option>Standard</option><option>Slow</option></select></label>
+    <label>Rating<select id="fk"><option value="">Any rating</option><option value="5">5 stars</option><option value="4">4 stars</option><option value="3">3 stars</option><option value="none">Not given</option></select></label>
+    <label>Min delivery (min)<input id="fmin" type="number" min="0" max="500" inputmode="numeric"></label>
+    <label>Max delivery (min)<input id="fmax" type="number" min="0" max="500" inputmode="numeric"></label>
+  </div>
+  <div class="toolbar">
+    <button class="btn btn-sm btn-line" id="fclear" type="button">Clear filters</button>
+    <a class="btn btn-sm" id="exportBtn" href="/api/dataset/export"><svg class="ico"><use href="#i-dl"/></svg>Export filtered CSV</a>
+    <a class="btn btn-sm btn-line" href="/download/cleaned-dataset"><svg class="ico"><use href="#i-dl"/></svg>Download cleaned dataset</a>
+    <span class="grow"></span>
+    <label class="muted" style="display:flex;gap:8px;align-items:center">Rows per page<select id="fsize" style="width:auto"><option>10</option><option selected>15</option><option>25</option><option>50</option><option>100</option></select></label>
+  </div>
+  <div class="chips" id="fchips"></div>
+  <div class="table-wrap" id="dsTable"><div class="loader"></div></div>
+  <div class="pager">
+    <span class="info" id="pageInfo" role="status"></span>
+    <div class="pages"><button class="btn btn-sm" id="first" type="button" aria-label="First page">«</button><button class="btn btn-sm" id="prev" type="button">Previous</button><label class="sr-only" for="pageNo">Page number</label><input id="pageNo" type="number" min="1" inputmode="numeric"><button class="btn btn-sm" id="next" type="button">Next</button><button class="btn btn-sm" id="last" type="button" aria-label="Last page">»</button></div>
+  </div>
+</section>
+{% endblock %}

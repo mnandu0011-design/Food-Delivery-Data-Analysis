@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block crumb %}Dashboard{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Dashboard</h1><p>Every figure is calculated from the cleaned records in the SQLite database.</p></div><img class="art" src="{{ url_for('static', filename='images/delivery-bag.svg') }}" alt="Food delivery bag" width="104" height="104"></div>
+<div class="toolbar"><button class="btn btn-sm" id="refreshBtn" type="button"><svg class="ico"><use href="#i-refresh"/></svg>Refresh data</button><span class="muted" id="updated" role="status"></span></div>
+<section class="grid g3" id="kpis" aria-label="Key figures">
+  <div class="card kpi"><div class="k-ico"><svg class="ico"><use href="#i-bag"/></svg></div><div class="k-body"><span class="k-l">Total orders</span><b data-stat="total_orders" >0</b></div></div>
+  <div class="card kpi"><div class="k-ico"><svg class="ico"><use href="#i-users"/></svg></div><div class="k-body"><span class="k-l">Unique customers</span><b data-stat="unique_customers" >0</b></div></div>
+  <div class="card kpi"><div class="k-ico"><svg class="ico"><use href="#i-dollar"/></svg></div><div class="k-body"><span class="k-l">Average order cost</span><b data-stat="avg_cost" data-prefix="$" data-dec="2">0</b></div></div>
+  <div class="card kpi"><div class="k-ico"><svg class="ico"><use href="#i-clock"/></svg></div><div class="k-body"><span class="k-l">Average delivery time</span><b data-stat="avg_delivery" data-suffix=" min" data-dec="1">0</b></div></div>
+  <div class="card kpi"><div class="k-ico"><svg class="ico"><use href="#i-pot"/></svg></div><div class="k-body"><span class="k-l">Average preparation time</span><b data-stat="avg_prep" data-suffix=" min" data-dec="1">0</b></div></div>
+  <div class="card kpi"><div class="k-ico"><svg class="ico"><use href="#i-star"/></svg></div><div class="k-body"><span class="k-l">Available ratings</span><b data-stat="ratings_available" >0</b><small id="ratingNote"></small></div></div>
+</section>
+
+<section class="grid g2">
+  <div class="card"><h2>Restaurant insights</h2><p class="muted card-sub">Top 8 restaurants by number of orders</p><div id="topRestaurants" class="bars"><div class="skeleton-rows"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div></div></div>
+  <div class="card"><h2>Popular cuisine insights</h2><p class="muted card-sub">Share of all orders, top 8 cuisines</p><div id="topCuisines"><div class="skeleton-rows"><div class="skeleton" style="height:150px"></div></div></div></div>
+  <div class="card"><h2>Delivery performance</h2><p class="muted card-sub">Orders grouped by delivery speed</p><div id="speedBars"><div class="skeleton-rows"><div class="skeleton" style="height:150px"></div></div></div><p class="muted" id="speedNote"></p><div class="progress" aria-hidden="true"><i id="fastProgress"></i></div><p class="muted" id="fastNote" style="margin-top:6px"></p></div>
+  <div class="card"><h2>Ratings</h2><p class="muted card-sub">Rated orders only; "Not given" is shown separately and never counted as 0</p><div id="ratingCols"><div class="skeleton-rows"><div class="skeleton" style="height:150px"></div></div></div></div>
+  <div class="card"><h2>Weekday vs weekend</h2><div id="weekly" class="compare"><div class="skeleton" style="height:120px"></div></div><div class="legend"><span><i style="background:var(--emerald-l)"></i>Weekday</span><span><i style="background:var(--emerald)"></i>Weekend</span></div></div>
+  <div class="card"><h2>Customer insights</h2><div id="custInsights" class="mini-stats"></div><a class="btn btn-sm btn-line" href="/customers">Customer details</a></div>
+</section>
+
+<section class="grid g2">
+  <div class="card"><h2>Data cleaning summary</h2><div id="cleanSummary" class="mini-stats"></div><a class="btn btn-sm btn-line" href="/cleaning">Full cleaning report</a></div>
+  <div class="card"><h2>Explore more</h2><p>Jump straight to the detailed analysis pages.</p><div class="dl-row"><a class="btn btn-sm" href="/restaurants">Restaurants</a><a class="btn btn-sm" href="/cuisines">Cuisines</a><a class="btn btn-sm" href="/delivery">Delivery time</a><a class="btn btn-sm" href="/sql-insights">SQL insights</a></div></div>
+</section>
+
+<section class="card"><h2>Recent orders</h2><p class="muted card-sub">The 10 orders with the highest order IDs</p><div class="table-wrap" id="recentOrders"><div class="loader" role="status" aria-label="Loading"></div></div><p style="margin:14px 0 0"><a class="btn btn-sm btn-line" href="/dataset">Browse all records</a></p></section>
+{% endblock %}

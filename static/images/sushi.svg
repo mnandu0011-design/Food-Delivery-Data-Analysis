@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Sushi"><circle cx="100" cy="100" r="92" fill="#D6E6DD"/>
+<rect x="38" y="108" width="124" height="14" rx="7" fill="#123C32"/>
+<rect x="46" y="86" width="108" height="30" rx="15" fill="#F5F1E8" stroke="#123C32" stroke-width="5"/>
+<path d="M44 82 C70 56 130 56 156 82 C130 96 70 96 44 82Z" fill="#087F5B" stroke="#123C32" stroke-width="5" stroke-linejoin="round"/>
+<path d="M74 70 q12 8 8 22M100 66 q12 8 8 26M126 70 q12 8 8 22" stroke="#F5F1E8" stroke-width="4" fill="none" opacity=".7"/>
+<g transform="translate(100 148)"><circle r="20" fill="#123C32"/><circle r="13" fill="#F5F1E8"/><circle r="6" fill="#087F5B"/></g></svg>

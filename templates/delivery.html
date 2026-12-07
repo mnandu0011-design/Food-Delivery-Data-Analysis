@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Delivery Time Analysis{% endblock %}
+{% block crumb %}Delivery Time{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Delivery time analysis</h1><p>Minutes from dispatch to the customer's door, with preparation time shown separately.</p></div><img class="art" src="{{ url_for('static', filename='images/hero-rider.svg') }}" alt="Delivery rider on a scooter" width="104" height="104"></div>
+<section class="card" style="margin-bottom:20px">
+  <div class="filters">
+    <label>Cuisine<select id="dCuisine"><option value="">All cuisines</option></select></label>
+    <label>Day type<select id="dDay"><option value="">Any day</option><option>Weekday</option><option>Weekend</option></select></label>
+    <label>Speed group<select id="dSpeed"><option value="">All speeds</option><option>Fast</option><option>Standard</option><option>Slow</option></select></label>
+    <label>Min delivery (min)<input id="dMin" type="number" min="0" max="500" inputmode="numeric" placeholder="e.g. 20"></label>
+    <label>Max delivery (min)<input id="dMax" type="number" min="0" max="500" inputmode="numeric" placeholder="e.g. 30"></label>
+    <button class="btn btn-sm btn-line" id="dClear" type="button">Clear filters</button>
+  </div>
+  <div class="chips" id="dChips"></div>
+  <p class="muted" id="dCount" role="status" style="margin:0"></p>
+</section>
+<div id="delBody">
+  <section id="delCards" class="grid g4"></section>
+  <section class="grid g2">
+    <div class="card"><h2>Delivery time distribution</h2><p class="muted card-sub">Number of orders at each delivery time (minutes). Hover a column for details.</p><div id="histo" class="colchart"></div></div>
+    <div class="card"><h2>Delivery speed groups</h2><div id="speedBars"></div><p class="muted" style="margin-top:12px">Fast: 24 min or less · Standard: 25 to 30 · Slow: over 30.</p></div>
+    <div class="card"><h2>Weekday vs weekend</h2><div class="table-wrap" id="dayTable"></div></div>
+    <div class="card"><h2>Slowest cuisines</h2><p class="muted card-sub">Average delivery minutes, cuisines with 10+ matching orders.</p><div id="slowCui" class="bars"></div></div>
+  </section>
+</div>
+{% endblock %}
